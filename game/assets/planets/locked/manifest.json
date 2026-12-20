@@ -1,0 +1,5337 @@
+{
+  "id": "locked",
+  "profile": {
+    "referenceGravity": 1.1,
+    "bar": 0.98,
+    "kelvin": 278,
+    "solvent": "water",
+    "environment": "coast",
+    "context": "Persistent low-angle illumination favours side-facing collectors near the terminator. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+  },
+  "rules": {
+    "cover": [
+      0.97,
+      1.04,
+      1.43
+    ],
+    "stone": 0.93,
+    "relief": 1.1,
+    "patch": 67,
+    "dominant": "Twilight screw tree",
+    "landmark": "Twilight radial ejecta",
+    "gravity": 1.1,
+    "air": 0.98,
+    "mode": "coast",
+    "growth": "fan",
+    "fracture": "cleavage",
+    "dip": 0.47,
+    "roughness": 0.64,
+    "transmission": 0.38,
+    "aquatic": false
+  },
+  "atlas": "assets/planets/locked/textures/impostors.png",
+  "assets": [
+    {
+      "id": "locked_flora_001",
+      "category": "flora",
+      "name": "Twilight starwort",
+      "height": 0.21,
+      "model": "assets/planets/locked/flora/locked_flora_001.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_001.png",
+      "card": [
+        0.280425,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.55,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.07000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_002",
+      "category": "flora",
+      "name": "Twilight cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/locked/flora/locked_flora_002.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_002.png",
+      "card": [
+        0.378391,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.77,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "forest",
+          "fen"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.29000000000000004,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_003",
+      "category": "flora",
+      "name": "Twilight vault tree",
+      "height": 16.4579,
+      "model": "assets/planets/locked/flora/locked_flora_003.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_003.png",
+      "card": [
+        19.752178,
+        17.508404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0109,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 7.9,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.16000000000000003,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_004",
+      "category": "flora",
+      "name": "Twilight ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/locked/flora/locked_flora_004.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_004.png",
+      "card": [
+        0.976857,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.88
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_005",
+      "category": "flora",
+      "name": "Twilight brush reed",
+      "height": 1.5877,
+      "model": "assets/planets/locked/flora/locked_flora_005.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_005.png",
+      "card": [
+        2.446154,
+        1.689043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.89,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "specialist",
+        "collision": 0.052,
+        "flex": 0.1134,
+        "biomes": [
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.762,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.41000000000000003,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_006",
+      "category": "flora",
+      "name": "Twilight scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/locked/flora/locked_flora_006.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_006.png",
+      "card": [
+        0.950546,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.32,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "upland",
+          "tundra"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          252,
+          332
+        ],
+        "wet": [
+          0,
+          0.8
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_007",
+      "category": "flora",
+      "name": "Twilight fork scrub",
+      "height": 2.033,
+      "model": "assets/planets/locked/flora/locked_flora_007.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_007.png",
+      "card": [
+        3.703604,
+        2.162766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0885,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.976,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.71
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_008",
+      "category": "flora",
+      "name": "Twilight twining runner",
+      "height": 2.5655,
+      "model": "assets/planets/locked/flora/locked_flora_008.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_008.png",
+      "card": [
+        2.762054,
+        2.729255
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.72,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0702,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 1.231,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.24,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_009",
+      "category": "flora",
+      "name": "Twilight gill hood",
+      "height": 0.42,
+      "model": "assets/planets/locked/flora/locked_flora_009.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_009.png",
+      "card": [
+        1.513324,
+        0.446808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.87,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "forest",
+          "fen"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.39,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_010",
+      "category": "flora",
+      "name": "Twilight shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/locked/flora/locked_flora_010.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_010.png",
+      "card": [
+        2.533818,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.65,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.17000000000000004,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_011",
+      "category": "flora",
+      "name": "Twilight antler reef",
+      "height": 1.307,
+      "model": "assets/planets/locked/flora/locked_flora_011.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_011.png",
+      "card": [
+        1.926605,
+        1.390426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "reef",
+        "humidity": 0.92,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.1377,
+        "biomes": [
+          "basin",
+          "fen"
+        ],
+        "spacing": 0.627,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.44000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_012",
+      "category": "flora",
+      "name": "Twilight bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/locked/flora/locked_flora_012.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_012.png",
+      "card": [
+        1.868059,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.98,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.235,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.5,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Gas chambers keep the radial colony at the illuminated fluid interface. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_013",
+      "category": "flora",
+      "name": "Twilight barrel store",
+      "height": 0.93,
+      "model": "assets/planets/locked/flora/locked_flora_013.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_013.png",
+      "card": [
+        1.6226,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.12,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.6
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_014",
+      "category": "flora",
+      "name": "Twilight sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/locked/flora/locked_flora_014.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_014.png",
+      "card": [
+        2.286697,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.27,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.75
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_015",
+      "category": "flora",
+      "name": "Twilight lace fern",
+      "height": 0.84,
+      "model": "assets/planets/locked/flora/locked_flora_015.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_015.png",
+      "card": [
+        2.035135,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.83,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "fen",
+          "forest"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.35,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_016",
+      "category": "flora",
+      "name": "Twilight fan shrub",
+      "height": 2.246,
+      "model": "assets/planets/locked/flora/locked_flora_016.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_016.png",
+      "card": [
+        6.070727,
+        2.389362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0801,
+        "biomes": [
+          "meadow"
+        ],
+        "spacing": 1.078,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.94
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_017",
+      "category": "flora",
+      "name": "Twilight spore mace",
+      "height": 0.52,
+      "model": "assets/planets/locked/flora/locked_flora_017.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_017.png",
+      "card": [
+        0.737491,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.52,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.040000000000000036,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_018",
+      "category": "flora",
+      "name": "Twilight creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/locked/flora/locked_flora_018.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_018.png",
+      "card": [
+        2.336611,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.67,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.19000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_019",
+      "category": "flora",
+      "name": "Twilight cup trap",
+      "height": 0.79,
+      "model": "assets/planets/locked/flora/locked_flora_019.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_019.png",
+      "card": [
+        1.905383,
+        0.840425
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.16000000000000003,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_020",
+      "category": "flora",
+      "name": "Twilight needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/locked/flora/locked_flora_020.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_020.png",
+      "card": [
+        0.273384,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.28,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          252,
+          332
+        ],
+        "wet": [
+          0,
+          0.76
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_021",
+      "category": "flora",
+      "name": "Twilight pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/locked/flora/locked_flora_021.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_021.png",
+      "card": [
+        1.226853,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "meadow"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.010000000000000009,
+          0.97
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_022",
+      "category": "flora",
+      "name": "Twilight bead vine",
+      "height": 1.0843,
+      "model": "assets/planets/locked/flora/locked_flora_022.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_022.png",
+      "card": [
+        1.203498,
+        1.153511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shade",
+        "humidity": 0.76,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.166,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 0.52,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.28,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_023",
+      "category": "flora",
+      "name": "Twilight plate reef",
+      "height": 0.64,
+      "model": "assets/planets/locked/flora/locked_flora_023.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_023.png",
+      "card": [
+        4.140076,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.96,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 1.28,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.48,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_024",
+      "category": "flora",
+      "name": "Twilight stilt tree",
+      "height": 6.0023,
+      "model": "assets/planets/locked/flora/locked_flora_024.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_024.png",
+      "card": [
+        6.139581,
+        6.385425
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "shore",
+        "humidity": 0.8,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "specialist",
+        "collision": 0.052,
+        "flex": 0.03,
+        "biomes": [
+          "shore",
+          "fen"
+        ],
+        "spacing": 2.881,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.32000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_025",
+      "category": "flora",
+      "name": "Twilight spire conifer",
+      "height": 12.5855,
+      "model": "assets/planets/locked/flora/locked_flora_025.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_025.png",
+      "card": [
+        7.974634,
+        13.388829
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.45,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0143,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 6.041,
+        "cluster": 1,
+        "kelvin": [
+          252,
+          332
+        ],
+        "wet": [
+          0,
+          0.9299999999999999
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_026",
+      "category": "flora",
+      "name": "Twilight parasol tree",
+      "height": 8.713,
+      "model": "assets/planets/locked/flora/locked_flora_026.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_026.png",
+      "card": [
+        15.442009,
+        9.269149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "arid",
+        "humidity": 0.3,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0207,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 4.182,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.78
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_027",
+      "category": "flora",
+      "name": "Twilight pendant tree",
+      "height": 10.6493,
+      "model": "assets/planets/locked/flora/locked_flora_027.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_027.png",
+      "card": [
+        12.675807,
+        11.329042
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.81,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0169,
+        "biomes": [
+          "fen"
+        ],
+        "spacing": 5.112,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.33000000000000007,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_028",
+      "category": "flora",
+      "name": "Twilight screw tree",
+      "height": 7.164,
+      "model": "assets/planets/locked/flora/locked_flora_028.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_028.png",
+      "card": [
+        7.880972,
+        7.621277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.48,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0251,
+        "biomes": [
+          "upland",
+          "meadow"
+        ],
+        "spacing": 3.439,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.96
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_029",
+      "category": "flora",
+      "name": "Twilight buttress elder",
+      "height": 30.9796,
+      "model": "assets/planets/locked/flora/locked_flora_029.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_029.png",
+      "card": [
+        46.545788,
+        32.957024
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.74,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.0058,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.26,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_flora_030",
+      "category": "flora",
+      "name": "Twilight nursery clump",
+      "height": 4.0661,
+      "model": "assets/planets/locked/flora/locked_flora_030.glb",
+      "sprite": "assets/planets/locked/flora/locked_flora_030.png",
+      "card": [
+        2.87687,
+        4.325638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.61,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0443,
+        "biomes": [
+          "meadow",
+          "fen"
+        ],
+        "spacing": 1.952,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.13,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. Persistent low-angle illumination favours side-facing collectors near the terminator. Separated vanes let moving fluid pass between collectors."
+    },
+    {
+      "id": "locked_rocks_001",
+      "category": "rocks",
+      "name": "Twilight pumice pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/locked/rocks/locked_rocks_001.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_001.png",
+      "card": [
+        0.618802,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated contact during transport rounds loose fragments and sorts them into low clusters. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_002",
+      "category": "rocks",
+      "name": "Twilight basalt joint block",
+      "height": 1.45,
+      "model": "assets/planets/locked/rocks/locked_rocks_002.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_002.png",
+      "card": [
+        3.308005,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_003",
+      "category": "rocks",
+      "name": "Twilight calcite prism group",
+      "height": 0.67,
+      "model": "assets/planets/locked/rocks/locked_rocks_003.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_003.png",
+      "card": [
+        1.305954,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Growth from a supersaturated fluid exposes crystal faces on crowded parallel prisms. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_004",
+      "category": "rocks",
+      "name": "Twilight andesite rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/locked/rocks/locked_rocks_004.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_004.png",
+      "card": [
+        2.386102,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_005",
+      "category": "rocks",
+      "name": "Twilight tuff tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/locked/rocks/locked_rocks_005.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_005.png",
+      "card": [
+        5.762905,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_006",
+      "category": "rocks",
+      "name": "Twilight chert split nodule",
+      "height": 0.81,
+      "model": "assets/planets/locked/rocks/locked_rocks_006.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_006.png",
+      "card": [
+        2.540067,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_007",
+      "category": "rocks",
+      "name": "Twilight quartz geode window",
+      "height": 1.1,
+      "model": "assets/planets/locked/rocks/locked_rocks_007.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_007.png",
+      "card": [
+        2.272523,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystals grow inwards from the walls of a fluid or vapour filled cavity. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_008",
+      "category": "rocks",
+      "name": "Twilight gypsum blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/locked/rocks/locked_rocks_008.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_008.png",
+      "card": [
+        0.771657,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_009",
+      "category": "rocks",
+      "name": "Twilight basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/locked/rocks/locked_rocks_009.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_009.png",
+      "card": [
+        9.027002,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_010",
+      "category": "rocks",
+      "name": "Twilight silica vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/locked/rocks/locked_rocks_010.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_010.png",
+      "card": [
+        6.057062,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A contrasting infill traces tensile cracks across a fractured exposure. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_011",
+      "category": "rocks",
+      "name": "Twilight calcite concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/locked/rocks/locked_rocks_011.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_011.png",
+      "card": [
+        1.414225,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Cement or frost accretion around separate nuclei builds rounded nodules. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_012",
+      "category": "rocks",
+      "name": "Twilight ash laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/locked/rocks/locked_rocks_012.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_012.png",
+      "card": [
+        8.700521,
+        1.914894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_013",
+      "category": "rocks",
+      "name": "Twilight tuff breccia",
+      "height": 1.03,
+      "model": "assets/planets/locked/rocks/locked_rocks_013.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_013.png",
+      "card": [
+        2.330698,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_014",
+      "category": "rocks",
+      "name": "Twilight hoarfrost spray",
+      "height": 0.33,
+      "model": "assets/planets/locked/rocks/locked_rocks_014.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_014.png",
+      "card": [
+        0.495267,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "locked_rocks_015",
+      "category": "rocks",
+      "name": "Twilight dacite block train",
+      "height": 2.23,
+      "model": "assets/planets/locked/rocks/locked_rocks_015.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_015.png",
+      "card": [
+        9.206046,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_016",
+      "category": "rocks",
+      "name": "Twilight mica flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/locked/rocks/locked_rocks_016.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_016.png",
+      "card": [
+        3.96463,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_017",
+      "category": "rocks",
+      "name": "Twilight scoria porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/locked/rocks/locked_rocks_017.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_017.png",
+      "card": [
+        1.493724,
+        0.765957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_018",
+      "category": "rocks",
+      "name": "Twilight gypsum radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/locked/rocks/locked_rocks_018.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_018.png",
+      "card": [
+        0.470078,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Competing plates nucleate at a shared centre and diverge as they grow. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_019",
+      "category": "rocks",
+      "name": "Twilight andesite fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/locked/rocks/locked_rocks_019.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_019.png",
+      "card": [
+        2.911417,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.3939,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_020",
+      "category": "rocks",
+      "name": "Twilight chert banded lens",
+      "height": 0.89,
+      "model": "assets/planets/locked/rocks/locked_rocks_020.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_020.png",
+      "card": [
+        2.084837,
+        0.946809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_021",
+      "category": "rocks",
+      "name": "Twilight basalt rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/locked/rocks/locked_rocks_021.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_021.png",
+      "card": [
+        5.093132,
+        2.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_022",
+      "category": "rocks",
+      "name": "Twilight stepped ice",
+      "height": 0.48,
+      "model": "assets/planets/locked/rocks/locked_rocks_022.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_022.png",
+      "card": [
+        1.968636,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "locked_rocks_023",
+      "category": "rocks",
+      "name": "Twilight clay mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/locked/rocks/locked_rocks_023.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_023.png",
+      "card": [
+        4.622267,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_024",
+      "category": "rocks",
+      "name": "Twilight silica sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/locked/rocks/locked_rocks_024.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_024.png",
+      "card": [
+        1.484234,
+        0.734043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Material condensing near an outlet accumulates in successive bulbous coats. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_025",
+      "category": "rocks",
+      "name": "Twilight ice twins",
+      "height": 0.91,
+      "model": "assets/planets/locked/rocks/locked_rocks_025.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_025.png",
+      "card": [
+        0.73785,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "locked_rocks_026",
+      "category": "rocks",
+      "name": "Twilight lava striated boss",
+      "height": 1.28,
+      "model": "assets/planets/locked/rocks/locked_rocks_026.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_026.png",
+      "card": [
+        3.022307,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_027",
+      "category": "rocks",
+      "name": "Twilight basalt scree cone",
+      "height": 1.36,
+      "model": "assets/planets/locked/rocks/locked_rocks_027.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_027.png",
+      "card": [
+        8.704034,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_028",
+      "category": "rocks",
+      "name": "Twilight magnetite intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/locked/rocks/locked_rocks_028.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_028.png",
+      "card": [
+        15.870378,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_rocks_029",
+      "category": "rocks",
+      "name": "Twilight rime aggregate",
+      "height": 0.23,
+      "model": "assets/planets/locked/rocks/locked_rocks_029.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_029.png",
+      "card": [
+        0.516112,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "locked_rocks_030",
+      "category": "rocks",
+      "name": "Twilight andesite shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/locked/rocks/locked_rocks_030.glb",
+      "sprite": "assets/planets/locked/rocks/locked_rocks_030.png",
+      "card": [
+        1.400043,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_001",
+      "category": "formations",
+      "name": "Twilight arch",
+      "height": 11.7286,
+      "model": "assets/planets/locked/formations/locked_formations_001.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_001.png",
+      "card": [
+        35.037769,
+        12.477234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_002",
+      "category": "formations",
+      "name": "Twilight rim crater",
+      "height": 2.3457,
+      "model": "assets/planets/locked/formations/locked_formations_002.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_002.png",
+      "card": [
+        22.437447,
+        2.495425
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.651,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_003",
+      "category": "formations",
+      "name": "Twilight needle",
+      "height": 22.4799,
+      "model": "assets/planets/locked/formations/locked_formations_003.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_003.png",
+      "card": [
+        33.432842,
+        23.914787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3421,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_004",
+      "category": "formations",
+      "name": "Twilight tiered basin",
+      "height": 4.0073,
+      "model": "assets/planets/locked/formations/locked_formations_004.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_004.png",
+      "card": [
+        33.363094,
+        4.263085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 4.528,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Successive episodes of filling and retreat mark nested levels on a basin wall. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_005",
+      "category": "formations",
+      "name": "Twilight slot canyon",
+      "height": 9.5784,
+      "model": "assets/planets/locked/formations/locked_formations_005.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_005.png",
+      "card": [
+        52.144638,
+        10.189787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 10.824,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_006",
+      "category": "formations",
+      "name": "Twilight rim vent",
+      "height": 2.0525,
+      "model": "assets/planets/locked/formations/locked_formations_006.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_006.png",
+      "card": [
+        5.369607,
+        2.183511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.319,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_007",
+      "category": "formations",
+      "name": "Twilight joint cave",
+      "height": 6.4507,
+      "model": "assets/planets/locked/formations/locked_formations_007.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_007.png",
+      "card": [
+        19.667242,
+        6.862447
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 7.289,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_008",
+      "category": "formations",
+      "name": "Twilight pressure ridge",
+      "height": 3.1276,
+      "model": "assets/planets/locked/formations/locked_formations_008.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_008.png",
+      "card": [
+        10.625238,
+        3.327234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.14,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 3.534,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "locked_formations_009",
+      "category": "formations",
+      "name": "Twilight collapse sinkhole",
+      "height": 4.6914,
+      "model": "assets/planets/locked/formations/locked_formations_009.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_009.png",
+      "card": [
+        25.007759,
+        4.990851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.301,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_010",
+      "category": "formations",
+      "name": "Twilight fracture swarm",
+      "height": 1.212,
+      "model": "assets/planets/locked/formations/locked_formations_010.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_010.png",
+      "card": [
+        7.080135,
+        1.289362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.37,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_011",
+      "category": "formations",
+      "name": "Twilight hoodoo",
+      "height": 8.21,
+      "model": "assets/planets/locked/formations/locked_formations_011.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_011.png",
+      "card": [
+        14.230756,
+        8.734042
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3987,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 9.277,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_012",
+      "category": "formations",
+      "name": "Twilight lobate tongue",
+      "height": 1.7984,
+      "model": "assets/planets/locked/formations/locked_formations_012.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_012.png",
+      "card": [
+        9.107539,
+        1.913192
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 2.032,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_013",
+      "category": "formations",
+      "name": "Twilight fan apron",
+      "height": 0.8015,
+      "model": "assets/planets/locked/formations/locked_formations_013.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_013.png",
+      "card": [
+        8.961625,
+        0.85266
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.906,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_014",
+      "category": "formations",
+      "name": "Twilight nested caldera",
+      "height": 17.5929,
+      "model": "assets/planets/locked/formations/locked_formations_014.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_014.png",
+      "card": [
+        136.281265,
+        18.715851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_015",
+      "category": "formations",
+      "name": "Twilight mesa",
+      "height": 13.6834,
+      "model": "assets/planets/locked/formations/locked_formations_015.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_015.png",
+      "card": [
+        67.491066,
+        14.556808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_016",
+      "category": "formations",
+      "name": "Twilight sawtooth divide",
+      "height": 20.5251,
+      "model": "assets/planets/locked/formations/locked_formations_016.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_016.png",
+      "card": [
+        87.380867,
+        21.835213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Offset joint sets leave pointed summits along a narrow drainage divide. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_017",
+      "category": "formations",
+      "name": "Twilight sastrugi",
+      "height": 0.2248,
+      "model": "assets/planets/locked/formations/locked_formations_017.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_017.png",
+      "card": [
+        8.069231,
+        0.239149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.254,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "locked_formations_018",
+      "category": "formations",
+      "name": "Twilight terrace flight",
+      "height": 3.5186,
+      "model": "assets/planets/locked/formations/locked_formations_018.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_018.png",
+      "card": [
+        21.834873,
+        3.743191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 3.976,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated changes of base level cut a staircase of exposed benches. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_019",
+      "category": "formations",
+      "name": "Twilight hollow cone",
+      "height": 7.6236,
+      "model": "assets/planets/locked/formations/locked_formations_019.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_019.png",
+      "card": [
+        33.022221,
+        8.110212
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 8.615,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_020",
+      "category": "formations",
+      "name": "Twilight sinuous channel",
+      "height": 2.8344,
+      "model": "assets/planets/locked/formations/locked_formations_020.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_020.png",
+      "card": [
+        32.655323,
+        3.015319
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 3.203,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Flow focused into a shallow trough leaves two curving lateral levees. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_021",
+      "category": "formations",
+      "name": "Twilight slump blocks",
+      "height": 5.7666,
+      "model": "assets/planets/locked/formations/locked_formations_021.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_021.png",
+      "card": [
+        31.778778,
+        6.134681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 6.516,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_022",
+      "category": "formations",
+      "name": "Twilight buttress wall",
+      "height": 11.3377,
+      "model": "assets/planets/locked/formations/locked_formations_022.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_022.png",
+      "card": [
+        49.96104,
+        12.061383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_023",
+      "category": "formations",
+      "name": "Twilight dome field",
+      "height": 5.0824,
+      "model": "assets/planets/locked/formations/locked_formations_023.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_023.png",
+      "card": [
+        31.843859,
+        5.406808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.743,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_024",
+      "category": "formations",
+      "name": "Twilight radial ejecta",
+      "height": 1.0751,
+      "model": "assets/planets/locked/formations/locked_formations_024.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_024.png",
+      "card": [
+        9.138198,
+        1.143723
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 3.1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.215,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_025",
+      "category": "formations",
+      "name": "Twilight cleft tower",
+      "height": 16.1269,
+      "model": "assets/planets/locked/formations/locked_formations_025.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_025.png",
+      "card": [
+        24.059526,
+        17.156277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3431,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_026",
+      "category": "formations",
+      "name": "Twilight scalloped scarp",
+      "height": 6.353,
+      "model": "assets/planets/locked/formations/locked_formations_026.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_026.png",
+      "card": [
+        42.779823,
+        6.758511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 278,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 7.179,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_027",
+      "category": "formations",
+      "name": "Twilight frost polygons",
+      "height": 0.4691,
+      "model": "assets/planets/locked/formations/locked_formations_027.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_027.png",
+      "card": [
+        21.310108,
+        0.499043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.53,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "locked_formations_028",
+      "category": "formations",
+      "name": "Twilight talus chute",
+      "height": 3.0299,
+      "model": "assets/planets/locked/formations/locked_formations_028.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_028.png",
+      "card": [
+        13.439115,
+        3.223298
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.424,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_029",
+      "category": "formations",
+      "name": "Twilight pierced fin",
+      "height": 9.7739,
+      "model": "assets/planets/locked/formations/locked_formations_029.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_029.png",
+      "card": [
+        53.64069,
+        10.397766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 11.045,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    },
+    {
+      "id": "locked_formations_030",
+      "category": "formations",
+      "name": "Twilight summit complex",
+      "height": 36.1633,
+      "model": "assets/planets/locked/formations/locked_formations_030.glb",
+      "sprite": "assets/planets/locked/formations/locked_formations_030.png",
+      "card": [
+        97.857628,
+        38.471596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 266,
+        "tolerance": 36,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. Thermal gradients fracture the rock and meltwater incises the twilight belt."
+    }
+  ],
+  "normal": "assets/planets/locked/textures/normal.png",
+  "roughness": "assets/planets/locked/textures/roughness.png",
+  "albedo": "assets/planets/locked/textures/albedo.png"
+}

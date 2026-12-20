@@ -1,0 +1,5359 @@
+{
+  "id": "venusian",
+  "profile": {
+    "referenceGravity": 0.91,
+    "bar": 92,
+    "kelvin": 735,
+    "solvent": "hypothetical cloud droplets",
+    "environment": "hot",
+    "context": "Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+  },
+  "rules": {
+    "cover": [
+      0.09,
+      0.17,
+      0.12
+    ],
+    "stone": 1.16,
+    "relief": 1.37,
+    "patch": 107,
+    "dominant": "Tessera spire conifer",
+    "landmark": "Tessera pressure folds",
+    "gravity": 0.91,
+    "air": 92,
+    "mode": "hot",
+    "growth": "chimney",
+    "fracture": "slab",
+    "dip": 0.39,
+    "roughness": 0.79,
+    "transmission": 0.09,
+    "aquatic": false
+  },
+  "atlas": "assets/planets/venusian/textures/impostors.png",
+  "assets": [
+    {
+      "id": "venusian_flora_001",
+      "category": "flora",
+      "name": "Tessera starwort",
+      "height": 0.21,
+      "model": "assets/planets/venusian/flora/venusian_flora_001.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_001.png",
+      "card": [
+        0.158439,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.275,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          581.4,
+          888.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_002",
+      "category": "flora",
+      "name": "Tessera cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/venusian/flora/venusian_flora_002.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_002.png",
+      "card": [
+        0.238437,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.385,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          581.4,
+          888.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_003",
+      "category": "flora",
+      "name": "Tessera vault tree",
+      "height": 9.6547,
+      "model": "assets/planets/venusian/flora/venusian_flora_003.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_003.png",
+      "card": [
+        5.917164,
+        10.270958
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.32,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0186,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 4.634,
+        "cluster": 1,
+        "kelvin": [
+          581.4,
+          888.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_004",
+      "category": "flora",
+      "name": "Tessera ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/venusian/flora/venusian_flora_004.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_004.png",
+      "card": [
+        0.493063,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.2,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          581.4,
+          888.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_005",
+      "category": "flora",
+      "name": "Tessera brush reed",
+      "height": 0.9314,
+      "model": "assets/planets/venusian/flora/venusian_flora_005.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_005.png",
+      "card": [
+        0.643507,
+        0.990851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.445,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1933,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.447,
+        "cluster": 7,
+        "kelvin": [
+          581.4,
+          888.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_006",
+      "category": "flora",
+      "name": "Tessera scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/venusian/flora/venusian_flora_006.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_006.png",
+      "card": [
+        0.48224,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.16,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          569.4,
+          876.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_007",
+      "category": "flora",
+      "name": "Tessera fork scrub",
+      "height": 1.1926,
+      "model": "assets/planets/venusian/flora/venusian_flora_007.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_007.png",
+      "card": [
+        1.141342,
+        1.268723
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.115,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 747,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1509,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.572,
+        "cluster": 3,
+        "kelvin": [
+          593.4,
+          900.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_008",
+      "category": "flora",
+      "name": "Tessera twining runner",
+      "height": 1.505,
+      "model": "assets/planets/venusian/flora/venusian_flora_008.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_008.png",
+      "card": [
+        1.094257,
+        1.601064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.36,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.1196,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.722,
+        "cluster": 3,
+        "kelvin": [
+          581.4,
+          888.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_009",
+      "category": "flora",
+      "name": "Tessera gill hood",
+      "height": 0.42,
+      "model": "assets/planets/venusian/flora/venusian_flora_009.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_009.png",
+      "card": [
+        0.65088,
+        0.446808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.435,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          581.4,
+          888.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_010",
+      "category": "flora",
+      "name": "Tessera shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/venusian/flora/venusian_flora_010.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_010.png",
+      "card": [
+        1.194579,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.325,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          581.4,
+          888.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_011",
+      "category": "flora",
+      "name": "Tessera antler reef",
+      "height": 0.7667,
+      "model": "assets/planets/venusian/flora/venusian_flora_011.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_011.png",
+      "card": [
+        0.718051,
+        0.815638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "reef",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2348,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.368,
+        "cluster": 7,
+        "kelvin": [
+          581.4,
+          888.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_012",
+      "category": "flora",
+      "name": "Tessera bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/venusian/flora/venusian_flora_012.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_012.png",
+      "card": [
+        0.7572,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.235,
+        "cluster": 7,
+        "kelvin": [
+          581.4,
+          888.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "This buoyant dispersal form is reconstructed at a former or hypothetical fluid interface. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_013",
+      "category": "flora",
+      "name": "Tessera barrel store",
+      "height": 0.93,
+      "model": "assets/planets/venusian/flora/venusian_flora_013.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_013.png",
+      "card": [
+        1.154311,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.06,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 747,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          593.4,
+          900.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_014",
+      "category": "flora",
+      "name": "Tessera sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/venusian/flora/venusian_flora_014.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_014.png",
+      "card": [
+        1.022238,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.135,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 747,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          593.4,
+          900.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_015",
+      "category": "flora",
+      "name": "Tessera lace fern",
+      "height": 0.84,
+      "model": "assets/planets/venusian/flora/venusian_flora_015.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_015.png",
+      "card": [
+        1.249697,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.415,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          581.4,
+          888.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_016",
+      "category": "flora",
+      "name": "Tessera fan shrub",
+      "height": 1.3176,
+      "model": "assets/planets/venusian/flora/venusian_flora_016.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_016.png",
+      "card": [
+        2.222295,
+        1.401702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.1366,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.632,
+        "cluster": 3,
+        "kelvin": [
+          581.4,
+          888.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_017",
+      "category": "flora",
+      "name": "Tessera spore mace",
+      "height": 0.52,
+      "model": "assets/planets/venusian/flora/venusian_flora_017.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_017.png",
+      "card": [
+        0.541794,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.26,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          581.4,
+          888.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_018",
+      "category": "flora",
+      "name": "Tessera creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/venusian/flora/venusian_flora_018.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_018.png",
+      "card": [
+        0.770487,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.335,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          581.4,
+          888.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_019",
+      "category": "flora",
+      "name": "Tessera cup trap",
+      "height": 0.79,
+      "model": "assets/planets/venusian/flora/venusian_flora_019.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_019.png",
+      "card": [
+        1.057446,
+        0.840426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.32,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 747,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          593.4,
+          900.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_020",
+      "category": "flora",
+      "name": "Tessera needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/venusian/flora/venusian_flora_020.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_020.png",
+      "card": [
+        0.203676,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.14,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          569.4,
+          876.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_021",
+      "category": "flora",
+      "name": "Tessera pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/venusian/flora/venusian_flora_021.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_021.png",
+      "card": [
+        0.874609,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.245,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          581.4,
+          888.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_022",
+      "category": "flora",
+      "name": "Tessera bead vine",
+      "height": 0.6361,
+      "model": "assets/planets/venusian/flora/venusian_flora_022.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_022.png",
+      "card": [
+        0.473921,
+        0.676702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.38,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.305,
+        "cluster": 7,
+        "kelvin": [
+          581.4,
+          888.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_023",
+      "category": "flora",
+      "name": "Tessera plate reef",
+      "height": 0.64,
+      "model": "assets/planets/venusian/flora/venusian_flora_023.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_023.png",
+      "card": [
+        2.828278,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shore",
+        "humidity": 0.48,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 1.28,
+        "cluster": 7,
+        "kelvin": [
+          581.4,
+          888.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_024",
+      "category": "flora",
+      "name": "Tessera stilt tree",
+      "height": 3.5211,
+      "model": "assets/planets/venusian/flora/venusian_flora_024.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_024.png",
+      "card": [
+        2.265039,
+        3.745851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0511,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 1.69,
+        "cluster": 3,
+        "kelvin": [
+          581.4,
+          888.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_025",
+      "category": "flora",
+      "name": "Tessera spire conifer",
+      "height": 7.383,
+      "model": "assets/planets/venusian/flora/venusian_flora_025.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_025.png",
+      "card": [
+        5.385508,
+        7.854255
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.225,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0244,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 3.544,
+        "cluster": 1,
+        "kelvin": [
+          569.4,
+          876.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_026",
+      "category": "flora",
+      "name": "Tessera parasol tree",
+      "height": 5.1113,
+      "model": "assets/planets/venusian/flora/venusian_flora_026.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_026.png",
+      "card": [
+        2.841297,
+        5.437553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "arid",
+        "humidity": 0.15,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 747,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0352,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 2.453,
+        "cluster": 3,
+        "kelvin": [
+          593.4,
+          900.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_027",
+      "category": "flora",
+      "name": "Tessera pendant tree",
+      "height": 6.2471,
+      "model": "assets/planets/venusian/flora/venusian_flora_027.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_027.png",
+      "card": [
+        4.070542,
+        6.645851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.405,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0288,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.999,
+        "cluster": 1,
+        "kelvin": [
+          581.4,
+          888.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_028",
+      "category": "flora",
+      "name": "Tessera screw tree",
+      "height": 4.2026,
+      "model": "assets/planets/venusian/flora/venusian_flora_028.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_028.png",
+      "card": [
+        2.734889,
+        4.470851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0428,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 2.017,
+        "cluster": 3,
+        "kelvin": [
+          569.4,
+          876.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_029",
+      "category": "flora",
+      "name": "Tessera buttress elder",
+      "height": 18.1735,
+      "model": "assets/planets/venusian/flora/venusian_flora_029.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_029.png",
+      "card": [
+        10.969634,
+        19.333511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.37,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.0099,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 8.723,
+        "cluster": 1,
+        "kelvin": [
+          581.4,
+          888.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_flora_030",
+      "category": "flora",
+      "name": "Tessera nursery clump",
+      "height": 2.3853,
+      "model": "assets/planets/venusian/flora/venusian_flora_030.glb",
+      "sprite": "assets/planets/venusian/flora/venusian_flora_030.png",
+      "card": [
+        1.842581,
+        2.537553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.305,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0755,
+        "biomes": [
+          "steppe",
+          "vent"
+        ],
+        "spacing": 1.145,
+        "cluster": 3,
+        "kelvin": [
+          581.4,
+          888.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. Cloud reconstructions assume unusually dilute droplets because the hot carbon dioxide surface excludes known life. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "venusian_rocks_001",
+      "category": "rocks",
+      "name": "Tessera basalt pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_001.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_001.png",
+      "card": [
+        0.47593,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated fragmentation and local settling collect worn grains in low pockets. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_002",
+      "category": "rocks",
+      "name": "Tessera obsidian joint block",
+      "height": 1.45,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_002.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_002.png",
+      "card": [
+        3.69987,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_003",
+      "category": "rocks",
+      "name": "Tessera anhydrite prism group",
+      "height": 0.67,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_003.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_003.png",
+      "card": [
+        1.767167,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_004",
+      "category": "rocks",
+      "name": "Tessera basalt rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_004.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_004.png",
+      "card": [
+        2.183868,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_005",
+      "category": "rocks",
+      "name": "Tessera lava tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_005.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_005.png",
+      "card": [
+        5.264868,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_006",
+      "category": "rocks",
+      "name": "Tessera anhydrite split nodule",
+      "height": 0.81,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_006.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_006.png",
+      "card": [
+        2.597166,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_007",
+      "category": "rocks",
+      "name": "Tessera pyroxene geode window",
+      "height": 1.1,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_007.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_007.png",
+      "card": [
+        1.899821,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_008",
+      "category": "rocks",
+      "name": "Tessera feldspar blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_008.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_008.png",
+      "card": [
+        0.907893,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_009",
+      "category": "rocks",
+      "name": "Tessera basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_009.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_009.png",
+      "card": [
+        6.907415,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_010",
+      "category": "rocks",
+      "name": "Tessera anhydrite vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_010.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_010.png",
+      "card": [
+        7.565465,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_011",
+      "category": "rocks",
+      "name": "Tessera lava concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_011.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_011.png",
+      "card": [
+        1.493785,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_012",
+      "category": "rocks",
+      "name": "Tessera basalt laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_012.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_012.png",
+      "card": [
+        12.190564,
+        1.914894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_013",
+      "category": "rocks",
+      "name": "Tessera breccia breccia",
+      "height": 1.03,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_013.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_013.png",
+      "card": [
+        2.319057,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_014",
+      "category": "rocks",
+      "name": "Tessera pyroxene needle spray",
+      "height": 0.33,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_014.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_014.png",
+      "card": [
+        0.566323,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fast growth along a preferred axis outpaces thickening of narrow crystals. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_015",
+      "category": "rocks",
+      "name": "Tessera andesite block train",
+      "height": 2.23,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_015.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_015.png",
+      "card": [
+        7.374256,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_016",
+      "category": "rocks",
+      "name": "Tessera glass flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_016.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_016.png",
+      "card": [
+        2.921006,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_017",
+      "category": "rocks",
+      "name": "Tessera scoria porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_017.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_017.png",
+      "card": [
+        1.50229,
+        0.765957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 747,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_018",
+      "category": "rocks",
+      "name": "Tessera feldspar radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_018.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_018.png",
+      "card": [
+        0.621659,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_019",
+      "category": "rocks",
+      "name": "Tessera lava fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_019.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_019.png",
+      "card": [
+        2.610319,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.3532,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_020",
+      "category": "rocks",
+      "name": "Tessera pyroxene banded lens",
+      "height": 0.89,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_020.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_020.png",
+      "card": [
+        2.71032,
+        0.946809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_021",
+      "category": "rocks",
+      "name": "Tessera basalt rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_021.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_021.png",
+      "card": [
+        6.156094,
+        2.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_022",
+      "category": "rocks",
+      "name": "Tessera feldspar step crystal",
+      "height": 0.48,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_022.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_022.png",
+      "card": [
+        1.229996,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_023",
+      "category": "rocks",
+      "name": "Tessera lava mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_023.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_023.png",
+      "card": [
+        5.186639,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_024",
+      "category": "rocks",
+      "name": "Tessera basalt sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_024.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_024.png",
+      "card": [
+        1.298244,
+        0.734043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 747,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_025",
+      "category": "rocks",
+      "name": "Tessera feldspar twin prism",
+      "height": 0.91,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_025.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_025.png",
+      "card": [
+        1.554627,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_026",
+      "category": "rocks",
+      "name": "Tessera basalt striated boss",
+      "height": 1.28,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_026.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_026.png",
+      "card": [
+        2.786716,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_027",
+      "category": "rocks",
+      "name": "Tessera lava scree cone",
+      "height": 1.36,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_027.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_027.png",
+      "card": [
+        7.282781,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_028",
+      "category": "rocks",
+      "name": "Tessera gabbro intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_028.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_028.png",
+      "card": [
+        14.74757,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_029",
+      "category": "rocks",
+      "name": "Tessera anhydrite accretion ball",
+      "height": 0.23,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_029.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_029.png",
+      "card": [
+        0.633607,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fine particles agglomerate around a nucleus and acquire a knobbly rind. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_rocks_030",
+      "category": "rocks",
+      "name": "Tessera basalt shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/venusian/rocks/venusian_rocks_030.glb",
+      "sprite": "assets/planets/venusian/rocks/venusian_rocks_030.png",
+      "card": [
+        1.255353,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_001",
+      "category": "formations",
+      "name": "Tessera arch",
+      "height": 12.2747,
+      "model": "assets/planets/venusian/formations/venusian_formations_001.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_001.png",
+      "card": [
+        35.158363,
+        13.058191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_002",
+      "category": "formations",
+      "name": "Tessera rim crater",
+      "height": 2.4549,
+      "model": "assets/planets/venusian/formations/venusian_formations_002.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_002.png",
+      "card": [
+        21.437408,
+        2.611596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.774,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_003",
+      "category": "formations",
+      "name": "Tessera needle",
+      "height": 23.5265,
+      "model": "assets/planets/venusian/formations/venusian_formations_003.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_003.png",
+      "card": [
+        31.447582,
+        25.028193
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3074,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_004",
+      "category": "formations",
+      "name": "Tessera nested scarps",
+      "height": 4.1939,
+      "model": "assets/planets/venusian/formations/venusian_formations_004.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_004.png",
+      "card": [
+        34.933453,
+        4.461596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 4.739,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_005",
+      "category": "formations",
+      "name": "Tessera slot canyon",
+      "height": 10.0243,
+      "model": "assets/planets/venusian/formations/venusian_formations_005.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_005.png",
+      "card": [
+        59.453499,
+        10.664148
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 11.327,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_006",
+      "category": "formations",
+      "name": "Tessera rim vent",
+      "height": 2.1481,
+      "model": "assets/planets/venusian/formations/venusian_formations_006.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_006.png",
+      "card": [
+        5.334801,
+        2.285213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 747,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.427,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_007",
+      "category": "formations",
+      "name": "Tessera lava tube",
+      "height": 6.7511,
+      "model": "assets/planets/venusian/formations/venusian_formations_007.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_007.png",
+      "card": [
+        19.541601,
+        7.182021
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 7.629,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_008",
+      "category": "formations",
+      "name": "Tessera pressure ridge",
+      "height": 3.2733,
+      "model": "assets/planets/venusian/formations/venusian_formations_008.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_008.png",
+      "card": [
+        9.383466,
+        3.482234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 3.699,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Compression shortens a brittle sheet by thrusting overlapping slabs upwards. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_009",
+      "category": "formations",
+      "name": "Tessera collapse sinkhole",
+      "height": 4.9099,
+      "model": "assets/planets/venusian/formations/venusian_formations_009.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_009.png",
+      "card": [
+        26.45294,
+        5.223298
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.548,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_010",
+      "category": "formations",
+      "name": "Tessera fracture swarm",
+      "height": 1.2684,
+      "model": "assets/planets/venusian/formations/venusian_formations_010.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_010.png",
+      "card": [
+        6.437872,
+        1.349362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.433,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_011",
+      "category": "formations",
+      "name": "Tessera hoodoo",
+      "height": 8.5923,
+      "model": "assets/planets/venusian/formations/venusian_formations_011.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_011.png",
+      "card": [
+        22.165722,
+        9.140745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 9.709,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_012",
+      "category": "formations",
+      "name": "Tessera lobate tongue",
+      "height": 1.8821,
+      "model": "assets/planets/venusian/formations/venusian_formations_012.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_012.png",
+      "card": [
+        9.191602,
+        2.002234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 2.127,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_013",
+      "category": "formations",
+      "name": "Tessera fan apron",
+      "height": 0.8388,
+      "model": "assets/planets/venusian/formations/venusian_formations_013.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_013.png",
+      "card": [
+        9.557178,
+        0.89234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.948,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_014",
+      "category": "formations",
+      "name": "Tessera nested caldera",
+      "height": 18.4121,
+      "model": "assets/planets/venusian/formations/venusian_formations_014.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_014.png",
+      "card": [
+        131.532043,
+        19.587339
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 747,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_015",
+      "category": "formations",
+      "name": "Tessera mesa",
+      "height": 14.3205,
+      "model": "assets/planets/venusian/formations/venusian_formations_015.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_015.png",
+      "card": [
+        67.632317,
+        15.234575
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_016",
+      "category": "formations",
+      "name": "Tessera fault divide",
+      "height": 21.4807,
+      "model": "assets/planets/venusian/formations/venusian_formations_016.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_016.png",
+      "card": [
+        79.824844,
+        22.851809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_017",
+      "category": "formations",
+      "name": "Tessera pressure folds",
+      "height": 0.2353,
+      "model": "assets/planets/venusian/formations/venusian_formations_017.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_017.png",
+      "card": [
+        7.926486,
+        0.250319
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 3.1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.266,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_018",
+      "category": "formations",
+      "name": "Tessera fault steps",
+      "height": 3.6824,
+      "model": "assets/planets/venusian/formations/venusian_formations_018.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_018.png",
+      "card": [
+        20.266474,
+        3.917447
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 4.161,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_019",
+      "category": "formations",
+      "name": "Tessera hollow cone",
+      "height": 7.9786,
+      "model": "assets/planets/venusian/formations/venusian_formations_019.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_019.png",
+      "card": [
+        34.932404,
+        8.487872
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 747,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 9.016,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_020",
+      "category": "formations",
+      "name": "Tessera collapsed conduit",
+      "height": 2.9664,
+      "model": "assets/planets/venusian/formations/venusian_formations_020.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_020.png",
+      "card": [
+        29.534214,
+        3.155745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 3.352,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_021",
+      "category": "formations",
+      "name": "Tessera slump blocks",
+      "height": 6.0351,
+      "model": "assets/planets/venusian/formations/venusian_formations_021.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_021.png",
+      "card": [
+        29.657555,
+        6.420319
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 6.82,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_022",
+      "category": "formations",
+      "name": "Tessera buttress wall",
+      "height": 11.8656,
+      "model": "assets/planets/venusian/formations/venusian_formations_022.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_022.png",
+      "card": [
+        51.592327,
+        12.622978
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_023",
+      "category": "formations",
+      "name": "Tessera dome field",
+      "height": 5.319,
+      "model": "assets/planets/venusian/formations/venusian_formations_023.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_023.png",
+      "card": [
+        29.307096,
+        5.65851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 6.01,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_024",
+      "category": "formations",
+      "name": "Tessera radial ejecta",
+      "height": 1.1252,
+      "model": "assets/planets/venusian/formations/venusian_formations_024.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_024.png",
+      "card": [
+        10.602013,
+        1.197021
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.271,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_025",
+      "category": "formations",
+      "name": "Tessera cleft tower",
+      "height": 16.8777,
+      "model": "assets/planets/venusian/formations/venusian_formations_025.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_025.png",
+      "card": [
+        28.022425,
+        17.955002
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3819,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_026",
+      "category": "formations",
+      "name": "Tessera scalloped scarp",
+      "height": 6.6488,
+      "model": "assets/planets/venusian/formations/venusian_formations_026.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_026.png",
+      "card": [
+        48.922577,
+        7.073191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 735,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 7.513,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_027",
+      "category": "formations",
+      "name": "Tessera polygon field",
+      "height": 0.491,
+      "model": "assets/planets/venusian/formations/venusian_formations_027.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_027.png",
+      "card": [
+        17.238993,
+        0.52234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.555,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction of a coherent layer concentrates cracks at the edges of polygonal cells. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_028",
+      "category": "formations",
+      "name": "Tessera talus chute",
+      "height": 3.171,
+      "model": "assets/planets/venusian/formations/venusian_formations_028.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_028.png",
+      "card": [
+        13.911383,
+        3.373404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.583,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_029",
+      "category": "formations",
+      "name": "Tessera pierced fin",
+      "height": 10.2289,
+      "model": "assets/planets/venusian/formations/venusian_formations_029.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_029.png",
+      "card": [
+        53.301113,
+        10.881808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 11.559,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    },
+    {
+      "id": "venusian_formations_030",
+      "category": "formations",
+      "name": "Tessera summit complex",
+      "height": 37.847,
+      "model": "assets/planets/venusian/formations/venusian_formations_030.glb",
+      "sprite": "assets/planets/venusian/formations/venusian_formations_030.png",
+      "card": [
+        96.415443,
+        40.262768
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 723,
+        "tolerance": 96,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. Hot dry basalt deforms and reacts with sulfur gases to form anhydrite coatings."
+    }
+  ],
+  "normal": "assets/planets/venusian/textures/normal.png",
+  "roughness": "assets/planets/venusian/textures/roughness.png",
+  "albedo": "assets/planets/venusian/textures/albedo.png"
+}

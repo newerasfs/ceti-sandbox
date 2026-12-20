@@ -1,0 +1,5338 @@
+{
+  "id": "brine",
+  "profile": {
+    "referenceGravity": 0.58,
+    "bar": 0.055,
+    "kelvin": 252,
+    "solvent": "chloride brine",
+    "environment": "salt",
+    "context": "Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+  },
+  "rules": {
+    "cover": [
+      0.73,
+      0.41,
+      0.29
+    ],
+    "stone": 1.18,
+    "relief": 1.16,
+    "patch": 29,
+    "dominant": "Halite pendant tree",
+    "landmark": "Halite fracture swarm",
+    "gravity": 0.58,
+    "air": 0.055,
+    "mode": "salt",
+    "growth": "terrace",
+    "fracture": "cleavage",
+    "dip": 0.32,
+    "roughness": 0.47,
+    "transmission": 0.35,
+    "aquatic": false
+  },
+  "atlas": "assets/planets/brine/textures/impostors.png",
+  "assets": [
+    {
+      "id": "brine_flora_001",
+      "category": "flora",
+      "name": "Halite starwort",
+      "height": 0.21,
+      "model": "assets/planets/brine/flora/brine_flora_001.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_001.png",
+      "card": [
+        0.223879,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.55,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          199.2,
+          304.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_002",
+      "category": "flora",
+      "name": "Halite cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/brine/flora/brine_flora_002.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_002.png",
+      "card": [
+        0.319036,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.77,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          199.2,
+          304.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_003",
+      "category": "flora",
+      "name": "Halite vault tree",
+      "height": 20.459,
+      "model": "assets/planets/brine/flora/brine_flora_003.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_003.png",
+      "card": [
+        13.695683,
+        21.764893
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0088,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 9.82,
+        "cluster": 1,
+        "kelvin": [
+          199.2,
+          304.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_004",
+      "category": "flora",
+      "name": "Halite ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/brine/flora/brine_flora_004.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_004.png",
+      "card": [
+        0.786622,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          199.2,
+          304.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_005",
+      "category": "flora",
+      "name": "Halite brush reed",
+      "height": 1.9737,
+      "model": "assets/planets/brine/flora/brine_flora_005.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_005.png",
+      "card": [
+        1.81118,
+        2.099681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.89,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0912,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.947,
+        "cluster": 3,
+        "kelvin": [
+          199.2,
+          304.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_006",
+      "category": "flora",
+      "name": "Halite scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/brine/flora/brine_flora_006.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_006.png",
+      "card": [
+        0.933548,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.32,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          187.2,
+          292.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_007",
+      "category": "flora",
+      "name": "Halite fork scrub",
+      "height": 2.5273,
+      "model": "assets/planets/brine/flora/brine_flora_007.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_007.png",
+      "card": [
+        3.33413,
+        2.688617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 264,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0712,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 1.213,
+        "cluster": 3,
+        "kelvin": [
+          211.2,
+          316.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_008",
+      "category": "flora",
+      "name": "Halite twining runner",
+      "height": 3.1892,
+      "model": "assets/planets/brine/flora/brine_flora_008.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_008.png",
+      "card": [
+        2.529557,
+        3.392766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.72,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0564,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 1.531,
+        "cluster": 3,
+        "kelvin": [
+          199.2,
+          304.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_009",
+      "category": "flora",
+      "name": "Halite gill hood",
+      "height": 0.42,
+      "model": "assets/planets/brine/flora/brine_flora_009.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_009.png",
+      "card": [
+        0.872714,
+        0.446808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.87,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          199.2,
+          304.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_010",
+      "category": "flora",
+      "name": "Halite shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/brine/flora/brine_flora_010.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_010.png",
+      "card": [
+        1.544002,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.65,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          199.2,
+          304.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_011",
+      "category": "flora",
+      "name": "Halite antler reef",
+      "height": 1.6247,
+      "model": "assets/planets/brine/flora/brine_flora_011.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_011.png",
+      "card": [
+        1.910959,
+        1.728404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "reef",
+        "humidity": 0.92,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.1108,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.78,
+        "cluster": 3,
+        "kelvin": [
+          199.2,
+          304.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_012",
+      "category": "flora",
+      "name": "Halite bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/brine/flora/brine_flora_012.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_012.png",
+      "card": [
+        2.109713,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.98,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.235,
+        "cluster": 7,
+        "kelvin": [
+          199.2,
+          304.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Gas chambers keep the radial colony at the illuminated fluid interface. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_013",
+      "category": "flora",
+      "name": "Halite barrel store",
+      "height": 0.93,
+      "model": "assets/planets/brine/flora/brine_flora_013.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_013.png",
+      "card": [
+        1.46566,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.12,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 264,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          211.2,
+          316.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_014",
+      "category": "flora",
+      "name": "Halite sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/brine/flora/brine_flora_014.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_014.png",
+      "card": [
+        2.036412,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.27,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 264,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          211.2,
+          316.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_015",
+      "category": "flora",
+      "name": "Halite lace fern",
+      "height": 0.84,
+      "model": "assets/planets/brine/flora/brine_flora_015.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_015.png",
+      "card": [
+        1.686159,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.83,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          199.2,
+          304.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_016",
+      "category": "flora",
+      "name": "Halite fan shrub",
+      "height": 2.792,
+      "model": "assets/planets/brine/flora/brine_flora_016.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_016.png",
+      "card": [
+        5.732874,
+        2.970213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0645,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 1.34,
+        "cluster": 3,
+        "kelvin": [
+          199.2,
+          304.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_017",
+      "category": "flora",
+      "name": "Halite spore mace",
+      "height": 0.52,
+      "model": "assets/planets/brine/flora/brine_flora_017.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_017.png",
+      "card": [
+        0.41268,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.52,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          199.2,
+          304.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_018",
+      "category": "flora",
+      "name": "Halite creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/brine/flora/brine_flora_018.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_018.png",
+      "card": [
+        2.070228,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.67,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          199.2,
+          304.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_019",
+      "category": "flora",
+      "name": "Halite cup trap",
+      "height": 0.79,
+      "model": "assets/planets/brine/flora/brine_flora_019.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_019.png",
+      "card": [
+        1.214672,
+        0.840426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 264,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          211.2,
+          316.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_020",
+      "category": "flora",
+      "name": "Halite needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/brine/flora/brine_flora_020.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_020.png",
+      "card": [
+        0.208083,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.28,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          187.2,
+          292.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_021",
+      "category": "flora",
+      "name": "Halite pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/brine/flora/brine_flora_021.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_021.png",
+      "card": [
+        0.913253,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          199.2,
+          304.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_022",
+      "category": "flora",
+      "name": "Halite bead vine",
+      "height": 1.3479,
+      "model": "assets/planets/brine/flora/brine_flora_022.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_022.png",
+      "card": [
+        1.163252,
+        1.433936
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shade",
+        "humidity": 0.76,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.1335,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.647,
+        "cluster": 3,
+        "kelvin": [
+          199.2,
+          304.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_023",
+      "category": "flora",
+      "name": "Halite plate reef",
+      "height": 0.64,
+      "model": "assets/planets/brine/flora/brine_flora_023.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_023.png",
+      "card": [
+        3.696288,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.96,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 1.28,
+        "cluster": 7,
+        "kelvin": [
+          199.2,
+          304.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_024",
+      "category": "flora",
+      "name": "Halite stilt tree",
+      "height": 7.4615,
+      "model": "assets/planets/brine/flora/brine_flora_024.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_024.png",
+      "card": [
+        4.613146,
+        7.937766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "shore",
+        "humidity": 0.8,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0241,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 3.582,
+        "cluster": 1,
+        "kelvin": [
+          199.2,
+          304.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_025",
+      "category": "flora",
+      "name": "Halite spire conifer",
+      "height": 15.6451,
+      "model": "assets/planets/brine/flora/brine_flora_025.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_025.png",
+      "card": [
+        5.739532,
+        16.643723
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.45,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0115,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 7.51,
+        "cluster": 1,
+        "kelvin": [
+          187.2,
+          292.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_026",
+      "category": "flora",
+      "name": "Halite parasol tree",
+      "height": 10.8312,
+      "model": "assets/planets/brine/flora/brine_flora_026.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_026.png",
+      "card": [
+        10.273442,
+        11.522552
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "arid",
+        "humidity": 0.3,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 264,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0166,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 5.199,
+        "cluster": 1,
+        "kelvin": [
+          211.2,
+          316.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_027",
+      "category": "flora",
+      "name": "Halite pendant tree",
+      "height": 13.2381,
+      "model": "assets/planets/brine/flora/brine_flora_027.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_027.png",
+      "card": [
+        8.940968,
+        14.083085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.81,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0136,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 6.354,
+        "cluster": 1,
+        "kelvin": [
+          199.2,
+          304.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_028",
+      "category": "flora",
+      "name": "Halite screw tree",
+      "height": 8.9057,
+      "model": "assets/planets/brine/flora/brine_flora_028.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_028.png",
+      "card": [
+        5.304749,
+        9.474149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.48,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0202,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 4.275,
+        "cluster": 1,
+        "kelvin": [
+          187.2,
+          292.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_029",
+      "category": "flora",
+      "name": "Halite buttress elder",
+      "height": 38.511,
+      "model": "assets/planets/brine/flora/brine_flora_029.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_029.png",
+      "card": [
+        32.230343,
+        40.969151
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.74,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.0047,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          199.2,
+          304.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_flora_030",
+      "category": "flora",
+      "name": "Halite nursery clump",
+      "height": 5.0546,
+      "model": "assets/planets/brine/flora/brine_flora_030.glb",
+      "sprite": "assets/planets/brine/flora/brine_flora_030.png",
+      "card": [
+        2.37093,
+        5.377234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "basin",
+        "humidity": 0.61,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0356,
+        "biomes": [
+          "steppe",
+          "vent"
+        ],
+        "spacing": 2.426,
+        "cluster": 3,
+        "kelvin": [
+          199.2,
+          304.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. Concentrated brines and ultraviolet exposure favour pigmented colonies beneath translucent salt. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "brine_rocks_001",
+      "category": "rocks",
+      "name": "Halite halite pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/brine/rocks/brine_rocks_001.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_001.png",
+      "card": [
+        0.509778,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated contact during transport rounds loose fragments and sorts them into low clusters. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_002",
+      "category": "rocks",
+      "name": "Halite siltstone joint block",
+      "height": 1.45,
+      "model": "assets/planets/brine/rocks/brine_rocks_002.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_002.png",
+      "card": [
+        3.38933,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_003",
+      "category": "rocks",
+      "name": "Halite halite prism group",
+      "height": 0.67,
+      "model": "assets/planets/brine/rocks/brine_rocks_003.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_003.png",
+      "card": [
+        1.310436,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Growth from a supersaturated fluid exposes crystal faces on crowded parallel prisms. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_004",
+      "category": "rocks",
+      "name": "Halite breccia rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/brine/rocks/brine_rocks_004.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_004.png",
+      "card": [
+        2.39984,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_005",
+      "category": "rocks",
+      "name": "Halite marl tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/brine/rocks/brine_rocks_005.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_005.png",
+      "card": [
+        5.777432,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_006",
+      "category": "rocks",
+      "name": "Halite gypsum split nodule",
+      "height": 0.81,
+      "model": "assets/planets/brine/rocks/brine_rocks_006.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_006.png",
+      "card": [
+        2.5768,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_007",
+      "category": "rocks",
+      "name": "Halite calcite geode window",
+      "height": 1.1,
+      "model": "assets/planets/brine/rocks/brine_rocks_007.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_007.png",
+      "card": [
+        2.069182,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystals grow inwards from the walls of a fluid or vapour filled cavity. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_008",
+      "category": "rocks",
+      "name": "Halite gypsum blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/brine/rocks/brine_rocks_008.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_008.png",
+      "card": [
+        0.70752,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_009",
+      "category": "rocks",
+      "name": "Halite basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/brine/rocks/brine_rocks_009.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_009.png",
+      "card": [
+        7.642198,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_010",
+      "category": "rocks",
+      "name": "Halite halite vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/brine/rocks/brine_rocks_010.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_010.png",
+      "card": [
+        6.183,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A contrasting infill traces tensile cracks across a fractured exposure. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_011",
+      "category": "rocks",
+      "name": "Halite gypsum concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/brine/rocks/brine_rocks_011.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_011.png",
+      "card": [
+        2.098989,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Cement or frost accretion around separate nuclei builds rounded nodules. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_012",
+      "category": "rocks",
+      "name": "Halite siltstone laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/brine/rocks/brine_rocks_012.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_012.png",
+      "card": [
+        6.154395,
+        1.914894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_013",
+      "category": "rocks",
+      "name": "Halite breccia breccia",
+      "height": 1.03,
+      "model": "assets/planets/brine/rocks/brine_rocks_013.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_013.png",
+      "card": [
+        2.06778,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_014",
+      "category": "rocks",
+      "name": "Halite hoarfrost spray",
+      "height": 0.33,
+      "model": "assets/planets/brine/rocks/brine_rocks_014.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_014.png",
+      "card": [
+        0.467156,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "brine_rocks_015",
+      "category": "rocks",
+      "name": "Halite dolomite block train",
+      "height": 2.23,
+      "model": "assets/planets/brine/rocks/brine_rocks_015.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_015.png",
+      "card": [
+        12.456569,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_016",
+      "category": "rocks",
+      "name": "Halite mica flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/brine/rocks/brine_rocks_016.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_016.png",
+      "card": [
+        2.879107,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_017",
+      "category": "rocks",
+      "name": "Halite scoria porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/brine/rocks/brine_rocks_017.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_017.png",
+      "card": [
+        1.242719,
+        0.765957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 264,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_018",
+      "category": "rocks",
+      "name": "Halite gypsum radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/brine/rocks/brine_rocks_018.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_018.png",
+      "card": [
+        0.57935,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Competing plates nucleate at a shared centre and diverge as they grow. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_019",
+      "category": "rocks",
+      "name": "Halite marl fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/brine/rocks/brine_rocks_019.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_019.png",
+      "card": [
+        4.108013,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_020",
+      "category": "rocks",
+      "name": "Halite chert banded lens",
+      "height": 0.89,
+      "model": "assets/planets/brine/rocks/brine_rocks_020.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_020.png",
+      "card": [
+        2.278865,
+        0.946809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_021",
+      "category": "rocks",
+      "name": "Halite dolomite rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/brine/rocks/brine_rocks_021.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_021.png",
+      "card": [
+        5.101602,
+        2.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_022",
+      "category": "rocks",
+      "name": "Halite stepped ice",
+      "height": 0.48,
+      "model": "assets/planets/brine/rocks/brine_rocks_022.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_022.png",
+      "card": [
+        1.220901,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "brine_rocks_023",
+      "category": "rocks",
+      "name": "Halite clay mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/brine/rocks/brine_rocks_023.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_023.png",
+      "card": [
+        5.2545,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_024",
+      "category": "rocks",
+      "name": "Halite travertine sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/brine/rocks/brine_rocks_024.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_024.png",
+      "card": [
+        1.274872,
+        0.734043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 264,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Material condensing near an outlet accumulates in successive bulbous coats. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_025",
+      "category": "rocks",
+      "name": "Halite ice twins",
+      "height": 0.91,
+      "model": "assets/planets/brine/rocks/brine_rocks_025.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_025.png",
+      "card": [
+        0.999482,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "brine_rocks_026",
+      "category": "rocks",
+      "name": "Halite limestone striated boss",
+      "height": 1.28,
+      "model": "assets/planets/brine/rocks/brine_rocks_026.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_026.png",
+      "card": [
+        2.684931,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_027",
+      "category": "rocks",
+      "name": "Halite sandstone scree cone",
+      "height": 1.36,
+      "model": "assets/planets/brine/rocks/brine_rocks_027.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_027.png",
+      "card": [
+        7.507115,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_028",
+      "category": "rocks",
+      "name": "Halite gypsum intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/brine/rocks/brine_rocks_028.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_028.png",
+      "card": [
+        14.167873,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_rocks_029",
+      "category": "rocks",
+      "name": "Halite rime aggregate",
+      "height": 0.23,
+      "model": "assets/planets/brine/rocks/brine_rocks_029.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_029.png",
+      "card": [
+        0.528744,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "brine_rocks_030",
+      "category": "rocks",
+      "name": "Halite basalt shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/brine/rocks/brine_rocks_030.glb",
+      "sprite": "assets/planets/brine/rocks/brine_rocks_030.png",
+      "card": [
+        1.150086,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_001",
+      "category": "formations",
+      "name": "Halite arch",
+      "height": 13.676,
+      "model": "assets/planets/brine/formations/brine_formations_001.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_001.png",
+      "card": [
+        38.080078,
+        14.548936
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_002",
+      "category": "formations",
+      "name": "Halite rim crater",
+      "height": 2.7352,
+      "model": "assets/planets/brine/formations/brine_formations_002.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_002.png",
+      "card": [
+        25.185776,
+        2.909787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 3.091,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_003",
+      "category": "formations",
+      "name": "Halite needle",
+      "height": 26.2123,
+      "model": "assets/planets/brine/formations/brine_formations_003.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_003.png",
+      "card": [
+        33.058029,
+        27.885426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2901,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_004",
+      "category": "formations",
+      "name": "Halite tiered basin",
+      "height": 4.6726,
+      "model": "assets/planets/brine/formations/brine_formations_004.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_004.png",
+      "card": [
+        35.8531,
+        4.970851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.28,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Successive episodes of filling and retreat mark nested levels on a basin wall. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_005",
+      "category": "formations",
+      "name": "Halite slot canyon",
+      "height": 11.1687,
+      "model": "assets/planets/brine/formations/brine_formations_005.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_005.png",
+      "card": [
+        55.544056,
+        11.881596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_006",
+      "category": "formations",
+      "name": "Halite rim vent",
+      "height": 2.3933,
+      "model": "assets/planets/brine/formations/brine_formations_006.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_006.png",
+      "card": [
+        5.419278,
+        2.546064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 264,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.704,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_007",
+      "category": "formations",
+      "name": "Halite joint cave",
+      "height": 7.5218,
+      "model": "assets/planets/brine/formations/brine_formations_007.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_007.png",
+      "card": [
+        20.905064,
+        8.001915
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 8.5,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_008",
+      "category": "formations",
+      "name": "Halite pressure ridge",
+      "height": 3.6469,
+      "model": "assets/planets/brine/formations/brine_formations_008.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_008.png",
+      "card": [
+        11.94398,
+        3.879681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.14,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 4.121,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "brine_formations_009",
+      "category": "formations",
+      "name": "Halite collapse sinkhole",
+      "height": 5.4704,
+      "model": "assets/planets/brine/formations/brine_formations_009.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_009.png",
+      "card": [
+        27.452171,
+        5.819574
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 6.182,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_010",
+      "category": "formations",
+      "name": "Halite fracture swarm",
+      "height": 1.4132,
+      "model": "assets/planets/brine/formations/brine_formations_010.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_010.png",
+      "card": [
+        7.600705,
+        1.503404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 3.1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.597,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_011",
+      "category": "formations",
+      "name": "Halite hoodoo",
+      "height": 9.5732,
+      "model": "assets/planets/brine/formations/brine_formations_011.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_011.png",
+      "card": [
+        18.254206,
+        10.184256
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.4386,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 10.818,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_012",
+      "category": "formations",
+      "name": "Halite lobate tongue",
+      "height": 2.097,
+      "model": "assets/planets/brine/formations/brine_formations_012.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_012.png",
+      "card": [
+        10.747731,
+        2.230851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 2.37,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_013",
+      "category": "formations",
+      "name": "Halite fan apron",
+      "height": 0.9345,
+      "model": "assets/planets/brine/formations/brine_formations_013.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_013.png",
+      "card": [
+        6.827233,
+        0.994149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.056,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_014",
+      "category": "formations",
+      "name": "Halite nested caldera",
+      "height": 20.514,
+      "model": "assets/planets/brine/formations/brine_formations_014.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_014.png",
+      "card": [
+        140.231873,
+        21.823404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 264,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_015",
+      "category": "formations",
+      "name": "Halite mesa",
+      "height": 15.9553,
+      "model": "assets/planets/brine/formations/brine_formations_015.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_015.png",
+      "card": [
+        65.55191,
+        16.973722
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_016",
+      "category": "formations",
+      "name": "Halite sawtooth divide",
+      "height": 23.933,
+      "model": "assets/planets/brine/formations/brine_formations_016.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_016.png",
+      "card": [
+        86.688286,
+        25.460638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Offset joint sets leave pointed summits along a narrow drainage divide. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_017",
+      "category": "formations",
+      "name": "Halite sastrugi",
+      "height": 0.2621,
+      "model": "assets/planets/brine/formations/brine_formations_017.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_017.png",
+      "card": [
+        8.969252,
+        0.27883
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.296,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "brine_formations_018",
+      "category": "formations",
+      "name": "Halite terrace flight",
+      "height": 4.1028,
+      "model": "assets/planets/brine/formations/brine_formations_018.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_018.png",
+      "card": [
+        23.793491,
+        4.364681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 4.636,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated changes of base level cut a staircase of exposed benches. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_019",
+      "category": "formations",
+      "name": "Halite hollow cone",
+      "height": 8.8894,
+      "model": "assets/planets/brine/formations/brine_formations_019.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_019.png",
+      "card": [
+        36.960346,
+        9.456808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 264,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 10.045,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_020",
+      "category": "formations",
+      "name": "Halite sinuous channel",
+      "height": 3.305,
+      "model": "assets/planets/brine/formations/brine_formations_020.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_020.png",
+      "card": [
+        36.016945,
+        3.515958
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 3.735,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Flow focused into a shallow trough leaves two curving lateral levees. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_021",
+      "category": "formations",
+      "name": "Halite slump blocks",
+      "height": 6.724,
+      "model": "assets/planets/brine/formations/brine_formations_021.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_021.png",
+      "card": [
+        34.776295,
+        7.153192
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 7.598,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_022",
+      "category": "formations",
+      "name": "Halite buttress wall",
+      "height": 13.2201,
+      "model": "assets/planets/brine/formations/brine_formations_022.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_022.png",
+      "card": [
+        59.912781,
+        14.063936
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_023",
+      "category": "formations",
+      "name": "Halite dome field",
+      "height": 5.9263,
+      "model": "assets/planets/brine/formations/brine_formations_023.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_023.png",
+      "card": [
+        37.353848,
+        6.304574
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 6.697,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_024",
+      "category": "formations",
+      "name": "Halite radial ejecta",
+      "height": 1.2536,
+      "model": "assets/planets/brine/formations/brine_formations_024.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_024.png",
+      "card": [
+        12.723462,
+        1.333617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.417,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_025",
+      "category": "formations",
+      "name": "Halite cleft tower",
+      "height": 18.8045,
+      "model": "assets/planets/brine/formations/brine_formations_025.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_025.png",
+      "card": [
+        26.748253,
+        20.004787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3272,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_026",
+      "category": "formations",
+      "name": "Halite scalloped scarp",
+      "height": 7.4078,
+      "model": "assets/planets/brine/formations/brine_formations_026.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_026.png",
+      "card": [
+        52.035477,
+        7.880639
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 252,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 8.371,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_027",
+      "category": "formations",
+      "name": "Halite frost polygons",
+      "height": 0.547,
+      "model": "assets/planets/brine/formations/brine_formations_027.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_027.png",
+      "card": [
+        28.842268,
+        0.581915
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.618,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "brine_formations_028",
+      "category": "formations",
+      "name": "Halite talus chute",
+      "height": 3.533,
+      "model": "assets/planets/brine/formations/brine_formations_028.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_028.png",
+      "card": [
+        16.264996,
+        3.758511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.992,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_029",
+      "category": "formations",
+      "name": "Halite pierced fin",
+      "height": 11.3967,
+      "model": "assets/planets/brine/formations/brine_formations_029.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_029.png",
+      "card": [
+        54.9268,
+        12.124149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    },
+    {
+      "id": "brine_formations_030",
+      "category": "formations",
+      "name": "Halite summit complex",
+      "height": 42.1676,
+      "model": "assets/planets/brine/formations/brine_formations_030.glb",
+      "sprite": "assets/planets/brine/formations/brine_formations_030.png",
+      "card": [
+        99.455887,
+        44.859146
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 240,
+        "tolerance": 33,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. Seasonal freezing excludes dissolved ions and builds evaporite crusts."
+    }
+  ],
+  "normal": "assets/planets/brine/textures/normal.png",
+  "roughness": "assets/planets/brine/textures/roughness.png",
+  "albedo": "assets/planets/brine/textures/albedo.png"
+}

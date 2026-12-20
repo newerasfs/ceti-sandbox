@@ -1,0 +1,5357 @@
+{
+  "id": "lava",
+  "profile": {
+    "referenceGravity": 1.22,
+    "bar": 0.3,
+    "kelvin": 1640,
+    "solvent": "former water refugia",
+    "environment": "lava",
+    "context": "Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+  },
+  "rules": {
+    "cover": [
+      0.08,
+      0.14,
+      0.08
+    ],
+    "stone": 1.16,
+    "relief": 1.67,
+    "patch": 84,
+    "dominant": "Caldera pendant tree",
+    "landmark": "Caldera needle",
+    "gravity": 1.22,
+    "air": 0.3,
+    "mode": "lava",
+    "growth": "chimney",
+    "fracture": "column",
+    "dip": 0.81,
+    "roughness": 0.56,
+    "transmission": 0.11,
+    "aquatic": false
+  },
+  "atlas": "assets/planets/lava/textures/impostors.png",
+  "assets": [
+    {
+      "id": "lava_flora_001",
+      "category": "flora",
+      "name": "Caldera starwort",
+      "height": 0.21,
+      "model": "assets/planets/lava/flora/lava_flora_001.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_001.png",
+      "card": [
+        0.238024,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.275,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          1299.2,
+          1980.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_002",
+      "category": "flora",
+      "name": "Caldera cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/lava/flora/lava_flora_002.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_002.png",
+      "card": [
+        0.240583,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.385,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          1299.2,
+          1980.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_003",
+      "category": "flora",
+      "name": "Caldera vault tree",
+      "height": 8.7387,
+      "model": "assets/planets/lava/flora/lava_flora_003.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_003.png",
+      "card": [
+        4.273525,
+        9.29649
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.32,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0206,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 4.195,
+        "cluster": 1,
+        "kelvin": [
+          1299.2,
+          1980.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_004",
+      "category": "flora",
+      "name": "Caldera ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/lava/flora/lava_flora_004.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_004.png",
+      "card": [
+        0.646694,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.2,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          1299.2,
+          1980.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_005",
+      "category": "flora",
+      "name": "Caldera brush reed",
+      "height": 0.843,
+      "model": "assets/planets/lava/flora/lava_flora_005.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_005.png",
+      "card": [
+        0.861546,
+        0.896809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shore",
+        "humidity": 0.445,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2135,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.405,
+        "cluster": 7,
+        "kelvin": [
+          1299.2,
+          1980.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_006",
+      "category": "flora",
+      "name": "Caldera scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/lava/flora/lava_flora_006.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_006.png",
+      "card": [
+        0.665316,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.16,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          1287.2,
+          1968.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_007",
+      "category": "flora",
+      "name": "Caldera fork scrub",
+      "height": 1.0795,
+      "model": "assets/planets/lava/flora/lava_flora_007.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_007.png",
+      "card": [
+        1.567578,
+        1.148404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.115,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1652,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1667,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.518,
+        "cluster": 3,
+        "kelvin": [
+          1311.2,
+          1992.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_008",
+      "category": "flora",
+      "name": "Caldera twining runner",
+      "height": 1.3622,
+      "model": "assets/planets/lava/flora/lava_flora_008.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_008.png",
+      "card": [
+        1.22727,
+        1.449149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.36,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.1321,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.654,
+        "cluster": 3,
+        "kelvin": [
+          1299.2,
+          1980.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_009",
+      "category": "flora",
+      "name": "Caldera gill hood",
+      "height": 0.42,
+      "model": "assets/planets/lava/flora/lava_flora_009.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_009.png",
+      "card": [
+        0.869512,
+        0.446808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.435,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          1299.2,
+          1980.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_010",
+      "category": "flora",
+      "name": "Caldera shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/lava/flora/lava_flora_010.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_010.png",
+      "card": [
+        1.604413,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.325,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          1299.2,
+          1980.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_011",
+      "category": "flora",
+      "name": "Caldera antler reef",
+      "height": 0.694,
+      "model": "assets/planets/lava/flora/lava_flora_011.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_011.png",
+      "card": [
+        0.905885,
+        0.738298
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "reef",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.333,
+        "cluster": 7,
+        "kelvin": [
+          1299.2,
+          1980.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_012",
+      "category": "flora",
+      "name": "Caldera bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/lava/flora/lava_flora_012.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_012.png",
+      "card": [
+        1.254011,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.235,
+        "cluster": 7,
+        "kelvin": [
+          1299.2,
+          1980.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "This buoyant dispersal form is reconstructed at a former or hypothetical fluid interface. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_013",
+      "category": "flora",
+      "name": "Caldera barrel store",
+      "height": 0.93,
+      "model": "assets/planets/lava/flora/lava_flora_013.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_013.png",
+      "card": [
+        1.575868,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.06,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1652,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          1311.2,
+          1992.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_014",
+      "category": "flora",
+      "name": "Caldera sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/lava/flora/lava_flora_014.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_014.png",
+      "card": [
+        1.352302,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.135,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1652,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          1311.2,
+          1992.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_015",
+      "category": "flora",
+      "name": "Caldera lace fern",
+      "height": 0.84,
+      "model": "assets/planets/lava/flora/lava_flora_015.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_015.png",
+      "card": [
+        1.783422,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.415,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          1299.2,
+          1980.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_016",
+      "category": "flora",
+      "name": "Caldera fan shrub",
+      "height": 1.1926,
+      "model": "assets/planets/lava/flora/lava_flora_016.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_016.png",
+      "card": [
+        2.528233,
+        1.268723
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1509,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.572,
+        "cluster": 3,
+        "kelvin": [
+          1299.2,
+          1980.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_017",
+      "category": "flora",
+      "name": "Caldera spore mace",
+      "height": 0.52,
+      "model": "assets/planets/lava/flora/lava_flora_017.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_017.png",
+      "card": [
+        0.609827,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.26,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          1299.2,
+          1980.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_018",
+      "category": "flora",
+      "name": "Caldera creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/lava/flora/lava_flora_018.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_018.png",
+      "card": [
+        1.331034,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.335,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          1299.2,
+          1980.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_019",
+      "category": "flora",
+      "name": "Caldera cup trap",
+      "height": 0.79,
+      "model": "assets/planets/lava/flora/lava_flora_019.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_019.png",
+      "card": [
+        1.41601,
+        0.840426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.32,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1652,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "specialist",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          1311.2,
+          1992.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_020",
+      "category": "flora",
+      "name": "Caldera needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/lava/flora/lava_flora_020.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_020.png",
+      "card": [
+        0.183735,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.14,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          1287.2,
+          1968.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_021",
+      "category": "flora",
+      "name": "Caldera pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/lava/flora/lava_flora_021.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_021.png",
+      "card": [
+        1.357334,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.245,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          1299.2,
+          1980.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_022",
+      "category": "flora",
+      "name": "Caldera bead vine",
+      "height": 0.5757,
+      "model": "assets/planets/lava/flora/lava_flora_022.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_022.png",
+      "card": [
+        0.550514,
+        0.612447
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.38,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.276,
+        "cluster": 7,
+        "kelvin": [
+          1299.2,
+          1980.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_023",
+      "category": "flora",
+      "name": "Caldera plate reef",
+      "height": 0.64,
+      "model": "assets/planets/lava/flora/lava_flora_023.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_023.png",
+      "card": [
+        3.004613,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shore",
+        "humidity": 0.48,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 1.28,
+        "cluster": 7,
+        "kelvin": [
+          1299.2,
+          1980.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_024",
+      "category": "flora",
+      "name": "Caldera stilt tree",
+      "height": 3.1871,
+      "model": "assets/planets/lava/flora/lava_flora_024.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_024.png",
+      "card": [
+        2.154743,
+        3.390532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0565,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 1.53,
+        "cluster": 3,
+        "kelvin": [
+          1299.2,
+          1980.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_025",
+      "category": "flora",
+      "name": "Caldera spire conifer",
+      "height": 6.6826,
+      "model": "assets/planets/lava/flora/lava_flora_025.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_025.png",
+      "card": [
+        3.074349,
+        7.109149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.225,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0269,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 3.208,
+        "cluster": 1,
+        "kelvin": [
+          1287.2,
+          1968.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_026",
+      "category": "flora",
+      "name": "Caldera parasol tree",
+      "height": 4.6264,
+      "model": "assets/planets/lava/flora/lava_flora_026.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_026.png",
+      "card": [
+        2.49157,
+        4.921702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "arid",
+        "humidity": 0.15,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1652,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0389,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 2.221,
+        "cluster": 3,
+        "kelvin": [
+          1311.2,
+          1992.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_027",
+      "category": "flora",
+      "name": "Caldera pendant tree",
+      "height": 5.6545,
+      "model": "assets/planets/lava/flora/lava_flora_027.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_027.png",
+      "card": [
+        2.716706,
+        6.015426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.405,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0318,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.714,
+        "cluster": 3,
+        "kelvin": [
+          1299.2,
+          1980.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_028",
+      "category": "flora",
+      "name": "Caldera screw tree",
+      "height": 3.8039,
+      "model": "assets/planets/lava/flora/lava_flora_028.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_028.png",
+      "card": [
+        1.650365,
+        4.046702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0473,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 1.826,
+        "cluster": 3,
+        "kelvin": [
+          1287.2,
+          1968.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_029",
+      "category": "flora",
+      "name": "Caldera buttress elder",
+      "height": 16.4494,
+      "model": "assets/planets/lava/flora/lava_flora_029.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_029.png",
+      "card": [
+        8.734887,
+        17.499361
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.37,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.0109,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 7.896,
+        "cluster": 1,
+        "kelvin": [
+          1299.2,
+          1980.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_flora_030",
+      "category": "flora",
+      "name": "Caldera nursery clump",
+      "height": 2.159,
+      "model": "assets/planets/lava/flora/lava_flora_030.glb",
+      "sprite": "assets/planets/lava/flora/lava_flora_030.png",
+      "card": [
+        1.389907,
+        2.296808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.305,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0834,
+        "biomes": [
+          "steppe",
+          "vent"
+        ],
+        "spacing": 1.036,
+        "cluster": 3,
+        "kelvin": [
+          1299.2,
+          1980.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. Only reconstructions of a cooler epoch are shown because molten rock destroys known biopolymers. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "lava_rocks_001",
+      "category": "rocks",
+      "name": "Caldera basalt pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/lava/rocks/lava_rocks_001.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_001.png",
+      "card": [
+        0.356182,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated fragmentation and local settling collect worn grains in low pockets. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_002",
+      "category": "rocks",
+      "name": "Caldera obsidian joint block",
+      "height": 1.45,
+      "model": "assets/planets/lava/rocks/lava_rocks_002.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_002.png",
+      "card": [
+        2.615154,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4148,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_003",
+      "category": "rocks",
+      "name": "Caldera olivine prism group",
+      "height": 0.67,
+      "model": "assets/planets/lava/rocks/lava_rocks_003.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_003.png",
+      "card": [
+        1.106202,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_004",
+      "category": "rocks",
+      "name": "Caldera basalt rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/lava/rocks/lava_rocks_004.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_004.png",
+      "card": [
+        1.921296,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_005",
+      "category": "rocks",
+      "name": "Caldera lava tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/lava/rocks/lava_rocks_005.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_005.png",
+      "card": [
+        4.950988,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_006",
+      "category": "rocks",
+      "name": "Caldera olivine split nodule",
+      "height": 0.81,
+      "model": "assets/planets/lava/rocks/lava_rocks_006.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_006.png",
+      "card": [
+        1.980121,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_007",
+      "category": "rocks",
+      "name": "Caldera pyroxene geode window",
+      "height": 1.1,
+      "model": "assets/planets/lava/rocks/lava_rocks_007.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_007.png",
+      "card": [
+        1.92382,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_008",
+      "category": "rocks",
+      "name": "Caldera feldspar blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/lava/rocks/lava_rocks_008.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_008.png",
+      "card": [
+        0.513116,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_009",
+      "category": "rocks",
+      "name": "Caldera basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/lava/rocks/lava_rocks_009.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_009.png",
+      "card": [
+        6.251231,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4357,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_010",
+      "category": "rocks",
+      "name": "Caldera olivine vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/lava/rocks/lava_rocks_010.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_010.png",
+      "card": [
+        5.208898,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4437,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_011",
+      "category": "rocks",
+      "name": "Caldera lava concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/lava/rocks/lava_rocks_011.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_011.png",
+      "card": [
+        1.374386,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_012",
+      "category": "rocks",
+      "name": "Caldera basalt laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/lava/rocks/lava_rocks_012.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_012.png",
+      "card": [
+        6.290336,
+        1.914894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_013",
+      "category": "rocks",
+      "name": "Caldera breccia breccia",
+      "height": 1.03,
+      "model": "assets/planets/lava/rocks/lava_rocks_013.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_013.png",
+      "card": [
+        2.155534,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_014",
+      "category": "rocks",
+      "name": "Caldera pyroxene needle spray",
+      "height": 0.33,
+      "model": "assets/planets/lava/rocks/lava_rocks_014.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_014.png",
+      "card": [
+        0.406476,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fast growth along a preferred axis outpaces thickening of narrow crystals. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_015",
+      "category": "rocks",
+      "name": "Caldera andesite block train",
+      "height": 2.23,
+      "model": "assets/planets/lava/rocks/lava_rocks_015.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_015.png",
+      "card": [
+        9.936146,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_016",
+      "category": "rocks",
+      "name": "Caldera glass flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/lava/rocks/lava_rocks_016.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_016.png",
+      "card": [
+        3.180488,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_017",
+      "category": "rocks",
+      "name": "Caldera scoria porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/lava/rocks/lava_rocks_017.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_017.png",
+      "card": [
+        1.231239,
+        0.765957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1652,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_018",
+      "category": "rocks",
+      "name": "Caldera feldspar radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/lava/rocks/lava_rocks_018.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_018.png",
+      "card": [
+        0.564655,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_019",
+      "category": "rocks",
+      "name": "Caldera lava fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/lava/rocks/lava_rocks_019.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_019.png",
+      "card": [
+        2.598026,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.3515,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_020",
+      "category": "rocks",
+      "name": "Caldera pyroxene banded lens",
+      "height": 0.89,
+      "model": "assets/planets/lava/rocks/lava_rocks_020.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_020.png",
+      "card": [
+        1.930738,
+        0.946809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_021",
+      "category": "rocks",
+      "name": "Caldera basalt rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/lava/rocks/lava_rocks_021.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_021.png",
+      "card": [
+        4.443471,
+        2.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4206,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_022",
+      "category": "rocks",
+      "name": "Caldera feldspar step crystal",
+      "height": 0.48,
+      "model": "assets/planets/lava/rocks/lava_rocks_022.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_022.png",
+      "card": [
+        1.158697,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_023",
+      "category": "rocks",
+      "name": "Caldera lava mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/lava/rocks/lava_rocks_023.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_023.png",
+      "card": [
+        4.937259,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_024",
+      "category": "rocks",
+      "name": "Caldera basalt sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/lava/rocks/lava_rocks_024.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_024.png",
+      "card": [
+        1.078183,
+        0.734043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1652,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_025",
+      "category": "rocks",
+      "name": "Caldera feldspar twin prism",
+      "height": 0.91,
+      "model": "assets/planets/lava/rocks/lava_rocks_025.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_025.png",
+      "card": [
+        0.852317,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_026",
+      "category": "rocks",
+      "name": "Caldera basalt striated boss",
+      "height": 1.28,
+      "model": "assets/planets/lava/rocks/lava_rocks_026.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_026.png",
+      "card": [
+        2.270533,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_027",
+      "category": "rocks",
+      "name": "Caldera lava scree cone",
+      "height": 1.36,
+      "model": "assets/planets/lava/rocks/lava_rocks_027.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_027.png",
+      "card": [
+        6.571157,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_028",
+      "category": "rocks",
+      "name": "Caldera gabbro intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/lava/rocks/lava_rocks_028.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_028.png",
+      "card": [
+        13.444934,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_029",
+      "category": "rocks",
+      "name": "Caldera olivine accretion ball",
+      "height": 0.23,
+      "model": "assets/planets/lava/rocks/lava_rocks_029.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_029.png",
+      "card": [
+        0.469686,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fine particles agglomerate around a nucleus and acquire a knobbly rind. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_rocks_030",
+      "category": "rocks",
+      "name": "Caldera basalt shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/lava/rocks/lava_rocks_030.glb",
+      "sprite": "assets/planets/lava/rocks/lava_rocks_030.png",
+      "card": [
+        0.984289,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_001",
+      "category": "formations",
+      "name": "Caldera arch",
+      "height": 11.4408,
+      "model": "assets/planets/lava/formations/lava_formations_001.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_001.png",
+      "card": [
+        28.037487,
+        12.171063
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_002",
+      "category": "formations",
+      "name": "Caldera rim crater",
+      "height": 2.2882,
+      "model": "assets/planets/lava/formations/lava_formations_002.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_002.png",
+      "card": [
+        17.54846,
+        2.434255
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.586,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_003",
+      "category": "formations",
+      "name": "Caldera needle",
+      "height": 21.9281,
+      "model": "assets/planets/lava/formations/lava_formations_003.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_003.png",
+      "card": [
+        23.94482,
+        23.327766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.21700000000000003,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2512,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_004",
+      "category": "formations",
+      "name": "Caldera nested scarps",
+      "height": 3.9089,
+      "model": "assets/planets/lava/formations/lava_formations_004.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_004.png",
+      "card": [
+        27.613155,
+        4.158404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 4.417,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_005",
+      "category": "formations",
+      "name": "Caldera slot canyon",
+      "height": 9.3433,
+      "model": "assets/planets/lava/formations/lava_formations_005.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_005.png",
+      "card": [
+        40.205727,
+        9.939681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 10.558,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_006",
+      "category": "formations",
+      "name": "Caldera rim vent",
+      "height": 2.0021,
+      "model": "assets/planets/lava/formations/lava_formations_006.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_006.png",
+      "card": [
+        3.822323,
+        2.129894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1652,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.262,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_007",
+      "category": "formations",
+      "name": "Caldera lava tube",
+      "height": 6.2924,
+      "model": "assets/planets/lava/formations/lava_formations_007.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_007.png",
+      "card": [
+        17.51622,
+        6.694043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 7.11,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_008",
+      "category": "formations",
+      "name": "Caldera pressure ridge",
+      "height": 3.0509,
+      "model": "assets/planets/lava/formations/lava_formations_008.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_008.png",
+      "card": [
+        9.137738,
+        3.245638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 3.448,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Compression shortens a brittle sheet by thrusting overlapping slabs upwards. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_009",
+      "category": "formations",
+      "name": "Caldera collapse sinkhole",
+      "height": 4.5763,
+      "model": "assets/planets/lava/formations/lava_formations_009.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_009.png",
+      "card": [
+        20.619215,
+        4.868404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.171,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_010",
+      "category": "formations",
+      "name": "Caldera fracture swarm",
+      "height": 1.1822,
+      "model": "assets/planets/lava/formations/lava_formations_010.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_010.png",
+      "card": [
+        5.345572,
+        1.25766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.336,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_011",
+      "category": "formations",
+      "name": "Caldera hoodoo",
+      "height": 8.0085,
+      "model": "assets/planets/lava/formations/lava_formations_011.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_011.png",
+      "card": [
+        14.524745,
+        8.519681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.4171,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 9.05,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_012",
+      "category": "formations",
+      "name": "Caldera lobate tongue",
+      "height": 1.7542,
+      "model": "assets/planets/lava/formations/lava_formations_012.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_012.png",
+      "card": [
+        10.922325,
+        1.86617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.982,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_013",
+      "category": "formations",
+      "name": "Caldera fan apron",
+      "height": 0.7818,
+      "model": "assets/planets/lava/formations/lava_formations_013.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_013.png",
+      "card": [
+        6.560281,
+        0.831702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.883,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_014",
+      "category": "formations",
+      "name": "Caldera nested caldera",
+      "height": 17.1611,
+      "model": "assets/planets/lava/formations/lava_formations_014.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_014.png",
+      "card": [
+        102.219955,
+        18.256491
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1652,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_015",
+      "category": "formations",
+      "name": "Caldera mesa",
+      "height": 13.3476,
+      "model": "assets/planets/lava/formations/lava_formations_015.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_015.png",
+      "card": [
+        49.379562,
+        14.199574
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_016",
+      "category": "formations",
+      "name": "Caldera fault divide",
+      "height": 20.0213,
+      "model": "assets/planets/lava/formations/lava_formations_016.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_016.png",
+      "card": [
+        71.713966,
+        21.299255
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_017",
+      "category": "formations",
+      "name": "Caldera pressure folds",
+      "height": 0.2193,
+      "model": "assets/planets/lava/formations/lava_formations_017.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_017.png",
+      "card": [
+        6.755782,
+        0.233298
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.248,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_018",
+      "category": "formations",
+      "name": "Caldera fault steps",
+      "height": 3.4322,
+      "model": "assets/planets/lava/formations/lava_formations_018.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_018.png",
+      "card": [
+        17.048401,
+        3.651277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 3.878,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_019",
+      "category": "formations",
+      "name": "Caldera hollow cone",
+      "height": 7.4365,
+      "model": "assets/planets/lava/formations/lava_formations_019.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_019.png",
+      "card": [
+        26.709808,
+        7.91117
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1652,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 8.403,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_020",
+      "category": "formations",
+      "name": "Caldera collapsed conduit",
+      "height": 2.7649,
+      "model": "assets/planets/lava/formations/lava_formations_020.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_020.png",
+      "card": [
+        27.63035,
+        2.941383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 3.124,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_021",
+      "category": "formations",
+      "name": "Caldera slump blocks",
+      "height": 5.625,
+      "model": "assets/planets/lava/formations/lava_formations_021.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_021.png",
+      "card": [
+        27.153469,
+        5.984043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 6.356,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_022",
+      "category": "formations",
+      "name": "Caldera buttress wall",
+      "height": 11.0594,
+      "model": "assets/planets/lava/formations/lava_formations_022.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_022.png",
+      "card": [
+        45.792767,
+        11.765318
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_023",
+      "category": "formations",
+      "name": "Caldera dome field",
+      "height": 4.9577,
+      "model": "assets/planets/lava/formations/lava_formations_023.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_023.png",
+      "card": [
+        23.678926,
+        5.274149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.602,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_024",
+      "category": "formations",
+      "name": "Caldera radial ejecta",
+      "height": 1.0487,
+      "model": "assets/planets/lava/formations/lava_formations_024.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_024.png",
+      "card": [
+        8.844694,
+        1.115638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.185,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_025",
+      "category": "formations",
+      "name": "Caldera cleft tower",
+      "height": 15.731,
+      "model": "assets/planets/lava/formations/lava_formations_025.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_025.png",
+      "card": [
+        17.311863,
+        16.735106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2531,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_026",
+      "category": "formations",
+      "name": "Caldera scalloped scarp",
+      "height": 6.1971,
+      "model": "assets/planets/lava/formations/lava_formations_026.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_026.png",
+      "card": [
+        32.402424,
+        6.59266
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1640,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 7.003,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_027",
+      "category": "formations",
+      "name": "Caldera polygon field",
+      "height": 0.4576,
+      "model": "assets/planets/lava/formations/lava_formations_027.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_027.png",
+      "card": [
+        17.381723,
+        0.486809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.517,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction of a coherent layer concentrates cracks at the edges of polygonal cells. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_028",
+      "category": "formations",
+      "name": "Caldera talus chute",
+      "height": 2.9555,
+      "model": "assets/planets/lava/formations/lava_formations_028.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_028.png",
+      "card": [
+        12.361543,
+        3.144149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.34,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_029",
+      "category": "formations",
+      "name": "Caldera pierced fin",
+      "height": 9.534,
+      "model": "assets/planets/lava/formations/lava_formations_029.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_029.png",
+      "card": [
+        41.684086,
+        10.142553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 10.773,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    },
+    {
+      "id": "lava_formations_030",
+      "category": "formations",
+      "name": "Caldera summit complex",
+      "height": 35.2757,
+      "model": "assets/planets/lava/formations/lava_formations_030.glb",
+      "sprite": "assets/planets/lava/formations/lava_formations_030.png",
+      "card": [
+        71.132706,
+        37.52734
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 1628,
+        "tolerance": 213,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. Cooling silicate melts solidify as fractured crust and glass at flow margins."
+    }
+  ],
+  "normal": "assets/planets/lava/textures/normal.png",
+  "roughness": "assets/planets/lava/textures/roughness.png",
+  "albedo": "assets/planets/lava/textures/albedo.png"
+}

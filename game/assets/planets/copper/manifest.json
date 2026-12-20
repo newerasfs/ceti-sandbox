@@ -1,0 +1,5332 @@
+{
+  "id": "copper",
+  "profile": {
+    "referenceGravity": 1.13,
+    "bar": 1.18,
+    "kelvin": 302,
+    "solvent": "acidic copper waters",
+    "environment": "thermal",
+    "context": "Acid-tolerant microbial films exploit reduced compounds near mineral seeps. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+  },
+  "rules": {
+    "cover": [
+      0.63,
+      1.14,
+      0.67
+    ],
+    "stone": 1.22,
+    "relief": 1.53,
+    "patch": 32,
+    "dominant": "Verdigris screw tree",
+    "landmark": "Verdigris needle",
+    "gravity": 1.13,
+    "air": 1.18,
+    "mode": "thermal",
+    "growth": "beam",
+    "fracture": "column",
+    "dip": 0.6,
+    "roughness": 0.36,
+    "transmission": 0.19,
+    "aquatic": false
+  },
+  "atlas": "assets/planets/copper/textures/impostors.png",
+  "assets": [
+    {
+      "id": "copper_flora_001",
+      "category": "flora",
+      "name": "Verdigris starwort",
+      "height": 0.21,
+      "model": "assets/planets/copper/flora/copper_flora_001.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_001.png",
+      "card": [
+        0.259809,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.55,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          239.6,
+          364.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_002",
+      "category": "flora",
+      "name": "Verdigris cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/copper/flora/copper_flora_002.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_002.png",
+      "card": [
+        0.234224,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.77,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          239.6,
+          364.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_003",
+      "category": "flora",
+      "name": "Verdigris vault tree",
+      "height": 8.9694,
+      "model": "assets/planets/copper/flora/copper_flora_003.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_003.png",
+      "card": [
+        3.524813,
+        9.541915
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0201,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 4.305,
+        "cluster": 1,
+        "kelvin": [
+          239.6,
+          364.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_004",
+      "category": "flora",
+      "name": "Verdigris ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/copper/flora/copper_flora_004.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_004.png",
+      "card": [
+        0.54546,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          239.6,
+          364.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_005",
+      "category": "flora",
+      "name": "Verdigris brush reed",
+      "height": 0.8653,
+      "model": "assets/planets/copper/flora/copper_flora_005.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_005.png",
+      "card": [
+        0.955022,
+        0.920532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.89,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.208,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.415,
+        "cluster": 7,
+        "kelvin": [
+          239.6,
+          364.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_006",
+      "category": "flora",
+      "name": "Verdigris scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/copper/flora/copper_flora_006.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_006.png",
+      "card": [
+        0.652724,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.32,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          227.6,
+          352.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_007",
+      "category": "flora",
+      "name": "Verdigris fork scrub",
+      "height": 1.108,
+      "model": "assets/planets/copper/flora/copper_flora_007.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_007.png",
+      "card": [
+        1.154619,
+        1.178723
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 314,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1625,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.532,
+        "cluster": 3,
+        "kelvin": [
+          251.6,
+          376.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_008",
+      "category": "flora",
+      "name": "Verdigris twining runner",
+      "height": 1.3982,
+      "model": "assets/planets/copper/flora/copper_flora_008.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_008.png",
+      "card": [
+        1.25028,
+        1.487447
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.72,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.1287,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.671,
+        "cluster": 3,
+        "kelvin": [
+          239.6,
+          364.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_009",
+      "category": "flora",
+      "name": "Verdigris gill hood",
+      "height": 0.42,
+      "model": "assets/planets/copper/flora/copper_flora_009.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_009.png",
+      "card": [
+        0.727385,
+        0.446808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.87,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          239.6,
+          364.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_010",
+      "category": "flora",
+      "name": "Verdigris shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/copper/flora/copper_flora_010.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_010.png",
+      "card": [
+        1.299827,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.65,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          239.6,
+          364.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_011",
+      "category": "flora",
+      "name": "Verdigris antler reef",
+      "height": 0.7123,
+      "model": "assets/planets/copper/flora/copper_flora_011.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_011.png",
+      "card": [
+        0.829723,
+        0.757766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "reef",
+        "humidity": 0.92,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2527,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.342,
+        "cluster": 7,
+        "kelvin": [
+          239.6,
+          364.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_012",
+      "category": "flora",
+      "name": "Verdigris bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/copper/flora/copper_flora_012.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_012.png",
+      "card": [
+        1.00027,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.98,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.235,
+        "cluster": 7,
+        "kelvin": [
+          239.6,
+          364.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Gas chambers keep the radial colony at the illuminated fluid interface. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_013",
+      "category": "flora",
+      "name": "Verdigris barrel store",
+      "height": 0.93,
+      "model": "assets/planets/copper/flora/copper_flora_013.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_013.png",
+      "card": [
+        1.507366,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.12,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 314,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          251.6,
+          376.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_014",
+      "category": "flora",
+      "name": "Verdigris sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/copper/flora/copper_flora_014.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_014.png",
+      "card": [
+        1.281766,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.27,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 314,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          251.6,
+          376.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_015",
+      "category": "flora",
+      "name": "Verdigris lace fern",
+      "height": 0.84,
+      "model": "assets/planets/copper/flora/copper_flora_015.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_015.png",
+      "card": [
+        1.660413,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.83,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          239.6,
+          364.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_016",
+      "category": "flora",
+      "name": "Verdigris fan shrub",
+      "height": 1.2241,
+      "model": "assets/planets/copper/flora/copper_flora_016.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_016.png",
+      "card": [
+        2.112567,
+        1.302234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.147,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.588,
+        "cluster": 3,
+        "kelvin": [
+          239.6,
+          364.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_017",
+      "category": "flora",
+      "name": "Verdigris spore mace",
+      "height": 0.52,
+      "model": "assets/planets/copper/flora/copper_flora_017.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_017.png",
+      "card": [
+        0.621526,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.52,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          239.6,
+          364.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_018",
+      "category": "flora",
+      "name": "Verdigris creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/copper/flora/copper_flora_018.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_018.png",
+      "card": [
+        0.99994,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.67,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          239.6,
+          364.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_019",
+      "category": "flora",
+      "name": "Verdigris cup trap",
+      "height": 0.79,
+      "model": "assets/planets/copper/flora/copper_flora_019.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_019.png",
+      "card": [
+        1.452854,
+        0.840426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 314,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "specialist",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          251.6,
+          376.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_020",
+      "category": "flora",
+      "name": "Verdigris needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/copper/flora/copper_flora_020.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_020.png",
+      "card": [
+        0.226628,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.28,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          227.6,
+          352.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_021",
+      "category": "flora",
+      "name": "Verdigris pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/copper/flora/copper_flora_021.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_021.png",
+      "card": [
+        1.132137,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          239.6,
+          364.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_022",
+      "category": "flora",
+      "name": "Verdigris bead vine",
+      "height": 0.5909,
+      "model": "assets/planets/copper/flora/copper_flora_022.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_022.png",
+      "card": [
+        0.540704,
+        0.628617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.76,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.284,
+        "cluster": 7,
+        "kelvin": [
+          239.6,
+          364.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_023",
+      "category": "flora",
+      "name": "Verdigris plate reef",
+      "height": 0.64,
+      "model": "assets/planets/copper/flora/copper_flora_023.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_023.png",
+      "card": [
+        2.724747,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shore",
+        "humidity": 0.96,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 1.28,
+        "cluster": 7,
+        "kelvin": [
+          239.6,
+          364.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_024",
+      "category": "flora",
+      "name": "Verdigris stilt tree",
+      "height": 3.2712,
+      "model": "assets/planets/copper/flora/copper_flora_024.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_024.png",
+      "card": [
+        2.334289,
+        3.48
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.8,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.055,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 1.57,
+        "cluster": 3,
+        "kelvin": [
+          239.6,
+          364.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_025",
+      "category": "flora",
+      "name": "Verdigris spire conifer",
+      "height": 6.859,
+      "model": "assets/planets/copper/flora/copper_flora_025.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_025.png",
+      "card": [
+        3.373471,
+        7.296809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.45,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0262,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 3.292,
+        "cluster": 1,
+        "kelvin": [
+          227.6,
+          352.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_026",
+      "category": "flora",
+      "name": "Verdigris parasol tree",
+      "height": 4.7485,
+      "model": "assets/planets/copper/flora/copper_flora_026.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_026.png",
+      "card": [
+        2.118194,
+        5.051596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "arid",
+        "humidity": 0.3,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 314,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0379,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 2.279,
+        "cluster": 3,
+        "kelvin": [
+          251.6,
+          376.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_027",
+      "category": "flora",
+      "name": "Verdigris pendant tree",
+      "height": 5.8038,
+      "model": "assets/planets/copper/flora/copper_flora_027.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_027.png",
+      "card": [
+        2.379689,
+        6.174255
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.81,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.031,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.786,
+        "cluster": 3,
+        "kelvin": [
+          239.6,
+          364.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_028",
+      "category": "flora",
+      "name": "Verdigris screw tree",
+      "height": 3.9043,
+      "model": "assets/planets/copper/flora/copper_flora_028.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_028.png",
+      "card": [
+        1.607644,
+        4.153511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.48,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0461,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 1.874,
+        "cluster": 3,
+        "kelvin": [
+          227.6,
+          352.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_029",
+      "category": "flora",
+      "name": "Verdigris buttress elder",
+      "height": 16.8836,
+      "model": "assets/planets/copper/flora/copper_flora_029.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_029.png",
+      "card": [
+        8.051905,
+        17.961277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.74,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.0107,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 8.104,
+        "cluster": 1,
+        "kelvin": [
+          239.6,
+          364.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_flora_030",
+      "category": "flora",
+      "name": "Verdigris nursery clump",
+      "height": 2.216,
+      "model": "assets/planets/copper/flora/copper_flora_030.glb",
+      "sprite": "assets/planets/copper/flora/copper_flora_030.png",
+      "card": [
+        1.478076,
+        2.357447
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.61,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0812,
+        "biomes": [
+          "steppe",
+          "vent"
+        ],
+        "spacing": 1.064,
+        "cluster": 3,
+        "kelvin": [
+          239.6,
+          364.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. Acid-tolerant microbial films exploit reduced compounds near mineral seeps. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "copper_rocks_001",
+      "category": "rocks",
+      "name": "Verdigris pumice pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/copper/rocks/copper_rocks_001.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_001.png",
+      "card": [
+        0.275038,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated contact during transport rounds loose fragments and sorts them into low clusters. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_002",
+      "category": "rocks",
+      "name": "Verdigris basalt joint block",
+      "height": 1.45,
+      "model": "assets/planets/copper/rocks/copper_rocks_002.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_002.png",
+      "card": [
+        2.510617,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.3982,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_003",
+      "category": "rocks",
+      "name": "Verdigris quartz prism group",
+      "height": 0.67,
+      "model": "assets/planets/copper/rocks/copper_rocks_003.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_003.png",
+      "card": [
+        0.925271,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Growth from a supersaturated fluid exposes crystal faces on crowded parallel prisms. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_004",
+      "category": "rocks",
+      "name": "Verdigris andesite rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/copper/rocks/copper_rocks_004.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_004.png",
+      "card": [
+        1.653833,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_005",
+      "category": "rocks",
+      "name": "Verdigris tuff tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/copper/rocks/copper_rocks_005.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_005.png",
+      "card": [
+        3.379423,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_006",
+      "category": "rocks",
+      "name": "Verdigris silica split nodule",
+      "height": 0.81,
+      "model": "assets/planets/copper/rocks/copper_rocks_006.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_006.png",
+      "card": [
+        1.769091,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_007",
+      "category": "rocks",
+      "name": "Verdigris quartz geode window",
+      "height": 1.1,
+      "model": "assets/planets/copper/rocks/copper_rocks_007.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_007.png",
+      "card": [
+        1.376241,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystals grow inwards from the walls of a fluid or vapour filled cavity. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_008",
+      "category": "rocks",
+      "name": "Verdigris malachite blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/copper/rocks/copper_rocks_008.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_008.png",
+      "card": [
+        0.596532,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_009",
+      "category": "rocks",
+      "name": "Verdigris basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/copper/rocks/copper_rocks_009.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_009.png",
+      "card": [
+        6.06566,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4228,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_010",
+      "category": "rocks",
+      "name": "Verdigris chalcopyrite vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/copper/rocks/copper_rocks_010.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_010.png",
+      "card": [
+        4.938254,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4207,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A contrasting infill traces tensile cracks across a fractured exposure. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_011",
+      "category": "rocks",
+      "name": "Verdigris silica concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/copper/rocks/copper_rocks_011.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_011.png",
+      "card": [
+        1.196336,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Cement or frost accretion around separate nuclei builds rounded nodules. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_012",
+      "category": "rocks",
+      "name": "Verdigris tuff laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/copper/rocks/copper_rocks_012.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_012.png",
+      "card": [
+        5.410892,
+        1.914894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_013",
+      "category": "rocks",
+      "name": "Verdigris breccia breccia",
+      "height": 1.03,
+      "model": "assets/planets/copper/rocks/copper_rocks_013.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_013.png",
+      "card": [
+        1.801354,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_014",
+      "category": "rocks",
+      "name": "Verdigris hoarfrost spray",
+      "height": 0.33,
+      "model": "assets/planets/copper/rocks/copper_rocks_014.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_014.png",
+      "card": [
+        0.327724,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "copper_rocks_015",
+      "category": "rocks",
+      "name": "Verdigris andesite block train",
+      "height": 2.23,
+      "model": "assets/planets/copper/rocks/copper_rocks_015.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_015.png",
+      "card": [
+        8.85782,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_016",
+      "category": "rocks",
+      "name": "Verdigris mica flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/copper/rocks/copper_rocks_016.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_016.png",
+      "card": [
+        2.376605,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_017",
+      "category": "rocks",
+      "name": "Verdigris scoria porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/copper/rocks/copper_rocks_017.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_017.png",
+      "card": [
+        1.449144,
+        0.765957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 314,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_018",
+      "category": "rocks",
+      "name": "Verdigris barite radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/copper/rocks/copper_rocks_018.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_018.png",
+      "card": [
+        0.464173,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Competing plates nucleate at a shared centre and diverge as they grow. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_019",
+      "category": "rocks",
+      "name": "Verdigris andesite fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/copper/rocks/copper_rocks_019.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_019.png",
+      "card": [
+        2.480606,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.3356,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_020",
+      "category": "rocks",
+      "name": "Verdigris chert banded lens",
+      "height": 0.89,
+      "model": "assets/planets/copper/rocks/copper_rocks_020.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_020.png",
+      "card": [
+        1.735239,
+        0.946809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_021",
+      "category": "rocks",
+      "name": "Verdigris lava rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/copper/rocks/copper_rocks_021.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_021.png",
+      "card": [
+        3.81122,
+        2.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.3607,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_022",
+      "category": "rocks",
+      "name": "Verdigris stepped ice",
+      "height": 0.48,
+      "model": "assets/planets/copper/rocks/copper_rocks_022.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_022.png",
+      "card": [
+        0.7116,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "copper_rocks_023",
+      "category": "rocks",
+      "name": "Verdigris ash mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/copper/rocks/copper_rocks_023.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_023.png",
+      "card": [
+        4.067582,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_024",
+      "category": "rocks",
+      "name": "Verdigris silica sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/copper/rocks/copper_rocks_024.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_024.png",
+      "card": [
+        0.974121,
+        0.734043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 314,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Material condensing near an outlet accumulates in successive bulbous coats. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_025",
+      "category": "rocks",
+      "name": "Verdigris ice twins",
+      "height": 0.91,
+      "model": "assets/planets/copper/rocks/copper_rocks_025.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_025.png",
+      "card": [
+        0.682892,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "copper_rocks_026",
+      "category": "rocks",
+      "name": "Verdigris lava striated boss",
+      "height": 1.28,
+      "model": "assets/planets/copper/rocks/copper_rocks_026.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_026.png",
+      "card": [
+        1.936789,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_027",
+      "category": "rocks",
+      "name": "Verdigris basalt scree cone",
+      "height": 1.36,
+      "model": "assets/planets/copper/rocks/copper_rocks_027.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_027.png",
+      "card": [
+        5.335699,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_028",
+      "category": "rocks",
+      "name": "Verdigris chalcopyrite intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/copper/rocks/copper_rocks_028.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_028.png",
+      "card": [
+        11.240937,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_rocks_029",
+      "category": "rocks",
+      "name": "Verdigris rime aggregate",
+      "height": 0.23,
+      "model": "assets/planets/copper/rocks/copper_rocks_029.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_029.png",
+      "card": [
+        0.391476,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "copper_rocks_030",
+      "category": "rocks",
+      "name": "Verdigris andesite shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/copper/rocks/copper_rocks_030.glb",
+      "sprite": "assets/planets/copper/rocks/copper_rocks_030.png",
+      "card": [
+        0.869823,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_001",
+      "category": "formations",
+      "name": "Verdigris arch",
+      "height": 11.6531,
+      "model": "assets/planets/copper/formations/copper_formations_001.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_001.png",
+      "card": [
+        24.114151,
+        12.396914
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_002",
+      "category": "formations",
+      "name": "Verdigris rim crater",
+      "height": 2.3306,
+      "model": "assets/planets/copper/formations/copper_formations_002.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_002.png",
+      "card": [
+        15.503741,
+        2.479362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.634,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_003",
+      "category": "formations",
+      "name": "Verdigris needle",
+      "height": 22.3352,
+      "model": "assets/planets/copper/formations/copper_formations_003.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_003.png",
+      "card": [
+        20.910517,
+        23.760851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.21700000000000003,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2153,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_004",
+      "category": "formations",
+      "name": "Verdigris tiered basin",
+      "height": 3.9815,
+      "model": "assets/planets/copper/formations/copper_formations_004.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_004.png",
+      "card": [
+        24.581806,
+        4.235638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 4.499,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Successive episodes of filling and retreat mark nested levels on a basin wall. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_005",
+      "category": "formations",
+      "name": "Verdigris slot canyon",
+      "height": 9.5167,
+      "model": "assets/planets/copper/formations/copper_formations_005.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_005.png",
+      "card": [
+        35.83028,
+        10.124148
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 10.754,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_006",
+      "category": "formations",
+      "name": "Verdigris geyser throat",
+      "height": 2.0393,
+      "model": "assets/planets/copper/formations/copper_formations_006.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_006.png",
+      "card": [
+        3.365289,
+        2.169468
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 314,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "specialist",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.304,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_007",
+      "category": "formations",
+      "name": "Verdigris joint cave",
+      "height": 6.4092,
+      "model": "assets/planets/copper/formations/copper_formations_007.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_007.png",
+      "card": [
+        14.686255,
+        6.818298
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 7.242,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_008",
+      "category": "formations",
+      "name": "Verdigris pressure ridge",
+      "height": 3.1075,
+      "model": "assets/planets/copper/formations/copper_formations_008.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_008.png",
+      "card": [
+        8.415213,
+        3.305851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.14,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 3.511,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "copper_formations_009",
+      "category": "formations",
+      "name": "Verdigris collapse sinkhole",
+      "height": 4.6613,
+      "model": "assets/planets/copper/formations/copper_formations_009.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_009.png",
+      "card": [
+        19.651585,
+        4.95883
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.267,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_010",
+      "category": "formations",
+      "name": "Verdigris fracture swarm",
+      "height": 1.2042,
+      "model": "assets/planets/copper/formations/copper_formations_010.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_010.png",
+      "card": [
+        4.568361,
+        1.281064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.361,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_011",
+      "category": "formations",
+      "name": "Verdigris hoodoo",
+      "height": 8.1572,
+      "model": "assets/planets/copper/formations/copper_formations_011.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_011.png",
+      "card": [
+        10.060261,
+        8.677873
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2837,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 9.218,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_012",
+      "category": "formations",
+      "name": "Verdigris lobate tongue",
+      "height": 1.7868,
+      "model": "assets/planets/copper/formations/copper_formations_012.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_012.png",
+      "card": [
+        10.146914,
+        1.900851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 2.019,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_013",
+      "category": "formations",
+      "name": "Verdigris fan apron",
+      "height": 0.7963,
+      "model": "assets/planets/copper/formations/copper_formations_013.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_013.png",
+      "card": [
+        5.278717,
+        0.847128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.9,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_014",
+      "category": "formations",
+      "name": "Verdigris nested caldera",
+      "height": 17.4797,
+      "model": "assets/planets/copper/formations/copper_formations_014.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_014.png",
+      "card": [
+        97.605072,
+        18.595427
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 314,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_015",
+      "category": "formations",
+      "name": "Verdigris mesa",
+      "height": 13.5953,
+      "model": "assets/planets/copper/formations/copper_formations_015.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_015.png",
+      "card": [
+        44.308472,
+        14.463085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_016",
+      "category": "formations",
+      "name": "Verdigris sawtooth divide",
+      "height": 20.393,
+      "model": "assets/planets/copper/formations/copper_formations_016.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_016.png",
+      "card": [
+        60.267612,
+        21.694681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Offset joint sets leave pointed summits along a narrow drainage divide. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_017",
+      "category": "formations",
+      "name": "Verdigris sastrugi",
+      "height": 0.2234,
+      "model": "assets/planets/copper/formations/copper_formations_017.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_017.png",
+      "card": [
+        6.280112,
+        0.23766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.252,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "copper_formations_018",
+      "category": "formations",
+      "name": "Verdigris terrace flight",
+      "height": 3.4959,
+      "model": "assets/planets/copper/formations/copper_formations_018.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_018.png",
+      "card": [
+        15.788611,
+        3.719043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 3.95,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated changes of base level cut a staircase of exposed benches. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_019",
+      "category": "formations",
+      "name": "Verdigris hollow cone",
+      "height": 7.5745,
+      "model": "assets/planets/copper/formations/copper_formations_019.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_019.png",
+      "card": [
+        22.755068,
+        8.057979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 314,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 8.559,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_020",
+      "category": "formations",
+      "name": "Verdigris sinuous channel",
+      "height": 2.8162,
+      "model": "assets/planets/copper/formations/copper_formations_020.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_020.png",
+      "card": [
+        26.294428,
+        2.995957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 3.182,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Flow focused into a shallow trough leaves two curving lateral levees. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_021",
+      "category": "formations",
+      "name": "Verdigris slump blocks",
+      "height": 5.7295,
+      "model": "assets/planets/copper/formations/copper_formations_021.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_021.png",
+      "card": [
+        23.27894,
+        6.095212
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 6.474,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_022",
+      "category": "formations",
+      "name": "Verdigris buttress wall",
+      "height": 11.2647,
+      "model": "assets/planets/copper/formations/copper_formations_022.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_022.png",
+      "card": [
+        42.998989,
+        11.983724
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_023",
+      "category": "formations",
+      "name": "Verdigris dome field",
+      "height": 5.0497,
+      "model": "assets/planets/copper/formations/copper_formations_023.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_023.png",
+      "card": [
+        20.811409,
+        5.372021
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.706,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_024",
+      "category": "formations",
+      "name": "Verdigris radial ejecta",
+      "height": 1.0682,
+      "model": "assets/planets/copper/formations/copper_formations_024.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_024.png",
+      "card": [
+        8.176268,
+        1.136383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.207,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_025",
+      "category": "formations",
+      "name": "Verdigris cleft tower",
+      "height": 16.023,
+      "model": "assets/planets/copper/formations/copper_formations_025.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_025.png",
+      "card": [
+        15.144588,
+        17.045746
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2174,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_026",
+      "category": "formations",
+      "name": "Verdigris scalloped scarp",
+      "height": 6.3121,
+      "model": "assets/planets/copper/formations/copper_formations_026.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_026.png",
+      "card": [
+        37.615665,
+        6.715
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 302,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 7.133,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_027",
+      "category": "formations",
+      "name": "Verdigris frost polygons",
+      "height": 0.4661,
+      "model": "assets/planets/copper/formations/copper_formations_027.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_027.png",
+      "card": [
+        16.242773,
+        0.495851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.527,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "copper_formations_028",
+      "category": "formations",
+      "name": "Verdigris talus chute",
+      "height": 3.0104,
+      "model": "assets/planets/copper/formations/copper_formations_028.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_028.png",
+      "card": [
+        11.737397,
+        3.202553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.402,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_029",
+      "category": "formations",
+      "name": "Verdigris pierced fin",
+      "height": 9.7109,
+      "model": "assets/planets/copper/formations/copper_formations_029.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_029.png",
+      "card": [
+        34.737915,
+        10.330745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 10.973,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    },
+    {
+      "id": "copper_formations_030",
+      "category": "formations",
+      "name": "Verdigris summit complex",
+      "height": 35.9305,
+      "model": "assets/planets/copper/formations/copper_formations_030.glb",
+      "sprite": "assets/planets/copper/formations/copper_formations_030.png",
+      "card": [
+        63.225002,
+        38.223938
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 290,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.4047,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. Hydrothermal fluids precipitate copper sulfides and secondary coatings form as fluids neutralize."
+    }
+  ],
+  "normal": "assets/planets/copper/textures/normal.png",
+  "roughness": "assets/planets/copper/textures/roughness.png",
+  "albedo": "assets/planets/copper/textures/albedo.png"
+}

@@ -1,0 +1,5365 @@
+{
+  "id": "airless",
+  "profile": {
+    "referenceGravity": 0.17,
+    "bar": 0,
+    "kelvin": 218,
+    "solvent": "sealed subsurface ice",
+    "environment": "vacuum",
+    "context": "Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+  },
+  "rules": {
+    "cover": [
+      0.11,
+      0.08,
+      0.04
+    ],
+    "stone": 1.57,
+    "relief": 1.29,
+    "patch": 18,
+    "dominant": "Regolith screw tree",
+    "landmark": "Regolith pressure folds",
+    "gravity": 0.17,
+    "air": 0,
+    "mode": "vacuum",
+    "growth": "beam",
+    "fracture": "breccia",
+    "dip": 0.68,
+    "roughness": 0.94,
+    "transmission": 0.06,
+    "aquatic": false
+  },
+  "atlas": "assets/planets/airless/textures/impostors.png",
+  "assets": [
+    {
+      "id": "airless_flora_001",
+      "category": "flora",
+      "name": "Regolith starwort",
+      "height": 0.21,
+      "model": "assets/planets/airless/flora/airless_flora_001.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_001.png",
+      "card": [
+        0.189534,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.275,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          173.2,
+          262.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_002",
+      "category": "flora",
+      "name": "Regolith cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/airless/flora/airless_flora_002.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_002.png",
+      "card": [
+        0.243004,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.385,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          173.2,
+          262.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_003",
+      "category": "flora",
+      "name": "Regolith vault tree",
+      "height": 12.529,
+      "model": "assets/planets/airless/flora/airless_flora_003.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_003.png",
+      "card": [
+        4.578534,
+        13.328723
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.32,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0144,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 6.014,
+        "cluster": 1,
+        "kelvin": [
+          173.2,
+          262.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_004",
+      "category": "flora",
+      "name": "Regolith ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/airless/flora/airless_flora_004.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_004.png",
+      "card": [
+        0.630892,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.2,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          173.2,
+          262.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_005",
+      "category": "flora",
+      "name": "Regolith brush reed",
+      "height": 1.2087,
+      "model": "assets/planets/airless/flora/airless_flora_005.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_005.png",
+      "card": [
+        0.854209,
+        1.285851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.445,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1489,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.58,
+        "cluster": 3,
+        "kelvin": [
+          173.2,
+          262.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_006",
+      "category": "flora",
+      "name": "Regolith scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/airless/flora/airless_flora_006.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_006.png",
+      "card": [
+        0.694592,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.16,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          161.2,
+          250.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_007",
+      "category": "flora",
+      "name": "Regolith fork scrub",
+      "height": 1.5477,
+      "model": "assets/planets/airless/flora/airless_flora_007.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_007.png",
+      "card": [
+        1.34723,
+        1.646489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.115,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 230,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.1163,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.743,
+        "cluster": 3,
+        "kelvin": [
+          185.2,
+          274.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_008",
+      "category": "flora",
+      "name": "Regolith twining runner",
+      "height": 1.9531,
+      "model": "assets/planets/airless/flora/airless_flora_008.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_008.png",
+      "card": [
+        1.657383,
+        2.077766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.36,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0922,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.937,
+        "cluster": 3,
+        "kelvin": [
+          173.2,
+          262.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_009",
+      "category": "flora",
+      "name": "Regolith gill hood",
+      "height": 0.42,
+      "model": "assets/planets/airless/flora/airless_flora_009.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_009.png",
+      "card": [
+        0.624976,
+        0.446808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.435,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          173.2,
+          262.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_010",
+      "category": "flora",
+      "name": "Regolith shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/airless/flora/airless_flora_010.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_010.png",
+      "card": [
+        1.168862,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.325,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          173.2,
+          262.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_011",
+      "category": "flora",
+      "name": "Regolith antler reef",
+      "height": 0.995,
+      "model": "assets/planets/airless/flora/airless_flora_011.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_011.png",
+      "card": [
+        1.105689,
+        1.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "reef",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1809,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.478,
+        "cluster": 7,
+        "kelvin": [
+          173.2,
+          262.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_012",
+      "category": "flora",
+      "name": "Regolith bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/airless/flora/airless_flora_012.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_012.png",
+      "card": [
+        0.830662,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.235,
+        "cluster": 7,
+        "kelvin": [
+          173.2,
+          262.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "This buoyant dispersal form is reconstructed at a former or hypothetical fluid interface. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_013",
+      "category": "flora",
+      "name": "Regolith barrel store",
+      "height": 0.93,
+      "model": "assets/planets/airless/flora/airless_flora_013.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_013.png",
+      "card": [
+        1.376517,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.06,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 230,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          185.2,
+          274.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_014",
+      "category": "flora",
+      "name": "Regolith sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/airless/flora/airless_flora_014.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_014.png",
+      "card": [
+        0.957897,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.135,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 230,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          185.2,
+          274.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_015",
+      "category": "flora",
+      "name": "Regolith lace fern",
+      "height": 0.84,
+      "model": "assets/planets/airless/flora/airless_flora_015.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_015.png",
+      "card": [
+        1.485489,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.415,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          173.2,
+          262.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_016",
+      "category": "flora",
+      "name": "Regolith fan shrub",
+      "height": 1.7098,
+      "model": "assets/planets/airless/flora/airless_flora_016.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_016.png",
+      "card": [
+        3.156322,
+        1.818936
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.1053,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.821,
+        "cluster": 3,
+        "kelvin": [
+          173.2,
+          262.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_017",
+      "category": "flora",
+      "name": "Regolith spore mace",
+      "height": 0.52,
+      "model": "assets/planets/airless/flora/airless_flora_017.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_017.png",
+      "card": [
+        0.446607,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.26,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          173.2,
+          262.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_018",
+      "category": "flora",
+      "name": "Regolith creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/airless/flora/airless_flora_018.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_018.png",
+      "card": [
+        0.903782,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.335,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          173.2,
+          262.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_019",
+      "category": "flora",
+      "name": "Regolith cup trap",
+      "height": 0.79,
+      "model": "assets/planets/airless/flora/airless_flora_019.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_019.png",
+      "card": [
+        1.088926,
+        0.840426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.32,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 230,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          185.2,
+          274.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_020",
+      "category": "flora",
+      "name": "Regolith needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/airless/flora/airless_flora_020.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_020.png",
+      "card": [
+        0.204218,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.14,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          161.2,
+          250.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_021",
+      "category": "flora",
+      "name": "Regolith pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/airless/flora/airless_flora_021.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_021.png",
+      "card": [
+        0.904274,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.245,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          173.2,
+          262.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_022",
+      "category": "flora",
+      "name": "Regolith bead vine",
+      "height": 0.8254,
+      "model": "assets/planets/airless/flora/airless_flora_022.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_022.png",
+      "card": [
+        0.705502,
+        0.878085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.38,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2181,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.396,
+        "cluster": 7,
+        "kelvin": [
+          173.2,
+          262.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_023",
+      "category": "flora",
+      "name": "Regolith plate reef",
+      "height": 0.64,
+      "model": "assets/planets/airless/flora/airless_flora_023.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_023.png",
+      "card": [
+        3.037941,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shore",
+        "humidity": 0.48,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 1.28,
+        "cluster": 7,
+        "kelvin": [
+          173.2,
+          262.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_024",
+      "category": "flora",
+      "name": "Regolith stilt tree",
+      "height": 4.5694,
+      "model": "assets/planets/airless/flora/airless_flora_024.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_024.png",
+      "card": [
+        2.787261,
+        4.861063
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "shore",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0394,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 2.193,
+        "cluster": 3,
+        "kelvin": [
+          173.2,
+          262.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_025",
+      "category": "flora",
+      "name": "Regolith spire conifer",
+      "height": 9.581,
+      "model": "assets/planets/airless/flora/airless_flora_025.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_025.png",
+      "card": [
+        3.893104,
+        10.192554
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.225,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0188,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 4.599,
+        "cluster": 1,
+        "kelvin": [
+          161.2,
+          250.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_026",
+      "category": "flora",
+      "name": "Regolith parasol tree",
+      "height": 6.633,
+      "model": "assets/planets/airless/flora/airless_flora_026.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_026.png",
+      "card": [
+        2.357337,
+        7.056383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "arid",
+        "humidity": 0.15,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 230,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0271,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 3.184,
+        "cluster": 1,
+        "kelvin": [
+          185.2,
+          274.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_027",
+      "category": "flora",
+      "name": "Regolith pendant tree",
+      "height": 8.107,
+      "model": "assets/planets/airless/flora/airless_flora_027.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_027.png",
+      "card": [
+        2.866291,
+        8.624469
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.405,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0222,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 3.891,
+        "cluster": 1,
+        "kelvin": [
+          173.2,
+          262.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_028",
+      "category": "flora",
+      "name": "Regolith screw tree",
+      "height": 5.4538,
+      "model": "assets/planets/airless/flora/airless_flora_028.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_028.png",
+      "card": [
+        1.939543,
+        5.801915
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.033,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 2.618,
+        "cluster": 3,
+        "kelvin": [
+          161.2,
+          250.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_029",
+      "category": "flora",
+      "name": "Regolith buttress elder",
+      "height": 23.584,
+      "model": "assets/planets/airless/flora/airless_flora_029.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_029.png",
+      "card": [
+        9.110736,
+        25.089361
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.37,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.0076,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 11.32,
+        "cluster": 1,
+        "kelvin": [
+          173.2,
+          262.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_flora_030",
+      "category": "flora",
+      "name": "Regolith nursery clump",
+      "height": 3.0954,
+      "model": "assets/planets/airless/flora/airless_flora_030.glb",
+      "sprite": "assets/planets/airless/flora/airless_flora_030.png",
+      "card": [
+        1.677782,
+        3.292979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.305,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0582,
+        "biomes": [
+          "steppe",
+          "vent"
+        ],
+        "spacing": 1.486,
+        "cluster": 3,
+        "kelvin": [
+          173.2,
+          262.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. Shielded inclusion reconstructions assume liquid in buried cavities because vacuum precludes exposed growth. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "airless_rocks_001",
+      "category": "rocks",
+      "name": "Regolith glass pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/airless/rocks/airless_rocks_001.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_001.png",
+      "card": [
+        0.410324,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated fragmentation and local settling collect worn grains in low pockets. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_002",
+      "category": "rocks",
+      "name": "Regolith anorthosite joint block",
+      "height": 1.45,
+      "model": "assets/planets/airless/rocks/airless_rocks_002.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_002.png",
+      "card": [
+        4.037542,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_003",
+      "category": "rocks",
+      "name": "Regolith plagioclase prism group",
+      "height": 0.67,
+      "model": "assets/planets/airless/rocks/airless_rocks_003.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_003.png",
+      "card": [
+        1.52013,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_004",
+      "category": "rocks",
+      "name": "Regolith basalt rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/airless/rocks/airless_rocks_004.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_004.png",
+      "card": [
+        1.555441,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_005",
+      "category": "rocks",
+      "name": "Regolith regolith tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/airless/rocks/airless_rocks_005.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_005.png",
+      "card": [
+        4.396448,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_006",
+      "category": "rocks",
+      "name": "Regolith olivine split nodule",
+      "height": 0.81,
+      "model": "assets/planets/airless/rocks/airless_rocks_006.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_006.png",
+      "card": [
+        2.44289,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_007",
+      "category": "rocks",
+      "name": "Regolith pyroxene geode window",
+      "height": 1.1,
+      "model": "assets/planets/airless/rocks/airless_rocks_007.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_007.png",
+      "card": [
+        2.14419,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_008",
+      "category": "rocks",
+      "name": "Regolith feldspar blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/airless/rocks/airless_rocks_008.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_008.png",
+      "card": [
+        0.639778,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_009",
+      "category": "rocks",
+      "name": "Regolith basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/airless/rocks/airless_rocks_009.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_009.png",
+      "card": [
+        6.467717,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_010",
+      "category": "rocks",
+      "name": "Regolith nickel vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/airless/rocks/airless_rocks_010.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_010.png",
+      "card": [
+        7.224288,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_011",
+      "category": "rocks",
+      "name": "Regolith glass concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/airless/rocks/airless_rocks_011.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_011.png",
+      "card": [
+        1.029995,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_012",
+      "category": "rocks",
+      "name": "Regolith basalt laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/airless/rocks/airless_rocks_012.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_012.png",
+      "card": [
+        6.006319,
+        1.914893
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_013",
+      "category": "rocks",
+      "name": "Regolith breccia breccia",
+      "height": 1.03,
+      "model": "assets/planets/airless/rocks/airless_rocks_013.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_013.png",
+      "card": [
+        2.868047,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_014",
+      "category": "rocks",
+      "name": "Regolith plagioclase needle spray",
+      "height": 0.33,
+      "model": "assets/planets/airless/rocks/airless_rocks_014.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_014.png",
+      "card": [
+        0.435225,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fast growth along a preferred axis outpaces thickening of narrow crystals. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_015",
+      "category": "rocks",
+      "name": "Regolith gabbro block train",
+      "height": 2.23,
+      "model": "assets/planets/airless/rocks/airless_rocks_015.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_015.png",
+      "card": [
+        7.490145,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_016",
+      "category": "rocks",
+      "name": "Regolith glass flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/airless/rocks/airless_rocks_016.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_016.png",
+      "card": [
+        2.638055,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_017",
+      "category": "rocks",
+      "name": "Regolith scoria porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/airless/rocks/airless_rocks_017.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_017.png",
+      "card": [
+        1.948265,
+        0.765957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 230,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_018",
+      "category": "rocks",
+      "name": "Regolith feldspar radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/airless/rocks/airless_rocks_018.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_018.png",
+      "card": [
+        0.449391,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_019",
+      "category": "rocks",
+      "name": "Regolith basalt fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/airless/rocks/airless_rocks_019.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_019.png",
+      "card": [
+        3.370678,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_020",
+      "category": "rocks",
+      "name": "Regolith pyroxene banded lens",
+      "height": 0.89,
+      "model": "assets/planets/airless/rocks/airless_rocks_020.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_020.png",
+      "card": [
+        1.796416,
+        0.946809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_021",
+      "category": "rocks",
+      "name": "Regolith basalt rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/airless/rocks/airless_rocks_021.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_021.png",
+      "card": [
+        6.127787,
+        2.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_022",
+      "category": "rocks",
+      "name": "Regolith feldspar step crystal",
+      "height": 0.48,
+      "model": "assets/planets/airless/rocks/airless_rocks_022.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_022.png",
+      "card": [
+        1.030989,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_023",
+      "category": "rocks",
+      "name": "Regolith regolith mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/airless/rocks/airless_rocks_023.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_023.png",
+      "card": [
+        3.469588,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_024",
+      "category": "rocks",
+      "name": "Regolith glass sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/airless/rocks/airless_rocks_024.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_024.png",
+      "card": [
+        1.038563,
+        0.734043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 230,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_025",
+      "category": "rocks",
+      "name": "Regolith feldspar twin prism",
+      "height": 0.91,
+      "model": "assets/planets/airless/rocks/airless_rocks_025.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_025.png",
+      "card": [
+        0.935317,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_026",
+      "category": "rocks",
+      "name": "Regolith basalt striated boss",
+      "height": 1.28,
+      "model": "assets/planets/airless/rocks/airless_rocks_026.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_026.png",
+      "card": [
+        2.446675,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_027",
+      "category": "rocks",
+      "name": "Regolith breccia scree cone",
+      "height": 1.36,
+      "model": "assets/planets/airless/rocks/airless_rocks_027.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_027.png",
+      "card": [
+        5.214534,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_028",
+      "category": "rocks",
+      "name": "Regolith iron intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/airless/rocks/airless_rocks_028.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_028.png",
+      "card": [
+        12.501271,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_029",
+      "category": "rocks",
+      "name": "Regolith agglutinate accretion ball",
+      "height": 0.23,
+      "model": "assets/planets/airless/rocks/airless_rocks_029.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_029.png",
+      "card": [
+        0.669786,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fine particles agglomerate around a nucleus and acquire a knobbly rind. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_rocks_030",
+      "category": "rocks",
+      "name": "Regolith basalt shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/airless/rocks/airless_rocks_030.glb",
+      "sprite": "assets/planets/airless/rocks/airless_rocks_030.png",
+      "card": [
+        1.06185,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_001",
+      "category": "formations",
+      "name": "Regolith arch",
+      "height": 15.48,
+      "model": "assets/planets/airless/formations/airless_formations_001.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_001.png",
+      "card": [
+        37.034138,
+        16.468084
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_002",
+      "category": "formations",
+      "name": "Regolith rim crater",
+      "height": 3.096,
+      "model": "assets/planets/airless/formations/airless_formations_002.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_002.png",
+      "card": [
+        21.323975,
+        3.293617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 3.498,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_003",
+      "category": "formations",
+      "name": "Regolith needle",
+      "height": 29.67,
+      "model": "assets/planets/airless/formations/airless_formations_003.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_003.png",
+      "card": [
+        38.708263,
+        31.563829
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3001,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_004",
+      "category": "formations",
+      "name": "Regolith nested scarps",
+      "height": 5.289,
+      "model": "assets/planets/airless/formations/airless_formations_004.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_004.png",
+      "card": [
+        31.7351,
+        5.626596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.977,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_005",
+      "category": "formations",
+      "name": "Regolith slot canyon",
+      "height": 12.642,
+      "model": "assets/planets/airless/formations/airless_formations_005.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_005.png",
+      "card": [
+        49.622963,
+        13.448936
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_006",
+      "category": "formations",
+      "name": "Regolith rim vent",
+      "height": 2.709,
+      "model": "assets/planets/airless/formations/airless_formations_006.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_006.png",
+      "card": [
+        5.659274,
+        2.881915
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 230,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 3.061,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_007",
+      "category": "formations",
+      "name": "Regolith joint cave",
+      "height": 8.514,
+      "model": "assets/planets/airless/formations/airless_formations_007.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_007.png",
+      "card": [
+        22.530951,
+        9.057446
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 9.621,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_008",
+      "category": "formations",
+      "name": "Regolith pressure ridge",
+      "height": 4.128,
+      "model": "assets/planets/airless/formations/airless_formations_008.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_008.png",
+      "card": [
+        11.137535,
+        4.391489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 4.665,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Compression shortens a brittle sheet by thrusting overlapping slabs upwards. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_009",
+      "category": "formations",
+      "name": "Regolith collapse sinkhole",
+      "height": 6.192,
+      "model": "assets/planets/airless/formations/airless_formations_009.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_009.png",
+      "card": [
+        24.514696,
+        6.587234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 6.997,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_010",
+      "category": "formations",
+      "name": "Regolith fracture swarm",
+      "height": 1.5996,
+      "model": "assets/planets/airless/formations/airless_formations_010.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_010.png",
+      "card": [
+        7.058386,
+        1.701702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.808,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_011",
+      "category": "formations",
+      "name": "Regolith hoodoo",
+      "height": 10.836,
+      "model": "assets/planets/airless/formations/airless_formations_011.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_011.png",
+      "card": [
+        15.876755,
+        11.527661
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.337,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_012",
+      "category": "formations",
+      "name": "Regolith lobate tongue",
+      "height": 2.3736,
+      "model": "assets/planets/airless/formations/airless_formations_012.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_012.png",
+      "card": [
+        9.670367,
+        2.525106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 2.682,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_013",
+      "category": "formations",
+      "name": "Regolith fan apron",
+      "height": 1.0578,
+      "model": "assets/planets/airless/formations/airless_formations_013.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_013.png",
+      "card": [
+        6.178129,
+        1.125319
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.195,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_014",
+      "category": "formations",
+      "name": "Regolith nested caldera",
+      "height": 23.22,
+      "model": "assets/planets/airless/formations/airless_formations_014.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_014.png",
+      "card": [
+        128.402252,
+        24.702127
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 230,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_015",
+      "category": "formations",
+      "name": "Regolith mesa",
+      "height": 18.06,
+      "model": "assets/planets/airless/formations/airless_formations_015.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_015.png",
+      "card": [
+        68.528259,
+        19.212765
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_016",
+      "category": "formations",
+      "name": "Regolith fault divide",
+      "height": 27.09,
+      "model": "assets/planets/airless/formations/airless_formations_016.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_016.png",
+      "card": [
+        82.652382,
+        28.819149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_017",
+      "category": "formations",
+      "name": "Regolith pressure folds",
+      "height": 0.2967,
+      "model": "assets/planets/airless/formations/airless_formations_017.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_017.png",
+      "card": [
+        8.332354,
+        0.315638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 3.1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.335,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_018",
+      "category": "formations",
+      "name": "Regolith fault steps",
+      "height": 4.644,
+      "model": "assets/planets/airless/formations/airless_formations_018.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_018.png",
+      "card": [
+        22.554213,
+        4.940425
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 5.248,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_019",
+      "category": "formations",
+      "name": "Regolith hollow cone",
+      "height": 10.062,
+      "model": "assets/planets/airless/formations/airless_formations_019.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_019.png",
+      "card": [
+        32.715481,
+        10.704256
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 230,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 11.37,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_020",
+      "category": "formations",
+      "name": "Regolith collapsed conduit",
+      "height": 3.741,
+      "model": "assets/planets/airless/formations/airless_formations_020.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_020.png",
+      "card": [
+        34.256329,
+        3.979787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 4.227,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_021",
+      "category": "formations",
+      "name": "Regolith slump blocks",
+      "height": 7.611,
+      "model": "assets/planets/airless/formations/airless_formations_021.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_021.png",
+      "card": [
+        32.898243,
+        8.096809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 8.6,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_022",
+      "category": "formations",
+      "name": "Regolith buttress wall",
+      "height": 14.964,
+      "model": "assets/planets/airless/formations/airless_formations_022.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_022.png",
+      "card": [
+        60.275375,
+        15.919148
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_023",
+      "category": "formations",
+      "name": "Regolith dome field",
+      "height": 6.708,
+      "model": "assets/planets/airless/formations/airless_formations_023.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_023.png",
+      "card": [
+        30.442286,
+        7.13617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 7.58,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_024",
+      "category": "formations",
+      "name": "Regolith radial ejecta",
+      "height": 1.419,
+      "model": "assets/planets/airless/formations/airless_formations_024.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_024.png",
+      "card": [
+        10.970272,
+        1.509575
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.603,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_025",
+      "category": "formations",
+      "name": "Regolith cleft tower",
+      "height": 21.285,
+      "model": "assets/planets/airless/formations/airless_formations_025.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_025.png",
+      "card": [
+        27.062321,
+        22.643618
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2924,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_026",
+      "category": "formations",
+      "name": "Regolith scalloped scarp",
+      "height": 8.385,
+      "model": "assets/planets/airless/formations/airless_formations_026.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_026.png",
+      "card": [
+        56.538467,
+        8.920213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 218,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 9.475,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_027",
+      "category": "formations",
+      "name": "Regolith polygon field",
+      "height": 0.6192,
+      "model": "assets/planets/airless/formations/airless_formations_027.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_027.png",
+      "card": [
+        21.179737,
+        0.658723
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.7,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction of a coherent layer concentrates cracks at the edges of polygonal cells. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_028",
+      "category": "formations",
+      "name": "Regolith talus chute",
+      "height": 3.999,
+      "model": "assets/planets/airless/formations/airless_formations_028.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_028.png",
+      "card": [
+        15.115979,
+        4.254255
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 4.519,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_029",
+      "category": "formations",
+      "name": "Regolith pierced fin",
+      "height": 12.9,
+      "model": "assets/planets/airless/formations/airless_formations_029.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_029.png",
+      "card": [
+        51.339825,
+        13.723405
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    },
+    {
+      "id": "airless_formations_030",
+      "category": "formations",
+      "name": "Regolith summit complex",
+      "height": 47.73,
+      "model": "assets/planets/airless/formations/airless_formations_030.glb",
+      "sprite": "assets/planets/airless/formations/airless_formations_030.png",
+      "card": [
+        102.479111,
+        50.776596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 206,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. Impacts and thermal fatigue fragment anorthosite and basalt without wind or rain."
+    }
+  ],
+  "normal": "assets/planets/airless/textures/normal.png",
+  "roughness": "assets/planets/airless/textures/roughness.png",
+  "albedo": "assets/planets/airless/textures/albedo.png"
+}

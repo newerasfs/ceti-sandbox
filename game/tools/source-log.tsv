@@ -1,0 +1,90 @@
+world.200412.3x5400x2700.jpg	https://eoimages.gsfc.nasa.gov/images/imagerecords/74000/74218/world.200412.3x5400x2700.jpg	curl: (7) Failed to connect to proxy port 8080 after 1 ms: Could not connect to server
+world.200412.3x5400x2700.jpg	https://eoimages.gsfc.nasa.gov/images/imagerecords/74000/74218/world.200412.3x5400x2700.jpg	curl: (22) The requested URL returned error: 503
+earth_spec.tif	https://www.solarsystemscope.com/textures/download/8k_earth_specular_map.tif	194e67ef7f14dd50b402a1a6f8c7ed55810e16515b95f7736091951efe8dc3fb 1843592
+elev.jpg	https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/topography/gebco_08_rev_elev_5400x2700.jpg	97828a87bcb6549a527232455e478c5f9e4556f761b37d620a46446da17593ab 1244508
+earth_night.jpg	https://www.solarsystemscope.com/textures/download/8k_earth_nightmap.jpg	9894e83a585a22c1c425e7ca4f987a9ba625bf08ecee45d3c9dcacae3c2ad5f7 3144468
+earth_day.jpg	https://www.solarsystemscope.com/textures/download/8k_earth_daymap.jpg	88ab060b6e7d241cfc590c69f528fab2b3247b738d40124cb590999a6fe44abc 4565076
+mars.jpg	https://www.solarsystemscope.com/textures/download/8k_mars.jpg	4cc52149924abc6ae507d63032f994e1d42a55cb82c09e002d1a567ff66c23ee 8396951
+earth_cloud.jpg	https://www.solarsystemscope.com/textures/download/8k_earth_clouds.jpg	c792eca228989d36ebb45d3ea6ff1198be5e21a25d70d2fbcb2124ffd14ba7f5 11619184
+megt90n000eb.img	https://pds-geosciences.wustl.edu/mgs/mgs-m-mola-5-megdr-l3-v1/mgsl_300x/meg016/megt90n000eb.img	curl: (22) The requested URL returned error: 500
+megt90n000eb.lbl	https://pds-geosciences.wustl.edu/mgs/mgs-m-mola-5-megdr-l3-v1/mgsl_300x/meg016/megt90n000eb.lbl	curl: (22) The requested URL returned error: 500
+textures.json	https://api.polyhaven.com/assets?t=textures	5c432e50cd382651abe723b0cc846ed0afb36727d5f690ea6d97f5d8ac57ad7c 862136
+models.json	https://api.polyhaven.com/assets?t=models	e859652531b9f611e61bdd271707bd5394974dde326fd3ca431a0d0b5f1833bb 550692
+mola3.img	https://planetarydata.jpl.nasa.gov/img/data/mola/mgsl_300x/meg016/megt90n000eb.img	curl: (22) The requested URL returned error: 404
+mola.grd	https://oceania.generic-mapping-tools.org/server/mars/mars_relief/mars_relief_04m_g.grd	curl: (22) The requested URL returned error: 404
+mola2.grd	https://gmtserver.generic-mapping-tools.org/server/mars/mars_relief/mars_relief_04m_g.grd	curl: (22) The requested URL returned error: 503
+mola4.img	https://pds-geosciences.wustl.edu/mgs/mgs-m-mola-5-megdr-l3-v1/mgsl_300x/meg004/megt90n000cb.img	curl: (22) The requested URL returned error: 500
+mola5.img	https://pds-geosciences.wustl.edu/mgs/mgs-m-mola-5-megdr-l3-v1/mgsl_300x/meg032/megt90n000fb.img	curl: (22) The requested URL returned error: 500
+nettle_plant.json	https://api.polyhaven.com/files/nettle_plant	1d4d781ce038ba3ab03c41eadce1f4765a5f97ba648644458a79ab22e13c9c41 35924
+fern_02.json	https://api.polyhaven.com/files/fern_02	a3e43a1dad9a175defdc5816daed6ab1192d4dcd4c8f8a5becd44e63616ba0b3 29294
+grass_medium_01.json	https://api.polyhaven.com/files/grass_medium_01	01d57da17d6f29a175593c9ea2c3b16797ff94bb6c05c789daf4437d681f86a5 33591
+rock_07.json	https://api.polyhaven.com/files/rock_07	97d8555cfa560dbb870ad7b150e26659eedee5e018a19181fbc9fcce74a1166c 25290
+moon_rock_01.json	https://api.polyhaven.com/files/moon_rock_01	17397dd1615a8a87953d596b0313c5ad718677e34638c456c243769a08577773 36862
+tree_small_02.json	https://api.polyhaven.com/files/tree_small_02	e9f8de7e9aa66602ad559c0786e8bc05ea8ee60ab692f5dfb8e8a554d8c8911a 82342
+rocky_terrain_02.json	https://api.polyhaven.com/files/rocky_terrain_02	e8a41e34c421c9d252c5362c392beea6aa821ac891530db4fd5d51c08f9407fa 33967
+coast_sand_01.json	https://api.polyhaven.com/files/coast_sand_01	1df98d49d68849061028a478abf940ebf063efce86b0964b77dda1cd5daf7334 26219
+forest_ground_04.json	https://api.polyhaven.com/files/forest_ground_04	2d591a0413dbbff2d2aa87d7a4fae00bd5c353edb4923aedd443efbc4c691156 27232
+snow_02.json	https://api.polyhaven.com/files/snow_02	d0a6aac09e28b7d1da63edd15c29a57a07b081dc9100997ed792b7b5bff310d1 31562
+mars_topo.jpg	https://planetarymaps.usgs.gov/mosaic/Mars_MGS_MOLA_DEM_mola_128ppdE_clon_0.jpg	curl: (22) The requested URL returned error: 403
+gmt2.txt	https://oceania.generic-mapping-tools.org/server/	69f8b992cef8dec305d1abb88f5a68018ca7ced93653c50b828457bda2d37a74 815
+gmt3.txt	https://oceania.generic-mapping-tools.org/server/mars/	3bb5d445a1facca1414aac54c44916fbd952386b750fa266deac3e3147058f12 276
+gmt.txt	https://oceania.generic-mapping-tools.org/gmt_data_server.txt	b5496ff585760dd11d9cf415a98bc1ab11fba70a5d424483032cf1948a8b4f0d 125886
+moon_rock_01.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/moon_rock_01/moon_rock_01_1k.gltf	004cc353fa0c29572a9ba40535f3716c297466fdf2c650d36deaf9e27eed5ce7 7088
+rock_07.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rock_07/rock_07_1k.gltf	efcc2dcaa133ff8ad5c865dc2135772e8f5dbc83fa38db2ee2cf25382436b6e6 2979
+moon_rock_01_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/moon_rock_01/moon_rock_01_diff_1k.jpg	1cdcb7dea183431326751abc03d30f89f1c51e99ce5b851401d51bd38f606c0b 276354
+rock_07.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_07/rock_07.bin	e4a532a6d6cf4a08c288f501b790f32cba0528136a29959ce774c3cd39369e7e 468936
+moon_rock_01.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/moon_rock_01/moon_rock_01.bin	c6671327046efd27ab1a97c4c716412f209a063184e65f0376e3be6583e8f52a 448168
+nettle_plant.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/nettle_plant/nettle_plant_1k.gltf	45baafa16feb0017e6a46712e2aa7afe7841fd00905075ead8316a5fc8314b0e 10450
+grass_medium_01.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/grass_medium_01/grass_medium_01_1k.gltf	3e5e2a314c94e16de54fd7c28e41709731fbd2b1613ab539f1544f622ddb6a85 27110
+rock_07_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_07/rock_07_diff_1k.jpg	8ff1965aa1664cc4abcc0131c44ee2b97ab14d6e131d7a51429ff261eeb101c8 635452
+grass_medium_01_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_01/grass_medium_01_diff_1k.jpg	71495bd6a11fddcab0aaff38246fea1a7b802a705483f1c7cbca53955daa8050 395673
+grass_medium_01.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/grass_medium_01/grass_medium_01.bin	f4587cabdb96a2e96d8be644923dc954a248edfaaa717a0ff224cacb898bee1f 1006632
+tree_small_02.gltf	https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/tree_small_02/tree_small_02_1k.gltf	3062a709614c05b80fdc1e56583998bc3cb1027b0d52f956c8ecfb882ff8ca6d 9075
+tree_small_02_branch_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_small_02/tree_small_02_branch_diff_1k.jpg	a71b768e330c0c6cca097e30314f6b4e842ef724a1370f6aab14b4434eec64cb 449977
+nettle_plant.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/nettle_plant/nettle_plant.bin	24810f9d80b5fafdd71e1599b0cc81afa3eb9b744cfa8bf388c5e9f30271ba46 956560
+nettle_plant_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/nettle_plant/nettle_plant_diff_1k.jpg	7172a9971818a18a7cb7ebaa144d9d2313b83d2a6180c9582000f7260542ea7b 388629
+tree_small_02_leaves_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_small_02/tree_small_02_leaves_diff_1k.jpg	261e7d7a5ac7d2e16ea8823ff8510be8f3f615999724232994039ad2885e5c36 340003
+coast_sand_01_Displacement.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coast_sand_01/coast_sand_01_disp_1k.jpg	e7f08f61db1de5b3efa8b8856544f69e66a69cdfa94c535d3e5759d23effec71 325269
+coast_sand_01_Diffuse.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coast_sand_01/coast_sand_01_diff_1k.jpg	58af2e40100f7f405703a86d593af64379f822c4786850def23ecfc921450d54 960614
+coast_sand_01_Rough.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coast_sand_01/coast_sand_01_rough_1k.jpg	cbc3e0bf2214e04318a643c9dc81f50f33cc5f7b935a20016c5d9efd9a6d1696 383892
+tree_small_02_diff_1k.jpg	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_small_02/tree_small_02_diff_1k.jpg	4e0093f407b3a1120a36de49a48ebe5a465a9a9b77e361c7a3e66866e115e404 863246
+rocky_terrain_02_Diffuse.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_terrain_02/rocky_terrain_02_diff_1k.jpg	d570c10b1d5302f4fde9e0e94f4cbab0d5e112fc3fe2b3b91c38a98bd3ddaf4b 843188
+coast_sand_01_nor_gl.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coast_sand_01/coast_sand_01_nor_gl_1k.jpg	fe4d045aec99e71e80f682fcf0ad958d2dff1fe614b73178b304d1bac047b54a 1146826
+rocky_terrain_02_Displacement.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_terrain_02/rocky_terrain_02_disp_1k.jpg	86283342d3faa7a5b6e67438b5c3de5a8eaab3139ee133404bcb6124093dd2d2 238902
+rocky_terrain_02_Rough.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_terrain_02/rocky_terrain_02_rough_1k.jpg	8652ee05de206888eb77f84df7c8080f6ffef27afadb7917127726570b66c45d 437094
+rocky_terrain_02_nor_gl.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_terrain_02/rocky_terrain_02_nor_gl_1k.jpg	f4f9d9671c660f4e509e96d5da3091887dfd557e1353e313fa2d1dc789499ffd 993692
+forest_ground_04_Displacement.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_04/forest_ground_04_disp_1k.jpg	fe78a817ebc14f3b8fc58afa165661fcaa831a5141b85205cae797d955359979 223545
+forest_ground_04_Diffuse.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_04/forest_ground_04_diff_1k.jpg	50a4dda30875020c64385261aa7e00e2155b592302fa6794165f58fae73cbd2c 1113899
+snow_02_Displacement.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_02/snow_02_disp_1k.jpg	aa3e8bcb3158bd27ce69c60aa6ba73370c3f15009788d4b95371e53b4d8e6214 143888
+forest_ground_04_Rough.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_04/forest_ground_04_rough_1k.jpg	89d4d50395eb92824a64132c4bc8a5a09009071e0b325ab66dc3104c7a3090ed 627507
+snow_02_Diffuse.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_02/snow_02_diff_1k.jpg	523a4e69c90b96d787dd69b897f29a2b3761a017024405c60aa630d1e8e9009a 325497
+forest_ground_04_nor_gl.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_04/forest_ground_04_nor_gl_1k.jpg	9c3a0200e02ce40edffbbf9f5f623ef08ea9b1b7812b556182ec978f88887151 1326812
+snow_02_Rough.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_02/snow_02_rough_1k.jpg	b6dea8039ac2a5beaed6fd41834fb55540cc76b492edd1d48ba2da2f30f1cb75 146089
+snow_02_nor_gl.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_02/snow_02_nor_gl_1k.jpg	9495ec680616b8340e2cbecbd151bff84c690cfad4209e90cc98d2d0ba81f810 1081858
+tree_small_02.bin	https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/tree_small_02/tree_small_02.bin	8da6c3c389ad8748286d1b7488cd827f75ebdad9d8f59ef7dfb0916df5edc634 95102324
+meg016.html	https://pds-geosciences.wustl.edu/mgs/mgs-m-mola-5-megdr-l3-v1/mgsl_300x/meg016/	curl: (22) The requested URL returned error: 500
+gmt4.txt	https://oceania.generic-mapping-tools.org/server/mars/mars_relief/mars_relief_04m_p/	3ae3bef834db253c43fd0ab48e0630048839b0b1f2a778a212f9be4dfa705383 487
+gmt5.txt	https://oceania.generic-mapping-tools.org/server/mars/mars_relief/	73eb2793271d9614206c0531dbe74cd97ac2e1586fb3c0acd11ab35156fbd147 3667
+S90W180.jp2	https://oceania.generic-mapping-tools.org/server/mars/mars_relief/mars_relief_04m_p/S90W180.mars_relief_04m_p.jp2	52334a9e0a87dacabdd7a9af6019109e63eabdbdaad9265d6c49bc4984272764 6229442
+S90E000.jp2	https://oceania.generic-mapping-tools.org/server/mars/mars_relief/mars_relief_04m_p/S90E000.mars_relief_04m_p.jp2	5e215072907fa85874a3a23d4e16336f99d29d2780fbaaf45acc64553029e59c 6404208
+basis-license.txt	https://raw.githubusercontent.com/BinomialLLC/basis_universal/master/LICENSE	065fcf48d6af21c0b75e23be5ed5753aee75c892e1c2cf178fa6736305614a5c 11347
+basis.json	https://registry.npmjs.org/basisu/latest	1b9a6781a01911ba91c6d682f73a239dd7de8b6c9cc957f33ae648edc337edb9 2374
+loader.js	https://raw.githubusercontent.com/mrdoob/three.js/r128/examples/js/loaders/BasisTextureLoader.js	912c6d7b4c1bc110f6e7c4f75f47902ce5e2b662ace029566d9538bd970bb34c 19593
+transcoder.js	https://raw.githubusercontent.com/mrdoob/three.js/r128/examples/js/libs/basis/basis_transcoder.js	b352d4fb1b2b5f66877a37c418d061693cee99245bdaf38e6b6ba17c9f34a964 62997
+transcoder.wasm	https://raw.githubusercontent.com/mrdoob/three.js/r128/examples/js/libs/basis/basis_transcoder.wasm	e7dcac729b9e38208a1382f17da3d64a3108a8390e95c912d24bd95b7bc2fb5b 440267
+basisu-1.16.3.tgz	https://registry.npmjs.org/basisu/-/basisu-1.16.3.tgz	b79c0b858730a0bc89a9ac2926195a49082b5af1b4c66f03440655374161e8ca 9834877
+saturn.jpg	https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/saturn.jpg	09086aa5cb7ff38a41a31477ad967e4fb0e9703b2cb7a23f2c0c0a78381f27c4 687644
+neptune.jpg	https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/neptune.jpg	9f3a082a58b3b4d6ee3d75b98d9b44e5e9314e8ea728aa5bb20a6cb458e21d33 1481888
+jupiter.jpg	https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/jupiter.jpg	82fcef5b104368879865601e446aecba81dfe13ad05d341f3c45e7beeed152d8 5152546
+titan.png	https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/titan.png	fe440ed822243633369ebb9ee28d320e2ef63ac1a899dc98d76d5fffb1053225 2478053
+uranus.jpg	https://www.solarsystemscope.com/textures/download/2k_uranus.jpg	d15239d46f82d3ea13d2b260b5b29b2a382f42f2916dae0694d0387b1204a09d 77751
+venus_clouds.jpg	https://www.solarsystemscope.com/textures/download/4k_venus_atmosphere.jpg	a14aeba3c6ad7a56f989bb32008dec548077aeded420495b34df98f2dc14ba91 1546146
+mercury.jpg	https://www.solarsystemscope.com/textures/download/8k_mercury.jpg	5c8bd885ae3571c6ba2cd34b3446b9c6d767e314bf0ee8c1d5c147cadd388fc3 15035740
+venus.jpg	https://www.solarsystemscope.com/textures/download/8k_venus_surface.jpg	9bc21a50577ed8ac734cda91058724c7a741c19427aa276224ce349351432c5b 12523129
+moon.jpg	https://www.solarsystemscope.com/textures/download/8k_moon.jpg	d1875bcec83588ca25e4802e576f6bb9f88b39e1e403cb41ff55867419c54796 15030356
+aerial_grass_rock.json	https://api.polyhaven.com/files/aerial_grass_rock	b4fc59bf78a2ea9c1ce18eaa46e004b98b89f37bdac38d18e6ceac4fd8cb5344 29769
+aerial_rocks_02.json	https://api.polyhaven.com/files/aerial_rocks_02	d9a1e05259c7a20896191d07dba5affdb02f05ec969d8e987800bf097aa17f59 29036
+aerial_grass_rock_Displacement.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_grass_rock/aerial_grass_rock_disp_2k.jpg	402db9334208ac6b505e4aa955ee9564d04073e5507b49adfc84282c26181dc8 530342
+aerial_rocks_02_Displacement.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_rocks_02/aerial_rocks_02_disp_2k.jpg	d67a273e73cafdcda427a969660edcd1e58ab124fc9f17206068995d4f5b735b 320733
+aerial_grass_rock_Diffuse.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_grass_rock/aerial_grass_rock_diff_2k.jpg	1a2ddfa4652adbe00447b940c40019d46f4b88245bc1b341cdf622c2110b7bc5 2624635
+aerial_rocks_02_Diffuse.jpg	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_rocks_02/aerial_rocks_02_diff_2k.jpg	f759d2471cb6a4b3b37d0a5a249adbad1d4d48d67825f37622a603dac8d9bb22 2914545

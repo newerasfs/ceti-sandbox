@@ -1,0 +1,5352 @@
+{
+  "id": "azure",
+  "profile": {
+    "referenceGravity": 0.92,
+    "bar": 1,
+    "kelvin": 294,
+    "solvent": "carbonate seawater",
+    "environment": "sea",
+    "context": "Shallow clear lagoons favour light-harvesting reef colonies. Wave action and carbonate precipitation cement porous reef limestone."
+  },
+  "rules": {
+    "cover": [
+      1.2,
+      1.46,
+      1.11
+    ],
+    "stone": 0.7,
+    "relief": 1.16,
+    "patch": 36,
+    "dominant": "Atoll parasol tree",
+    "landmark": "Atoll needle",
+    "gravity": 0.92,
+    "air": 1,
+    "mode": "sea",
+    "growth": "antler",
+    "fracture": "reef",
+    "dip": 0.09,
+    "roughness": 0.55,
+    "transmission": 0.72,
+    "aquatic": true
+  },
+  "atlas": "assets/planets/azure/textures/impostors.png",
+  "assets": [
+    {
+      "id": "azure_flora_001",
+      "category": "flora",
+      "name": "Atoll starwort",
+      "height": 0.21,
+      "model": "assets/planets/azure/flora/azure_flora_001.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_001.png",
+      "card": [
+        0.330697,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.55,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.07000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_002",
+      "category": "flora",
+      "name": "Atoll cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/azure/flora/azure_flora_002.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_002.png",
+      "card": [
+        0.344855,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.77,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "forest",
+          "fen"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.29000000000000004,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_003",
+      "category": "flora",
+      "name": "Atoll vault tree",
+      "height": 17.4888,
+      "model": "assets/planets/azure/flora/azure_flora_003.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_003.png",
+      "card": [
+        14.031478,
+        18.605106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0103,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 8.395,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.16000000000000003,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_004",
+      "category": "flora",
+      "name": "Atoll ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/azure/flora/azure_flora_004.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_004.png",
+      "card": [
+        1.050761,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.88
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_005",
+      "category": "flora",
+      "name": "Atoll brush reed",
+      "height": 1.6872,
+      "model": "assets/planets/azure/flora/azure_flora_005.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_005.png",
+      "card": [
+        2.364357,
+        1.794894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.89,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "specialist",
+        "collision": 0.052,
+        "flex": 0.1067,
+        "biomes": [
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.81,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.41000000000000003,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_006",
+      "category": "flora",
+      "name": "Atoll scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/azure/flora/azure_flora_006.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_006.png",
+      "card": [
+        0.92883,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.32,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "upland",
+          "tundra"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          252,
+          332
+        ],
+        "wet": [
+          0,
+          0.8
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_007",
+      "category": "flora",
+      "name": "Atoll fork scrub",
+      "height": 2.1604,
+      "model": "assets/planets/azure/flora/azure_flora_007.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_007.png",
+      "card": [
+        3.119403,
+        2.298298
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 306,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0833,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 1.037,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.71
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_008",
+      "category": "flora",
+      "name": "Atoll twining runner",
+      "height": 2.7262,
+      "model": "assets/planets/azure/flora/azure_flora_008.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_008.png",
+      "card": [
+        2.769618,
+        2.900213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.72,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.066,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 1.309,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.24,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_009",
+      "category": "flora",
+      "name": "Atoll gill hood",
+      "height": 0.42,
+      "model": "assets/planets/azure/flora/azure_flora_009.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_009.png",
+      "card": [
+        1.232661,
+        0.446808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.87,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "forest",
+          "fen"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.39,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_010",
+      "category": "flora",
+      "name": "Atoll shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/azure/flora/azure_flora_010.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_010.png",
+      "card": [
+        2.070544,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.65,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.17000000000000004,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_011",
+      "category": "flora",
+      "name": "Atoll antler reef",
+      "height": 1.3888,
+      "model": "assets/planets/azure/flora/azure_flora_011.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_011.png",
+      "card": [
+        1.751291,
+        1.477447
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "reef",
+        "humidity": 0.92,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": true,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.1296,
+        "biomes": [
+          "shelf"
+        ],
+        "spacing": 2.4,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.44000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0,
+        "depth": [
+          0.12,
+          1.5
+        ],
+        "exposure": 0.55
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_012",
+      "category": "flora",
+      "name": "Atoll bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/azure/flora/azure_flora_012.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_012.png",
+      "card": [
+        1.43207,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.98,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": true,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "shelf"
+        ],
+        "spacing": 2.4,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.5,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0,
+        "depth": [
+          0.12,
+          3.8
+        ],
+        "exposure": 0.55
+      },
+      "rationale": "Gas chambers keep the radial colony at the illuminated fluid interface. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_013",
+      "category": "flora",
+      "name": "Atoll barrel store",
+      "height": 0.93,
+      "model": "assets/planets/azure/flora/azure_flora_013.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_013.png",
+      "card": [
+        1.481629,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.12,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 306,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.6
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_014",
+      "category": "flora",
+      "name": "Atoll sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/azure/flora/azure_flora_014.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_014.png",
+      "card": [
+        2.105449,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.27,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 306,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.75
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_015",
+      "category": "flora",
+      "name": "Atoll lace fern",
+      "height": 0.84,
+      "model": "assets/planets/azure/flora/azure_flora_015.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_015.png",
+      "card": [
+        1.650938,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.83,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "fen",
+          "forest"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.35,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_016",
+      "category": "flora",
+      "name": "Atoll fan shrub",
+      "height": 2.3867,
+      "model": "assets/planets/azure/flora/azure_flora_016.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_016.png",
+      "card": [
+        5.303217,
+        2.539042
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "drift",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.0754,
+        "biomes": [
+          "meadow"
+        ],
+        "spacing": 1.146,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.94
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_017",
+      "category": "flora",
+      "name": "Atoll spore mace",
+      "height": 0.52,
+      "model": "assets/planets/azure/flora/azure_flora_017.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_017.png",
+      "card": [
+        0.654208,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.52,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.040000000000000036,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_018",
+      "category": "flora",
+      "name": "Atoll creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/azure/flora/azure_flora_018.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_018.png",
+      "card": [
+        1.933094,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.67,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.19000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_019",
+      "category": "flora",
+      "name": "Atoll cup trap",
+      "height": 0.79,
+      "model": "assets/planets/azure/flora/azure_flora_019.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_019.png",
+      "card": [
+        1.521256,
+        0.840426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 306,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.16000000000000003,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_020",
+      "category": "flora",
+      "name": "Atoll needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/azure/flora/azure_flora_020.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_020.png",
+      "card": [
+        0.299167,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.28,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          252,
+          332
+        ],
+        "wet": [
+          0,
+          0.76
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_021",
+      "category": "flora",
+      "name": "Atoll pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/azure/flora/azure_flora_021.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_021.png",
+      "card": [
+        1.052981,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "meadow"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.010000000000000009,
+          0.97
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_022",
+      "category": "flora",
+      "name": "Atoll bead vine",
+      "height": 1.1522,
+      "model": "assets/planets/azure/flora/azure_flora_022.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_022.png",
+      "card": [
+        1.262383,
+        1.225745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shade",
+        "humidity": 0.76,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1562,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 0.553,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.28,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_023",
+      "category": "flora",
+      "name": "Atoll plate reef",
+      "height": 0.64,
+      "model": "assets/planets/azure/flora/azure_flora_023.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_023.png",
+      "card": [
+        3.02658,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.96,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": true,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "shore",
+          "shelf"
+        ],
+        "spacing": 2.4,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.48,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0,
+        "depth": [
+          0.12,
+          1.5
+        ],
+        "exposure": 0.55
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_024",
+      "category": "flora",
+      "name": "Atoll stilt tree",
+      "height": 6.3783,
+      "model": "assets/planets/azure/flora/azure_flora_024.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_024.png",
+      "card": [
+        4.002397,
+        6.785426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "drift",
+        "humidity": 0.8,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "specialist",
+        "collision": 0,
+        "flex": 0.0282,
+        "biomes": [
+          "shore",
+          "fen"
+        ],
+        "spacing": 3.062,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.32000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_025",
+      "category": "flora",
+      "name": "Atoll spire conifer",
+      "height": 13.3738,
+      "model": "assets/planets/azure/flora/azure_flora_025.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_025.png",
+      "card": [
+        6.520895,
+        14.227448
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.45,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0135,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 6.419,
+        "cluster": 1,
+        "kelvin": [
+          252,
+          332
+        ],
+        "wet": [
+          0,
+          0.9299999999999999
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_026",
+      "category": "flora",
+      "name": "Atoll parasol tree",
+      "height": 9.2588,
+      "model": "assets/planets/azure/flora/azure_flora_026.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_026.png",
+      "card": [
+        9.458798,
+        9.849787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "arid",
+        "humidity": 0.3,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 306,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0194,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 4.444,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.78
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_027",
+      "category": "flora",
+      "name": "Atoll pendant tree",
+      "height": 11.3163,
+      "model": "assets/planets/azure/flora/azure_flora_027.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_027.png",
+      "card": [
+        8.367284,
+        12.038617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.81,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0159,
+        "biomes": [
+          "fen"
+        ],
+        "spacing": 5.432,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.33000000000000007,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_028",
+      "category": "flora",
+      "name": "Atoll screw tree",
+      "height": 7.6128,
+      "model": "assets/planets/azure/flora/azure_flora_028.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_028.png",
+      "card": [
+        6.51604,
+        8.098723
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "drift",
+        "humidity": 0.48,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.0236,
+        "biomes": [
+          "upland",
+          "meadow"
+        ],
+        "spacing": 3.654,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.96
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_029",
+      "category": "flora",
+      "name": "Atoll buttress elder",
+      "height": 32.9202,
+      "model": "assets/planets/azure/flora/azure_flora_029.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_029.png",
+      "card": [
+        33.035233,
+        35.021488
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.74,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.0055,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.26,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_flora_030",
+      "category": "flora",
+      "name": "Atoll nursery clump",
+      "height": 4.3208,
+      "model": "assets/planets/azure/flora/azure_flora_030.glb",
+      "sprite": "assets/planets/azure/flora/azure_flora_030.png",
+      "card": [
+        2.857299,
+        4.596596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.61,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0417,
+        "biomes": [
+          "meadow",
+          "fen"
+        ],
+        "spacing": 2.074,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.13,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. Shallow clear lagoons favour light-harvesting reef colonies. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "azure_rocks_001",
+      "category": "rocks",
+      "name": "Atoll coralline pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/azure/rocks/azure_rocks_001.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_001.png",
+      "card": [
+        0.43946,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated contact during transport rounds loose fragments and sorts them into low clusters. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_002",
+      "category": "rocks",
+      "name": "Atoll basalt joint block",
+      "height": 1.45,
+      "model": "assets/planets/azure/rocks/azure_rocks_002.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_002.png",
+      "card": [
+        3.310715,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_003",
+      "category": "rocks",
+      "name": "Atoll calcite prism group",
+      "height": 0.67,
+      "model": "assets/planets/azure/rocks/azure_rocks_003.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_003.png",
+      "card": [
+        1.3338,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Growth from a supersaturated fluid exposes crystal faces on crowded parallel prisms. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_004",
+      "category": "rocks",
+      "name": "Atoll tuff rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/azure/rocks/azure_rocks_004.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_004.png",
+      "card": [
+        2.148492,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_005",
+      "category": "rocks",
+      "name": "Atoll chalk tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/azure/rocks/azure_rocks_005.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_005.png",
+      "card": [
+        4.378828,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_006",
+      "category": "rocks",
+      "name": "Atoll flint split nodule",
+      "height": 0.81,
+      "model": "assets/planets/azure/rocks/azure_rocks_006.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_006.png",
+      "card": [
+        1.938318,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_007",
+      "category": "rocks",
+      "name": "Atoll calcite geode window",
+      "height": 1.1,
+      "model": "assets/planets/azure/rocks/azure_rocks_007.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_007.png",
+      "card": [
+        1.668123,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystals grow inwards from the walls of a fluid or vapour filled cavity. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_008",
+      "category": "rocks",
+      "name": "Atoll gypsum blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/azure/rocks/azure_rocks_008.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_008.png",
+      "card": [
+        0.731574,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_009",
+      "category": "rocks",
+      "name": "Atoll basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/azure/rocks/azure_rocks_009.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_009.png",
+      "card": [
+        6.571949,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_010",
+      "category": "rocks",
+      "name": "Atoll silica vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/azure/rocks/azure_rocks_010.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_010.png",
+      "card": [
+        7.152196,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A contrasting infill traces tensile cracks across a fractured exposure. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_011",
+      "category": "rocks",
+      "name": "Atoll limestone concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/azure/rocks/azure_rocks_011.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_011.png",
+      "card": [
+        1.936729,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Cement or frost accretion around separate nuclei builds rounded nodules. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_012",
+      "category": "rocks",
+      "name": "Atoll chalk laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/azure/rocks/azure_rocks_012.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_012.png",
+      "card": [
+        4.353456,
+        1.914894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_013",
+      "category": "rocks",
+      "name": "Atoll breccia breccia",
+      "height": 1.03,
+      "model": "assets/planets/azure/rocks/azure_rocks_013.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_013.png",
+      "card": [
+        2.77639,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_014",
+      "category": "rocks",
+      "name": "Atoll hoarfrost spray",
+      "height": 0.33,
+      "model": "assets/planets/azure/rocks/azure_rocks_014.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_014.png",
+      "card": [
+        0.397345,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "azure_rocks_015",
+      "category": "rocks",
+      "name": "Atoll tuff block train",
+      "height": 2.23,
+      "model": "assets/planets/azure/rocks/azure_rocks_015.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_015.png",
+      "card": [
+        13.297932,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_016",
+      "category": "rocks",
+      "name": "Atoll shell flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/azure/rocks/azure_rocks_016.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_016.png",
+      "card": [
+        3.640731,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_017",
+      "category": "rocks",
+      "name": "Atoll scoria porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/azure/rocks/azure_rocks_017.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_017.png",
+      "card": [
+        1.263065,
+        0.765958
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 306,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_018",
+      "category": "rocks",
+      "name": "Atoll calcite radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/azure/rocks/azure_rocks_018.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_018.png",
+      "card": [
+        0.60492,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Competing plates nucleate at a shared centre and diverge as they grow. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_019",
+      "category": "rocks",
+      "name": "Atoll basalt fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/azure/rocks/azure_rocks_019.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_019.png",
+      "card": [
+        3.886291,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_020",
+      "category": "rocks",
+      "name": "Atoll chert banded lens",
+      "height": 0.89,
+      "model": "assets/planets/azure/rocks/azure_rocks_020.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_020.png",
+      "card": [
+        1.976066,
+        0.946809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_021",
+      "category": "rocks",
+      "name": "Atoll limestone rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/azure/rocks/azure_rocks_021.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_021.png",
+      "card": [
+        4.975903,
+        2.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_022",
+      "category": "rocks",
+      "name": "Atoll stepped ice",
+      "height": 0.48,
+      "model": "assets/planets/azure/rocks/azure_rocks_022.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_022.png",
+      "card": [
+        0.602949,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "azure_rocks_023",
+      "category": "rocks",
+      "name": "Atoll carbonate mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/azure/rocks/azure_rocks_023.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_023.png",
+      "card": [
+        5.221471,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_024",
+      "category": "rocks",
+      "name": "Atoll silica sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/azure/rocks/azure_rocks_024.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_024.png",
+      "card": [
+        1.267265,
+        0.734043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 306,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Material condensing near an outlet accumulates in successive bulbous coats. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_025",
+      "category": "rocks",
+      "name": "Atoll ice twins",
+      "height": 0.91,
+      "model": "assets/planets/azure/rocks/azure_rocks_025.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_025.png",
+      "card": [
+        0.858277,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "azure_rocks_026",
+      "category": "rocks",
+      "name": "Atoll chalk striated boss",
+      "height": 1.28,
+      "model": "assets/planets/azure/rocks/azure_rocks_026.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_026.png",
+      "card": [
+        2.817343,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_027",
+      "category": "rocks",
+      "name": "Atoll limestone scree cone",
+      "height": 1.36,
+      "model": "assets/planets/azure/rocks/azure_rocks_027.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_027.png",
+      "card": [
+        6.919283,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_028",
+      "category": "rocks",
+      "name": "Atoll basalt intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/azure/rocks/azure_rocks_028.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_028.png",
+      "card": [
+        16.409977,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_rocks_029",
+      "category": "rocks",
+      "name": "Atoll rime aggregate",
+      "height": 0.23,
+      "model": "assets/planets/azure/rocks/azure_rocks_029.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_029.png",
+      "card": [
+        0.656123,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "azure_rocks_030",
+      "category": "rocks",
+      "name": "Atoll basalt shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/azure/rocks/azure_rocks_030.glb",
+      "sprite": "assets/planets/azure/rocks/azure_rocks_030.png",
+      "card": [
+        1.15267,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_001",
+      "category": "formations",
+      "name": "Atoll arch",
+      "height": 12.2426,
+      "model": "assets/planets/azure/formations/azure_formations_001.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_001.png",
+      "card": [
+        29.944458,
+        13.024044
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_002",
+      "category": "formations",
+      "name": "Atoll rim crater",
+      "height": 2.4485,
+      "model": "assets/planets/azure/formations/azure_formations_002.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_002.png",
+      "card": [
+        18.466085,
+        2.604787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.767,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_003",
+      "category": "formations",
+      "name": "Atoll needle",
+      "height": 23.4649,
+      "model": "assets/planets/azure/formations/azure_formations_003.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_003.png",
+      "card": [
+        31.511856,
+        24.962658
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.21700000000000003,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3089,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_004",
+      "category": "formations",
+      "name": "Atoll tiered basin",
+      "height": 4.1829,
+      "model": "assets/planets/azure/formations/azure_formations_004.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_004.png",
+      "card": [
+        29.977385,
+        4.449893
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 4.727,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Successive episodes of filling and retreat mark nested levels on a basin wall. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_005",
+      "category": "formations",
+      "name": "Atoll slot canyon",
+      "height": 9.9981,
+      "model": "assets/planets/azure/formations/azure_formations_005.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_005.png",
+      "card": [
+        44.907909,
+        10.636277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 11.298,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_006",
+      "category": "formations",
+      "name": "Atoll rim vent",
+      "height": 2.1424,
+      "model": "assets/planets/azure/formations/azure_formations_006.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_006.png",
+      "card": [
+        4.405717,
+        2.279149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 306,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.421,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_007",
+      "category": "formations",
+      "name": "Atoll joint cave",
+      "height": 6.7334,
+      "model": "assets/planets/azure/formations/azure_formations_007.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_007.png",
+      "card": [
+        18.376324,
+        7.163191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 7.609,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_008",
+      "category": "formations",
+      "name": "Atoll pressure ridge",
+      "height": 3.2647,
+      "model": "assets/planets/azure/formations/azure_formations_008.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_008.png",
+      "card": [
+        10.586175,
+        3.473085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.14,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 3.689,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "azure_formations_009",
+      "category": "formations",
+      "name": "Atoll collapse sinkhole",
+      "height": 4.897,
+      "model": "assets/planets/azure/formations/azure_formations_009.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_009.png",
+      "card": [
+        21.451601,
+        5.209574
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.534,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_010",
+      "category": "formations",
+      "name": "Atoll fracture swarm",
+      "height": 1.2651,
+      "model": "assets/planets/azure/formations/azure_formations_010.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_010.png",
+      "card": [
+        6.022369,
+        1.345851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.43,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_011",
+      "category": "formations",
+      "name": "Atoll hoodoo",
+      "height": 8.5698,
+      "model": "assets/planets/azure/formations/azure_formations_011.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_011.png",
+      "card": [
+        20.548464,
+        9.116809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 9.684,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_012",
+      "category": "formations",
+      "name": "Atoll lobate tongue",
+      "height": 1.8772,
+      "model": "assets/planets/azure/formations/azure_formations_012.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_012.png",
+      "card": [
+        9.053913,
+        1.997021
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 2.121,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_013",
+      "category": "formations",
+      "name": "Atoll fan apron",
+      "height": 0.8366,
+      "model": "assets/planets/azure/formations/azure_formations_013.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_013.png",
+      "card": [
+        8.235373,
+        0.89
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.945,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_014",
+      "category": "formations",
+      "name": "Atoll nested caldera",
+      "height": 18.3638,
+      "model": "assets/planets/azure/formations/azure_formations_014.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_014.png",
+      "card": [
+        113.805527,
+        19.535957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 306,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_015",
+      "category": "formations",
+      "name": "Atoll mesa",
+      "height": 14.283,
+      "model": "assets/planets/azure/formations/azure_formations_015.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_015.png",
+      "card": [
+        57.551838,
+        15.194681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_016",
+      "category": "formations",
+      "name": "Atoll sawtooth divide",
+      "height": 21.4245,
+      "model": "assets/planets/azure/formations/azure_formations_016.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_016.png",
+      "card": [
+        75.114403,
+        22.792021
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Offset joint sets leave pointed summits along a narrow drainage divide. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_017",
+      "category": "formations",
+      "name": "Atoll sastrugi",
+      "height": 0.2346,
+      "model": "assets/planets/azure/formations/azure_formations_017.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_017.png",
+      "card": [
+        8.314313,
+        0.249574
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.265,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "azure_formations_018",
+      "category": "formations",
+      "name": "Atoll terrace flight",
+      "height": 3.6728,
+      "model": "assets/planets/azure/formations/azure_formations_018.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_018.png",
+      "card": [
+        23.01902,
+        3.907234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 4.15,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated changes of base level cut a staircase of exposed benches. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_019",
+      "category": "formations",
+      "name": "Atoll hollow cone",
+      "height": 7.9577,
+      "model": "assets/planets/azure/formations/azure_formations_019.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_019.png",
+      "card": [
+        29.267986,
+        8.465638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 306,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 8.992,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_020",
+      "category": "formations",
+      "name": "Atoll sinuous channel",
+      "height": 2.9586,
+      "model": "assets/planets/azure/formations/azure_formations_020.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_020.png",
+      "card": [
+        31.351776,
+        3.147447
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 3.343,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Flow focused into a shallow trough leaves two curving lateral levees. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_021",
+      "category": "formations",
+      "name": "Atoll slump blocks",
+      "height": 6.0193,
+      "model": "assets/planets/azure/formations/azure_formations_021.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_021.png",
+      "card": [
+        26.533258,
+        6.403511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 6.802,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_022",
+      "category": "formations",
+      "name": "Atoll buttress wall",
+      "height": 11.8345,
+      "model": "assets/planets/azure/formations/azure_formations_022.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_022.png",
+      "card": [
+        49.900791,
+        12.589894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_023",
+      "category": "formations",
+      "name": "Atoll dome field",
+      "height": 5.3051,
+      "model": "assets/planets/azure/formations/azure_formations_023.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_023.png",
+      "card": [
+        31.703699,
+        5.643723
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.995,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_024",
+      "category": "formations",
+      "name": "Atoll radial ejecta",
+      "height": 1.1222,
+      "model": "assets/planets/azure/formations/azure_formations_024.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_024.png",
+      "card": [
+        9.092565,
+        1.19383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.268,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_025",
+      "category": "formations",
+      "name": "Atoll cleft tower",
+      "height": 16.8335,
+      "model": "assets/planets/azure/formations/azure_formations_025.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_025.png",
+      "card": [
+        21.35038,
+        17.907978
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2917,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_026",
+      "category": "formations",
+      "name": "Atoll scalloped scarp",
+      "height": 6.6314,
+      "model": "assets/planets/azure/formations/azure_formations_026.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_026.png",
+      "card": [
+        37.291649,
+        7.054681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 7.493,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_027",
+      "category": "formations",
+      "name": "Atoll frost polygons",
+      "height": 0.4897,
+      "model": "assets/planets/azure/formations/azure_formations_027.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_027.png",
+      "card": [
+        21.442331,
+        0.520957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.553,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "azure_formations_028",
+      "category": "formations",
+      "name": "Atoll talus chute",
+      "height": 3.1627,
+      "model": "assets/planets/azure/formations/azure_formations_028.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_028.png",
+      "card": [
+        13.793689,
+        3.364574
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.574,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_029",
+      "category": "formations",
+      "name": "Atoll pierced fin",
+      "height": 10.2021,
+      "model": "assets/planets/azure/formations/azure_formations_029.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_029.png",
+      "card": [
+        44.643013,
+        10.853297
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 11.528,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. Wave action and carbonate precipitation cement porous reef limestone."
+    },
+    {
+      "id": "azure_formations_030",
+      "category": "formations",
+      "name": "Atoll summit complex",
+      "height": 37.7479,
+      "model": "assets/planets/azure/formations/azure_formations_030.glb",
+      "sprite": "assets/planets/azure/formations/azure_formations_030.png",
+      "card": [
+        87.57444,
+        40.157337
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. Wave action and carbonate precipitation cement porous reef limestone."
+    }
+  ],
+  "normal": "assets/planets/azure/textures/normal.png",
+  "roughness": "assets/planets/azure/textures/roughness.png",
+  "albedo": "assets/planets/azure/textures/albedo.png"
+}

@@ -1,0 +1,5 @@
+mola.grd https://oceania.generic-mapping-tools.org/server/mars/mars_relief/mars_relief_04m_g.grd
+mola2.grd https://gmtserver.generic-mapping-tools.org/server/mars/mars_relief/mars_relief_04m_g.grd
+mola3.img https://planetarydata.jpl.nasa.gov/img/data/mola/mgsl_300x/meg016/megt90n000eb.img
+mola4.img https://pds-geosciences.wustl.edu/mgs/mgs-m-mola-5-megdr-l3-v1/mgsl_300x/meg004/megt90n000cb.img
+mola5.img https://pds-geosciences.wustl.edu/mgs/mgs-m-mola-5-megdr-l3-v1/mgsl_300x/meg032/megt90n000fb.img

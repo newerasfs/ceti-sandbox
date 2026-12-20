@@ -1,0 +1,30 @@
+Архивная сверка предыдущей версии. Для текущей сборки используйте SHA256SUMS.txt.
+
+Сравнение с файлом Astra _1_.html (SHA-256 62fe5f7951ef514eed30dc66386310910ab08cf0712e8ff3a5bb295d94bb8d91)
+Проверены исходные байты, включая отступы и переводы строк.
+
+Исходные строки → файл и строки после разделения → SHA-256 общего фрагмента
+2787–2810  js/lighting.js 130–153  2757658361f5887e1401f3b163984a09b4ad22bb2014d145fcbc3b253d609b10
+2900–2945  js/lighting.js 243–288  68b10abe19b3d8bb208fc744c8c4e7038249696741e2fd534810194986554d71
+3215–3254  js/lighting.js 558–597  b5d32707e57fcddcc9857ff9cd09be252b3daf3fcddcaad00ad0f566fc9ace74
+3337–3353  js/atmosphere.js 80–96  5574b5876634f14bef75ffbdf2fae4e4cdcc5a754cc1ebc03098fc90cb47d267
+3358–3364  js/atmosphere.js 101–107  5bb9cb4c3a0cd87edd741a9fe98270cfd29ee69d39c3302b62b1bcb61e28f2d9
+3375–3418  js/atmosphere.js 131–174  332567723a1833d3420e3efff5546d2f00b866932b45f2fb4cd7a96a5d8a49c2
+3422–3426  js/atmosphere.js 184–188  c831fa91f7752a146ce5f8933bdda1285f7e6260ed93b8a82124c5045d81be15
+3430–3442  js/atmosphere.js 200–212  26fa859aac15a863c4676dc29ac3d4d37709900378acd1155b0c445c4c4514fb
+3619–3642  js/planets.js 196–219  475ff18769ef9d0530864a9218a96db7e5359fa9958622f9f152d92648133261
+3872–3920  js/planets.js 500–548  97c7514c4f8e74cb5d59a77b661d691c290c22e87f5b5cd89f9481db221670ac
+3927–3952  js/planets.js 556–581  9c320ea411bea5bee132ca726d1627317618c5ca2773344dc1ea9702aea48532
+3993–3994  js/planets.js 623–624  13f48770b97ab6f52d01d25bc6109e5e81ab67a606047f2a0116601ab5b249bc
+3997–4000  js/planets.js 627–630  ee39f0543ecab61bf89b3c430cebe41ebe870bf270323e753e657cdd31120f0d
+4001–4006  js/planets.js 638–643  3575f5b31f53709a6977c631f45c830d09571274ffda348ec91396be8069ab76
+4008–4057  js/planets.js 664–713  16e4897bd26625255dd024972e7c7aa5564a31227e091772b4aefb501740d557
+4068–4073  js/planets.js 724–729  e261bc19b37e72be02d119ebe49eb4069774426616331150d12dbbdb6dea57f9
+4074–4077  js/planets.js 746–749  d1a2e7dc77733b52d84b13a7184f69b81a82ff547daa1e572f9a5c8a3fa525e1
+10406–10426  js/terrain.js 239–259  b65e2acd163f27c72c1c4378e22b2459ea3a736b6386d0dae8d0f993d008737c
+10549–10554  js/terrain.js 407–412  0b36e7da8726b02fae6e35097b7a347fffc0df7e79aef7986fddf44adf895373
+11201–11203  js/scatter.js 419–421  276ced5dd249a46b4a3b3da61cf19407f6462246c0463afd078f7a63d46a9d23
+13019–13024  js/render.js 207–212  edb9e8d964f87784acab739091eea5cae4d087d089d422f3e9b9325aad710bfa
+
+Исходные секции script с неизменённым содержимым (сравнение после удаления пробелов и переносов вокруг секции)
+three.min.js, CopyShader.js, LuminosityHighPassShader.js, EffectComposer.js, RenderPass.js, ShaderPass.js, UnrealBloomPass.js, backdrop.js, data.js, star-shaders.js, state.js, pg-topology.js, pg-state.js, pg-sim.js, pg-render.js, pg-jobs.js, bodies.js, debris.js, collisions.js, kinetic-state.js, particle-pool.js, impacts.js, tides.js, rings.js, particles.js, ring-render.js, kinetic-tools.js, stars.js, nova.js, systems.js, selection.js, actions.js, panels.js, shortcuts.js

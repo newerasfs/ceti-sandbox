@@ -1,0 +1,2 @@
+gmt4.txt https://oceania.generic-mapping-tools.org/server/mars/mars_relief/mars_relief_04m_p/
+gmt5.txt https://oceania.generic-mapping-tools.org/server/mars/mars_relief/

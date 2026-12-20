@@ -1,0 +1,5353 @@
+{
+  "id": "rose",
+  "profile": {
+    "referenceGravity": 0.87,
+    "bar": 0.96,
+    "kelvin": 289,
+    "solvent": "chloride brine",
+    "environment": "salt",
+    "context": "Carotenoids shield salt-tolerant algae in bright lagoons. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+  },
+  "rules": {
+    "cover": [
+      1.32,
+      0.81,
+      0.62
+    ],
+    "stone": 0.85,
+    "relief": 1.31,
+    "patch": 43,
+    "dominant": "Lagoon vault tree",
+    "landmark": "Lagoon needle",
+    "gravity": 0.87,
+    "air": 0.96,
+    "mode": "salt",
+    "growth": "bladder",
+    "fracture": "slab",
+    "dip": 0.34,
+    "roughness": 0.41,
+    "transmission": 0.69,
+    "aquatic": true
+  },
+  "atlas": "assets/planets/rose/textures/impostors.png",
+  "assets": [
+    {
+      "id": "rose_flora_001",
+      "category": "flora",
+      "name": "Lagoon starwort",
+      "height": 0.21,
+      "model": "assets/planets/rose/flora/rose_flora_001.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_001.png",
+      "card": [
+        0.298703,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.55,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          228.2,
+          349.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_002",
+      "category": "flora",
+      "name": "Lagoon cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/rose/flora/rose_flora_002.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_002.png",
+      "card": [
+        0.230249,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.77,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          228.2,
+          349.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_003",
+      "category": "flora",
+      "name": "Lagoon vault tree",
+      "height": 17.8243,
+      "model": "assets/planets/rose/flora/rose_flora_003.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_003.png",
+      "card": [
+        13.852683,
+        18.962023
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0101,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 8.556,
+        "cluster": 1,
+        "kelvin": [
+          228.2,
+          349.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_004",
+      "category": "flora",
+      "name": "Lagoon ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/rose/flora/rose_flora_004.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_004.png",
+      "card": [
+        0.672932,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          228.2,
+          349.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_005",
+      "category": "flora",
+      "name": "Lagoon brush reed",
+      "height": 1.7195,
+      "model": "assets/planets/rose/flora/rose_flora_005.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_005.png",
+      "card": [
+        1.614294,
+        1.829255
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.89,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.1047,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.825,
+        "cluster": 3,
+        "kelvin": [
+          228.2,
+          349.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_006",
+      "category": "flora",
+      "name": "Lagoon scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/rose/flora/rose_flora_006.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_006.png",
+      "card": [
+        0.643681,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.32,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          216.2,
+          337.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_007",
+      "category": "flora",
+      "name": "Lagoon fork scrub",
+      "height": 2.2018,
+      "model": "assets/planets/rose/flora/rose_flora_007.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_007.png",
+      "card": [
+        3.043177,
+        2.34234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 301,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0818,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 1.057,
+        "cluster": 3,
+        "kelvin": [
+          240.2,
+          361.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_008",
+      "category": "flora",
+      "name": "Lagoon twining runner",
+      "height": 2.7785,
+      "model": "assets/planets/rose/flora/rose_flora_008.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_008.png",
+      "card": [
+        2.236541,
+        2.955851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.72,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0648,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 1.334,
+        "cluster": 3,
+        "kelvin": [
+          228.2,
+          349.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_009",
+      "category": "flora",
+      "name": "Lagoon gill hood",
+      "height": 0.42,
+      "model": "assets/planets/rose/flora/rose_flora_009.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_009.png",
+      "card": [
+        0.849311,
+        0.446808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.87,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          228.2,
+          349.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_010",
+      "category": "flora",
+      "name": "Lagoon shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/rose/flora/rose_flora_010.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_010.png",
+      "card": [
+        1.595005,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.65,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          228.2,
+          349.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_011",
+      "category": "flora",
+      "name": "Lagoon antler reef",
+      "height": 1.4155,
+      "model": "assets/planets/rose/flora/rose_flora_011.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_011.png",
+      "card": [
+        1.824043,
+        1.505851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "reef",
+        "humidity": 0.92,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": true,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.1272,
+        "biomes": [
+          "shelf"
+        ],
+        "spacing": 2.4,
+        "cluster": 3,
+        "kelvin": [
+          228.2,
+          349.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0,
+        "depth": [
+          0.12,
+          1.5
+        ],
+        "exposure": 0.55
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_012",
+      "category": "flora",
+      "name": "Lagoon bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/rose/flora/rose_flora_012.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_012.png",
+      "card": [
+        1.102088,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.98,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": true,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "shelf"
+        ],
+        "spacing": 2.4,
+        "cluster": 7,
+        "kelvin": [
+          228.2,
+          349.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0,
+        "depth": [
+          0.12,
+          3.8
+        ],
+        "exposure": 0.55
+      },
+      "rationale": "Gas chambers keep the radial colony at the illuminated fluid interface. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_013",
+      "category": "flora",
+      "name": "Lagoon barrel store",
+      "height": 0.93,
+      "model": "assets/planets/rose/flora/rose_flora_013.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_013.png",
+      "card": [
+        1.565267,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.12,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 301,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          240.2,
+          361.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_014",
+      "category": "flora",
+      "name": "Lagoon sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/rose/flora/rose_flora_014.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_014.png",
+      "card": [
+        1.805139,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.27,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 301,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          240.2,
+          361.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_015",
+      "category": "flora",
+      "name": "Lagoon lace fern",
+      "height": 0.84,
+      "model": "assets/planets/rose/flora/rose_flora_015.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_015.png",
+      "card": [
+        1.71981,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.83,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          228.2,
+          349.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_016",
+      "category": "flora",
+      "name": "Lagoon fan shrub",
+      "height": 2.4325,
+      "model": "assets/planets/rose/flora/rose_flora_016.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_016.png",
+      "card": [
+        5.397611,
+        2.587766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.074,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 1.168,
+        "cluster": 3,
+        "kelvin": [
+          228.2,
+          349.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_017",
+      "category": "flora",
+      "name": "Lagoon spore mace",
+      "height": 0.52,
+      "model": "assets/planets/rose/flora/rose_flora_017.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_017.png",
+      "card": [
+        0.631155,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.52,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          228.2,
+          349.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_018",
+      "category": "flora",
+      "name": "Lagoon creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/rose/flora/rose_flora_018.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_018.png",
+      "card": [
+        1.861341,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.67,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          228.2,
+          349.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_019",
+      "category": "flora",
+      "name": "Lagoon cup trap",
+      "height": 0.79,
+      "model": "assets/planets/rose/flora/rose_flora_019.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_019.png",
+      "card": [
+        1.181903,
+        0.840426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 301,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          240.2,
+          361.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_020",
+      "category": "flora",
+      "name": "Lagoon needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/rose/flora/rose_flora_020.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_020.png",
+      "card": [
+        0.18109,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.28,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          216.2,
+          337.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_021",
+      "category": "flora",
+      "name": "Lagoon pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/rose/flora/rose_flora_021.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_021.png",
+      "card": [
+        1.509644,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          228.2,
+          349.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_022",
+      "category": "flora",
+      "name": "Lagoon bead vine",
+      "height": 1.1743,
+      "model": "assets/planets/rose/flora/rose_flora_022.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_022.png",
+      "card": [
+        1.091286,
+        1.249255
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shade",
+        "humidity": 0.76,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1533,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.564,
+        "cluster": 3,
+        "kelvin": [
+          228.2,
+          349.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_023",
+      "category": "flora",
+      "name": "Lagoon plate reef",
+      "height": 0.64,
+      "model": "assets/planets/rose/flora/rose_flora_023.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_023.png",
+      "card": [
+        2.207621,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.96,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": true,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "shelf"
+        ],
+        "spacing": 2.4,
+        "cluster": 7,
+        "kelvin": [
+          228.2,
+          349.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0,
+        "depth": [
+          0.12,
+          1.5
+        ],
+        "exposure": 0.55
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_024",
+      "category": "flora",
+      "name": "Lagoon stilt tree",
+      "height": 6.5006,
+      "model": "assets/planets/rose/flora/rose_flora_024.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_024.png",
+      "card": [
+        4.000283,
+        6.915532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "shore",
+        "humidity": 0.8,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0277,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 3.12,
+        "cluster": 1,
+        "kelvin": [
+          228.2,
+          349.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_025",
+      "category": "flora",
+      "name": "Lagoon spire conifer",
+      "height": 13.6303,
+      "model": "assets/planets/rose/flora/rose_flora_025.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_025.png",
+      "card": [
+        5.653958,
+        14.500319
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.45,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0132,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 6.543,
+        "cluster": 1,
+        "kelvin": [
+          216.2,
+          337.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_026",
+      "category": "flora",
+      "name": "Lagoon parasol tree",
+      "height": 9.4364,
+      "model": "assets/planets/rose/flora/rose_flora_026.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_026.png",
+      "card": [
+        9.965746,
+        10.038724
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "arid",
+        "humidity": 0.3,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 301,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0191,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 4.529,
+        "cluster": 1,
+        "kelvin": [
+          240.2,
+          361.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_027",
+      "category": "flora",
+      "name": "Lagoon pendant tree",
+      "height": 11.5334,
+      "model": "assets/planets/rose/flora/rose_flora_027.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_027.png",
+      "card": [
+        8.310153,
+        12.269573
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.81,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0156,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 5.536,
+        "cluster": 1,
+        "kelvin": [
+          228.2,
+          349.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_028",
+      "category": "flora",
+      "name": "Lagoon screw tree",
+      "height": 7.7588,
+      "model": "assets/planets/rose/flora/rose_flora_028.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_028.png",
+      "card": [
+        5.236227,
+        8.254043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.48,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0232,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 3.724,
+        "cluster": 1,
+        "kelvin": [
+          216.2,
+          337.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_029",
+      "category": "flora",
+      "name": "Lagoon buttress elder",
+      "height": 33.5516,
+      "model": "assets/planets/rose/flora/rose_flora_029.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_029.png",
+      "card": [
+        32.266857,
+        35.693192
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.74,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.0054,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          228.2,
+          349.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_flora_030",
+      "category": "flora",
+      "name": "Lagoon nursery clump",
+      "height": 4.4036,
+      "model": "assets/planets/rose/flora/rose_flora_030.glb",
+      "sprite": "assets/planets/rose/flora/rose_flora_030.png",
+      "card": [
+        2.175586,
+        4.684681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "basin",
+        "humidity": 0.61,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0409,
+        "biomes": [
+          "steppe",
+          "vent"
+        ],
+        "spacing": 2.114,
+        "cluster": 3,
+        "kelvin": [
+          228.2,
+          349.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. Carotenoids shield salt-tolerant algae in bright lagoons. Spreading lobes divide light interception across a wide area."
+    },
+    {
+      "id": "rose_rocks_001",
+      "category": "rocks",
+      "name": "Lagoon halite pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/rose/rocks/rose_rocks_001.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_001.png",
+      "card": [
+        0.517332,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated contact during transport rounds loose fragments and sorts them into low clusters. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_002",
+      "category": "rocks",
+      "name": "Lagoon siltstone joint block",
+      "height": 1.45,
+      "model": "assets/planets/rose/rocks/rose_rocks_002.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_002.png",
+      "card": [
+        2.921307,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_003",
+      "category": "rocks",
+      "name": "Lagoon halite prism group",
+      "height": 0.67,
+      "model": "assets/planets/rose/rocks/rose_rocks_003.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_003.png",
+      "card": [
+        1.314208,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Growth from a supersaturated fluid exposes crystal faces on crowded parallel prisms. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_004",
+      "category": "rocks",
+      "name": "Lagoon breccia rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/rose/rocks/rose_rocks_004.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_004.png",
+      "card": [
+        1.74507,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_005",
+      "category": "rocks",
+      "name": "Lagoon marl tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/rose/rocks/rose_rocks_005.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_005.png",
+      "card": [
+        4.802203,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_006",
+      "category": "rocks",
+      "name": "Lagoon gypsum split nodule",
+      "height": 0.81,
+      "model": "assets/planets/rose/rocks/rose_rocks_006.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_006.png",
+      "card": [
+        2.262893,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_007",
+      "category": "rocks",
+      "name": "Lagoon calcite geode window",
+      "height": 1.1,
+      "model": "assets/planets/rose/rocks/rose_rocks_007.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_007.png",
+      "card": [
+        1.984475,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystals grow inwards from the walls of a fluid or vapour filled cavity. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_008",
+      "category": "rocks",
+      "name": "Lagoon gypsum blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/rose/rocks/rose_rocks_008.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_008.png",
+      "card": [
+        0.917773,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_009",
+      "category": "rocks",
+      "name": "Lagoon basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/rose/rocks/rose_rocks_009.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_009.png",
+      "card": [
+        8.516168,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_010",
+      "category": "rocks",
+      "name": "Lagoon halite vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/rose/rocks/rose_rocks_010.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_010.png",
+      "card": [
+        5.54668,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A contrasting infill traces tensile cracks across a fractured exposure. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_011",
+      "category": "rocks",
+      "name": "Lagoon gypsum concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/rose/rocks/rose_rocks_011.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_011.png",
+      "card": [
+        1.927898,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Cement or frost accretion around separate nuclei builds rounded nodules. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_012",
+      "category": "rocks",
+      "name": "Lagoon siltstone laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/rose/rocks/rose_rocks_012.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_012.png",
+      "card": [
+        5.177208,
+        1.914893
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_013",
+      "category": "rocks",
+      "name": "Lagoon breccia breccia",
+      "height": 1.03,
+      "model": "assets/planets/rose/rocks/rose_rocks_013.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_013.png",
+      "card": [
+        2.094714,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_014",
+      "category": "rocks",
+      "name": "Lagoon hoarfrost spray",
+      "height": 0.33,
+      "model": "assets/planets/rose/rocks/rose_rocks_014.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_014.png",
+      "card": [
+        0.466002,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "rose_rocks_015",
+      "category": "rocks",
+      "name": "Lagoon dolomite block train",
+      "height": 2.23,
+      "model": "assets/planets/rose/rocks/rose_rocks_015.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_015.png",
+      "card": [
+        14.471273,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_016",
+      "category": "rocks",
+      "name": "Lagoon mica flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/rose/rocks/rose_rocks_016.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_016.png",
+      "card": [
+        3.691974,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_017",
+      "category": "rocks",
+      "name": "Lagoon scoria porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/rose/rocks/rose_rocks_017.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_017.png",
+      "card": [
+        1.330118,
+        0.765957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 301,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_018",
+      "category": "rocks",
+      "name": "Lagoon gypsum radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/rose/rocks/rose_rocks_018.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_018.png",
+      "card": [
+        0.509161,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Competing plates nucleate at a shared centre and diverge as they grow. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_019",
+      "category": "rocks",
+      "name": "Lagoon marl fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/rose/rocks/rose_rocks_019.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_019.png",
+      "card": [
+        4.007904,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_020",
+      "category": "rocks",
+      "name": "Lagoon chert banded lens",
+      "height": 0.89,
+      "model": "assets/planets/rose/rocks/rose_rocks_020.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_020.png",
+      "card": [
+        2.246261,
+        0.946809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_021",
+      "category": "rocks",
+      "name": "Lagoon dolomite rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/rose/rocks/rose_rocks_021.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_021.png",
+      "card": [
+        4.77462,
+        2.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_022",
+      "category": "rocks",
+      "name": "Lagoon stepped ice",
+      "height": 0.48,
+      "model": "assets/planets/rose/rocks/rose_rocks_022.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_022.png",
+      "card": [
+        0.839338,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "rose_rocks_023",
+      "category": "rocks",
+      "name": "Lagoon clay mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/rose/rocks/rose_rocks_023.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_023.png",
+      "card": [
+        5.271249,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_024",
+      "category": "rocks",
+      "name": "Lagoon travertine sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/rose/rocks/rose_rocks_024.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_024.png",
+      "card": [
+        1.30237,
+        0.734043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 301,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Material condensing near an outlet accumulates in successive bulbous coats. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_025",
+      "category": "rocks",
+      "name": "Lagoon ice twins",
+      "height": 0.91,
+      "model": "assets/planets/rose/rocks/rose_rocks_025.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_025.png",
+      "card": [
+        1.067708,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "rose_rocks_026",
+      "category": "rocks",
+      "name": "Lagoon limestone striated boss",
+      "height": 1.28,
+      "model": "assets/planets/rose/rocks/rose_rocks_026.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_026.png",
+      "card": [
+        2.807286,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_027",
+      "category": "rocks",
+      "name": "Lagoon sandstone scree cone",
+      "height": 1.36,
+      "model": "assets/planets/rose/rocks/rose_rocks_027.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_027.png",
+      "card": [
+        5.811019,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_028",
+      "category": "rocks",
+      "name": "Lagoon gypsum intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/rose/rocks/rose_rocks_028.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_028.png",
+      "card": [
+        14.167953,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_rocks_029",
+      "category": "rocks",
+      "name": "Lagoon rime aggregate",
+      "height": 0.23,
+      "model": "assets/planets/rose/rocks/rose_rocks_029.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_029.png",
+      "card": [
+        0.481138,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "rose_rocks_030",
+      "category": "rocks",
+      "name": "Lagoon basalt shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/rose/rocks/rose_rocks_030.glb",
+      "sprite": "assets/planets/rose/rocks/rose_rocks_030.png",
+      "card": [
+        1.231519,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_001",
+      "category": "formations",
+      "name": "Lagoon arch",
+      "height": 12.4079,
+      "model": "assets/planets/rose/formations/rose_formations_001.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_001.png",
+      "card": [
+        29.152384,
+        13.199894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_002",
+      "category": "formations",
+      "name": "Lagoon rim crater",
+      "height": 2.4816,
+      "model": "assets/planets/rose/formations/rose_formations_002.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_002.png",
+      "card": [
+        19.711275,
+        2.64
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.804,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_003",
+      "category": "formations",
+      "name": "Lagoon needle",
+      "height": 23.7817,
+      "model": "assets/planets/rose/formations/rose_formations_003.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_003.png",
+      "card": [
+        26.289129,
+        25.299681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.21700000000000003,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2543,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_004",
+      "category": "formations",
+      "name": "Lagoon tiered basin",
+      "height": 4.2393,
+      "model": "assets/planets/rose/formations/rose_formations_004.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_004.png",
+      "card": [
+        29.784824,
+        4.509893
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 4.79,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Successive episodes of filling and retreat mark nested levels on a basin wall. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_005",
+      "category": "formations",
+      "name": "Lagoon slot canyon",
+      "height": 10.1331,
+      "model": "assets/planets/rose/formations/rose_formations_005.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_005.png",
+      "card": [
+        46.49189,
+        10.779894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 11.45,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_006",
+      "category": "formations",
+      "name": "Lagoon rim vent",
+      "height": 2.1714,
+      "model": "assets/planets/rose/formations/rose_formations_006.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_006.png",
+      "card": [
+        4.33612,
+        2.31
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 301,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.454,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_007",
+      "category": "formations",
+      "name": "Lagoon joint cave",
+      "height": 6.8243,
+      "model": "assets/planets/rose/formations/rose_formations_007.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_007.png",
+      "card": [
+        20.711746,
+        7.259893
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 7.711,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_008",
+      "category": "formations",
+      "name": "Lagoon pressure ridge",
+      "height": 3.3088,
+      "model": "assets/planets/rose/formations/rose_formations_008.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_008.png",
+      "card": [
+        11.262928,
+        3.52
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.14,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 3.739,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "rose_formations_009",
+      "category": "formations",
+      "name": "Lagoon collapse sinkhole",
+      "height": 4.9631,
+      "model": "assets/planets/rose/formations/rose_formations_009.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_009.png",
+      "card": [
+        23.280743,
+        5.279893
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.608,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_010",
+      "category": "formations",
+      "name": "Lagoon fracture swarm",
+      "height": 1.2821,
+      "model": "assets/planets/rose/formations/rose_formations_010.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_010.png",
+      "card": [
+        6.280836,
+        1.363936
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.449,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_011",
+      "category": "formations",
+      "name": "Lagoon hoodoo",
+      "height": 8.6855,
+      "model": "assets/planets/rose/formations/rose_formations_011.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_011.png",
+      "card": [
+        17.389864,
+        9.239894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 9.815,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_012",
+      "category": "formations",
+      "name": "Lagoon lobate tongue",
+      "height": 1.9025,
+      "model": "assets/planets/rose/formations/rose_formations_012.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_012.png",
+      "card": [
+        10.063723,
+        2.023936
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 2.15,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_013",
+      "category": "formations",
+      "name": "Lagoon fan apron",
+      "height": 0.8479,
+      "model": "assets/planets/rose/formations/rose_formations_013.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_013.png",
+      "card": [
+        8.859034,
+        0.902021
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.958,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_014",
+      "category": "formations",
+      "name": "Lagoon nested caldera",
+      "height": 18.6118,
+      "model": "assets/planets/rose/formations/rose_formations_014.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_014.png",
+      "card": [
+        120.675468,
+        19.799786
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 301,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_015",
+      "category": "formations",
+      "name": "Lagoon mesa",
+      "height": 14.4758,
+      "model": "assets/planets/rose/formations/rose_formations_015.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_015.png",
+      "card": [
+        51.25135,
+        15.399787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_016",
+      "category": "formations",
+      "name": "Lagoon sawtooth divide",
+      "height": 21.7137,
+      "model": "assets/planets/rose/formations/rose_formations_016.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_016.png",
+      "card": [
+        74.825066,
+        23.099678
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Offset joint sets leave pointed summits along a narrow drainage divide. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_017",
+      "category": "formations",
+      "name": "Lagoon sastrugi",
+      "height": 0.2378,
+      "model": "assets/planets/rose/formations/rose_formations_017.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_017.png",
+      "card": [
+        8.465276,
+        0.252979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.269,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "rose_formations_018",
+      "category": "formations",
+      "name": "Lagoon terrace flight",
+      "height": 3.7224,
+      "model": "assets/planets/rose/formations/rose_formations_018.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_018.png",
+      "card": [
+        23.537893,
+        3.96
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 4.206,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated changes of base level cut a staircase of exposed benches. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_019",
+      "category": "formations",
+      "name": "Lagoon hollow cone",
+      "height": 8.0651,
+      "model": "assets/planets/rose/formations/rose_formations_019.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_019.png",
+      "card": [
+        30.486412,
+        8.579893
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 301,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 9.114,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_020",
+      "category": "formations",
+      "name": "Lagoon sinuous channel",
+      "height": 2.9986,
+      "model": "assets/planets/rose/formations/rose_formations_020.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_020.png",
+      "card": [
+        32.029442,
+        3.19
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 3.388,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Flow focused into a shallow trough leaves two curving lateral levees. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_021",
+      "category": "formations",
+      "name": "Lagoon slump blocks",
+      "height": 6.1005,
+      "model": "assets/planets/rose/formations/rose_formations_021.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_021.png",
+      "card": [
+        29.239458,
+        6.489894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 6.894,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_022",
+      "category": "formations",
+      "name": "Lagoon buttress wall",
+      "height": 11.9943,
+      "model": "assets/planets/rose/formations/rose_formations_022.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_022.png",
+      "card": [
+        53.44923,
+        12.759893
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_023",
+      "category": "formations",
+      "name": "Lagoon dome field",
+      "height": 5.3767,
+      "model": "assets/planets/rose/formations/rose_formations_023.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_023.png",
+      "card": [
+        34.285419,
+        5.719893
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 6.076,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_024",
+      "category": "formations",
+      "name": "Lagoon radial ejecta",
+      "height": 1.1374,
+      "model": "assets/planets/rose/formations/rose_formations_024.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_024.png",
+      "card": [
+        10.481901,
+        1.21
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.285,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_025",
+      "category": "formations",
+      "name": "Lagoon cleft tower",
+      "height": 17.0608,
+      "model": "assets/planets/rose/formations/rose_formations_025.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_025.png",
+      "card": [
+        23.447418,
+        18.149788
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3161,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_026",
+      "category": "formations",
+      "name": "Lagoon scalloped scarp",
+      "height": 6.7209,
+      "model": "assets/planets/rose/formations/rose_formations_026.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_026.png",
+      "card": [
+        43.89468,
+        7.149894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 7.595,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_027",
+      "category": "formations",
+      "name": "Lagoon frost polygons",
+      "height": 0.4963,
+      "model": "assets/planets/rose/formations/rose_formations_027.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_027.png",
+      "card": [
+        27.198383,
+        0.527979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.561,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "rose_formations_028",
+      "category": "formations",
+      "name": "Lagoon talus chute",
+      "height": 3.2054,
+      "model": "assets/planets/rose/formations/rose_formations_028.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_028.png",
+      "card": [
+        14.418138,
+        3.41
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.622,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_029",
+      "category": "formations",
+      "name": "Lagoon pierced fin",
+      "height": 10.3399,
+      "model": "assets/planets/rose/formations/rose_formations_029.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_029.png",
+      "card": [
+        44.901958,
+        10.999893
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 11.684,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    },
+    {
+      "id": "rose_formations_030",
+      "category": "formations",
+      "name": "Lagoon summit complex",
+      "height": 38.2575,
+      "model": "assets/planets/rose/formations/rose_formations_030.glb",
+      "sprite": "assets/planets/rose/formations/rose_formations_030.png",
+      "card": [
+        81.204636,
+        40.699467
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. Buoyant salt diapirs distort beds and feed secondary chloride deposits."
+    }
+  ],
+  "normal": "assets/planets/rose/textures/normal.png",
+  "roughness": "assets/planets/rose/textures/roughness.png",
+  "albedo": "assets/planets/rose/textures/albedo.png"
+}

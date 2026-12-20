@@ -1,0 +1,5337 @@
+{
+  "id": "ink",
+  "profile": {
+    "referenceGravity": 1.09,
+    "bar": 1.14,
+    "kelvin": 293,
+    "solvent": "organic-rich anoxic water",
+    "environment": "rift",
+    "context": "Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Organic mud compacts to shale and gas escape disrupts the bedding."
+  },
+  "rules": {
+    "cover": [
+      0.81,
+      1.16,
+      1.25
+    ],
+    "stone": 0.82,
+    "relief": 1.31,
+    "patch": 69,
+    "dominant": "Humic parasol tree",
+    "landmark": "Humic radial ejecta",
+    "gravity": 1.09,
+    "air": 1.14,
+    "mode": "rift",
+    "growth": "weeping",
+    "fracture": "slab",
+    "dip": 0.24,
+    "roughness": 0.63,
+    "transmission": 0.36,
+    "aquatic": false
+  },
+  "atlas": "assets/planets/ink/textures/impostors.png",
+  "assets": [
+    {
+      "id": "ink_flora_001",
+      "category": "flora",
+      "name": "Humic starwort",
+      "height": 0.21,
+      "model": "assets/planets/ink/flora/ink_flora_001.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_001.png",
+      "card": [
+        0.273404,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.55,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          232.2,
+          353.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_002",
+      "category": "flora",
+      "name": "Humic cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/ink/flora/ink_flora_002.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_002.png",
+      "card": [
+        0.454195,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.77,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "forest",
+          "fen"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          232.2,
+          353.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_003",
+      "category": "flora",
+      "name": "Humic vault tree",
+      "height": 16.5091,
+      "model": "assets/planets/ink/flora/ink_flora_003.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_003.png",
+      "card": [
+        12.011492,
+        17.562872
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0109,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 7.924,
+        "cluster": 1,
+        "kelvin": [
+          232.2,
+          353.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_004",
+      "category": "flora",
+      "name": "Humic ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/ink/flora/ink_flora_004.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_004.png",
+      "card": [
+        1.023543,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          232.2,
+          353.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_005",
+      "category": "flora",
+      "name": "Humic brush reed",
+      "height": 1.5926,
+      "model": "assets/planets/ink/flora/ink_flora_005.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_005.png",
+      "card": [
+        2.804018,
+        1.694255
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.89,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.113,
+        "biomes": [
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.764,
+        "cluster": 3,
+        "kelvin": [
+          232.2,
+          353.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_006",
+      "category": "flora",
+      "name": "Humic scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/ink/flora/ink_flora_006.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_006.png",
+      "card": [
+        1.138386,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.32,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "upland",
+          "tundra"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          220.2,
+          341.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_007",
+      "category": "flora",
+      "name": "Humic fork scrub",
+      "height": 2.0394,
+      "model": "assets/planets/ink/flora/ink_flora_007.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_007.png",
+      "card": [
+        2.639859,
+        2.169574
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 305,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0883,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.979,
+        "cluster": 3,
+        "kelvin": [
+          244.2,
+          365.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_008",
+      "category": "flora",
+      "name": "Humic twining runner",
+      "height": 2.5735,
+      "model": "assets/planets/ink/flora/ink_flora_008.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_008.png",
+      "card": [
+        2.995203,
+        2.737766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.72,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0699,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 1.235,
+        "cluster": 3,
+        "kelvin": [
+          232.2,
+          353.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_009",
+      "category": "flora",
+      "name": "Humic gill hood",
+      "height": 0.42,
+      "model": "assets/planets/ink/flora/ink_flora_009.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_009.png",
+      "card": [
+        1.308416,
+        0.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.87,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "forest",
+          "fen"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          232.2,
+          353.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0.095
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. A hypothetical luciferin reaction in damp gills could attract dispersers in low light. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_010",
+      "category": "flora",
+      "name": "Humic shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/ink/flora/ink_flora_010.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_010.png",
+      "card": [
+        2.379955,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.65,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          232.2,
+          353.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0.095
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. A hypothetical luciferin reaction in damp gills could attract dispersers in low light. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_011",
+      "category": "flora",
+      "name": "Humic antler reef",
+      "height": 1.311,
+      "model": "assets/planets/ink/flora/ink_flora_011.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_011.png",
+      "card": [
+        2.120435,
+        1.394681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "reef",
+        "humidity": 0.92,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.1373,
+        "biomes": [
+          "basin",
+          "fen"
+        ],
+        "spacing": 0.629,
+        "cluster": 3,
+        "kelvin": [
+          232.2,
+          353.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_012",
+      "category": "flora",
+      "name": "Humic bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/ink/flora/ink_flora_012.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_012.png",
+      "card": [
+        1.15163,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.98,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.235,
+        "cluster": 7,
+        "kelvin": [
+          232.2,
+          353.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Gas chambers keep the radial colony at the illuminated fluid interface. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_013",
+      "category": "flora",
+      "name": "Humic barrel store",
+      "height": 0.93,
+      "model": "assets/planets/ink/flora/ink_flora_013.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_013.png",
+      "card": [
+        1.593853,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.12,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 305,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          244.2,
+          365.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_014",
+      "category": "flora",
+      "name": "Humic sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/ink/flora/ink_flora_014.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_014.png",
+      "card": [
+        2.614974,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.27,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 305,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          244.2,
+          365.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_015",
+      "category": "flora",
+      "name": "Humic lace fern",
+      "height": 0.84,
+      "model": "assets/planets/ink/flora/ink_flora_015.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_015.png",
+      "card": [
+        2.260842,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.83,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "fen",
+          "forest"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          232.2,
+          353.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_016",
+      "category": "flora",
+      "name": "Humic fan shrub",
+      "height": 2.253,
+      "model": "assets/planets/ink/flora/ink_flora_016.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_016.png",
+      "card": [
+        5.855852,
+        2.396809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0799,
+        "biomes": [
+          "meadow"
+        ],
+        "spacing": 1.081,
+        "cluster": 3,
+        "kelvin": [
+          232.2,
+          353.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_017",
+      "category": "flora",
+      "name": "Humic spore mace",
+      "height": 0.52,
+      "model": "assets/planets/ink/flora/ink_flora_017.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_017.png",
+      "card": [
+        0.626274,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.52,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          232.2,
+          353.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_018",
+      "category": "flora",
+      "name": "Humic creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/ink/flora/ink_flora_018.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_018.png",
+      "card": [
+        2.339113,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.67,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          232.2,
+          353.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_019",
+      "category": "flora",
+      "name": "Humic cup trap",
+      "height": 0.79,
+      "model": "assets/planets/ink/flora/ink_flora_019.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_019.png",
+      "card": [
+        1.898709,
+        0.840426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 305,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "specialist",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          244.2,
+          365.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_020",
+      "category": "flora",
+      "name": "Humic needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/ink/flora/ink_flora_020.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_020.png",
+      "card": [
+        0.280926,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.28,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          220.2,
+          341.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_021",
+      "category": "flora",
+      "name": "Humic pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/ink/flora/ink_flora_021.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_021.png",
+      "card": [
+        1.48194,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "meadow"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          232.2,
+          353.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_022",
+      "category": "flora",
+      "name": "Humic bead vine",
+      "height": 1.0877,
+      "model": "assets/planets/ink/flora/ink_flora_022.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_022.png",
+      "card": [
+        1.249728,
+        1.157128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shade",
+        "humidity": 0.76,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1655,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 0.522,
+        "cluster": 3,
+        "kelvin": [
+          232.2,
+          353.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_023",
+      "category": "flora",
+      "name": "Humic plate reef",
+      "height": 0.64,
+      "model": "assets/planets/ink/flora/ink_flora_023.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_023.png",
+      "card": [
+        3.992657,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.96,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 1.28,
+        "cluster": 7,
+        "kelvin": [
+          232.2,
+          353.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_024",
+      "category": "flora",
+      "name": "Humic stilt tree",
+      "height": 6.021,
+      "model": "assets/planets/ink/flora/ink_flora_024.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_024.png",
+      "card": [
+        3.744116,
+        6.405319
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "shore",
+        "humidity": 0.8,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0299,
+        "biomes": [
+          "shore",
+          "fen"
+        ],
+        "spacing": 2.89,
+        "cluster": 1,
+        "kelvin": [
+          232.2,
+          353.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_025",
+      "category": "flora",
+      "name": "Humic spire conifer",
+      "height": 12.6246,
+      "model": "assets/planets/ink/flora/ink_flora_025.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_025.png",
+      "card": [
+        4.892083,
+        13.430426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.45,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0143,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 6.06,
+        "cluster": 1,
+        "kelvin": [
+          220.2,
+          341.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_026",
+      "category": "flora",
+      "name": "Humic parasol tree",
+      "height": 8.7401,
+      "model": "assets/planets/ink/flora/ink_flora_026.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_026.png",
+      "card": [
+        7.882454,
+        9.297978
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "arid",
+        "humidity": 0.3,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 305,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0206,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 4.195,
+        "cluster": 1,
+        "kelvin": [
+          244.2,
+          365.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_027",
+      "category": "flora",
+      "name": "Humic pendant tree",
+      "height": 10.6824,
+      "model": "assets/planets/ink/flora/ink_flora_027.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_027.png",
+      "card": [
+        7.397965,
+        11.364255
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.81,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0169,
+        "biomes": [
+          "fen"
+        ],
+        "spacing": 5.128,
+        "cluster": 1,
+        "kelvin": [
+          232.2,
+          353.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_028",
+      "category": "flora",
+      "name": "Humic screw tree",
+      "height": 7.1863,
+      "model": "assets/planets/ink/flora/ink_flora_028.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_028.png",
+      "card": [
+        4.545456,
+        7.645
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.48,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.025,
+        "biomes": [
+          "upland",
+          "meadow"
+        ],
+        "spacing": 3.449,
+        "cluster": 1,
+        "kelvin": [
+          220.2,
+          341.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_029",
+      "category": "flora",
+      "name": "Humic buttress elder",
+      "height": 31.076,
+      "model": "assets/planets/ink/flora/ink_flora_029.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_029.png",
+      "card": [
+        27.318003,
+        33.059578
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.74,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.0058,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          232.2,
+          353.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_flora_030",
+      "category": "flora",
+      "name": "Humic nursery clump",
+      "height": 4.0787,
+      "model": "assets/planets/ink/flora/ink_flora_030.glb",
+      "sprite": "assets/planets/ink/flora/ink_flora_030.png",
+      "card": [
+        2.060234,
+        4.339043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.61,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0441,
+        "biomes": [
+          "meadow",
+          "fen"
+        ],
+        "spacing": 1.958,
+        "cluster": 3,
+        "kelvin": [
+          232.2,
+          353.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. Dark organic-rich sediment supports methanogens beneath the oxygenated interface. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "ink_rocks_001",
+      "category": "rocks",
+      "name": "Humic basalt pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/ink/rocks/ink_rocks_001.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_001.png",
+      "card": [
+        0.500586,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated contact during transport rounds loose fragments and sorts them into low clusters. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_002",
+      "category": "rocks",
+      "name": "Humic shale joint block",
+      "height": 1.45,
+      "model": "assets/planets/ink/rocks/ink_rocks_002.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_002.png",
+      "card": [
+        3.324377,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_003",
+      "category": "rocks",
+      "name": "Humic siderite prism group",
+      "height": 0.67,
+      "model": "assets/planets/ink/rocks/ink_rocks_003.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_003.png",
+      "card": [
+        1.563556,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Growth from a supersaturated fluid exposes crystal faces on crowded parallel prisms. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_004",
+      "category": "rocks",
+      "name": "Humic schist rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/ink/rocks/ink_rocks_004.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_004.png",
+      "card": [
+        1.956454,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_005",
+      "category": "rocks",
+      "name": "Humic shale tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/ink/rocks/ink_rocks_005.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_005.png",
+      "card": [
+        5.421981,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_006",
+      "category": "rocks",
+      "name": "Humic pyrite split nodule",
+      "height": 0.81,
+      "model": "assets/planets/ink/rocks/ink_rocks_006.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_006.png",
+      "card": [
+        2.239055,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_007",
+      "category": "rocks",
+      "name": "Humic siderite geode window",
+      "height": 1.1,
+      "model": "assets/planets/ink/rocks/ink_rocks_007.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_007.png",
+      "card": [
+        2.160867,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystals grow inwards from the walls of a fluid or vapour filled cavity. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_008",
+      "category": "rocks",
+      "name": "Humic gypsum blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/ink/rocks/ink_rocks_008.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_008.png",
+      "card": [
+        0.898757,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_009",
+      "category": "rocks",
+      "name": "Humic basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/ink/rocks/ink_rocks_009.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_009.png",
+      "card": [
+        7.849131,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_010",
+      "category": "rocks",
+      "name": "Humic pyrite vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/ink/rocks/ink_rocks_010.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_010.png",
+      "card": [
+        5.852546,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A contrasting infill traces tensile cracks across a fractured exposure. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_011",
+      "category": "rocks",
+      "name": "Humic carbonate concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/ink/rocks/ink_rocks_011.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_011.png",
+      "card": [
+        1.263252,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Cement or frost accretion around separate nuclei builds rounded nodules. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_012",
+      "category": "rocks",
+      "name": "Humic shale laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/ink/rocks/ink_rocks_012.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_012.png",
+      "card": [
+        8.530191,
+        1.914894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_013",
+      "category": "rocks",
+      "name": "Humic breccia breccia",
+      "height": 1.03,
+      "model": "assets/planets/ink/rocks/ink_rocks_013.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_013.png",
+      "card": [
+        2.362233,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_014",
+      "category": "rocks",
+      "name": "Humic hoarfrost spray",
+      "height": 0.33,
+      "model": "assets/planets/ink/rocks/ink_rocks_014.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_014.png",
+      "card": [
+        0.599275,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "ink_rocks_015",
+      "category": "rocks",
+      "name": "Humic basalt block train",
+      "height": 2.23,
+      "model": "assets/planets/ink/rocks/ink_rocks_015.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_015.png",
+      "card": [
+        6.737931,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_016",
+      "category": "rocks",
+      "name": "Humic mica flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/ink/rocks/ink_rocks_016.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_016.png",
+      "card": [
+        3.280587,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_017",
+      "category": "rocks",
+      "name": "Humic scoria porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/ink/rocks/ink_rocks_017.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_017.png",
+      "card": [
+        1.395726,
+        0.765957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 305,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_018",
+      "category": "rocks",
+      "name": "Humic barite radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/ink/rocks/ink_rocks_018.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_018.png",
+      "card": [
+        0.464872,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Competing plates nucleate at a shared centre and diverge as they grow. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_019",
+      "category": "rocks",
+      "name": "Humic slate fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/ink/rocks/ink_rocks_019.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_019.png",
+      "card": [
+        2.330899,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.3154,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_020",
+      "category": "rocks",
+      "name": "Humic chert banded lens",
+      "height": 0.89,
+      "model": "assets/planets/ink/rocks/ink_rocks_020.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_020.png",
+      "card": [
+        1.894035,
+        0.946809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_021",
+      "category": "rocks",
+      "name": "Humic basalt rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/ink/rocks/ink_rocks_021.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_021.png",
+      "card": [
+        4.642413,
+        2.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4394,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_022",
+      "category": "rocks",
+      "name": "Humic stepped ice",
+      "height": 0.48,
+      "model": "assets/planets/ink/rocks/ink_rocks_022.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_022.png",
+      "card": [
+        1.287325,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "ink_rocks_023",
+      "category": "rocks",
+      "name": "Humic mud mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/ink/rocks/ink_rocks_023.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_023.png",
+      "card": [
+        4.183774,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_024",
+      "category": "rocks",
+      "name": "Humic silica sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/ink/rocks/ink_rocks_024.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_024.png",
+      "card": [
+        1.362491,
+        0.734043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 305,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Material condensing near an outlet accumulates in successive bulbous coats. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_025",
+      "category": "rocks",
+      "name": "Humic ice twins",
+      "height": 0.91,
+      "model": "assets/planets/ink/rocks/ink_rocks_025.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_025.png",
+      "card": [
+        0.906854,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "ink_rocks_026",
+      "category": "rocks",
+      "name": "Humic schist striated boss",
+      "height": 1.28,
+      "model": "assets/planets/ink/rocks/ink_rocks_026.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_026.png",
+      "card": [
+        2.632524,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_027",
+      "category": "rocks",
+      "name": "Humic basalt scree cone",
+      "height": 1.36,
+      "model": "assets/planets/ink/rocks/ink_rocks_027.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_027.png",
+      "card": [
+        7.903432,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_028",
+      "category": "rocks",
+      "name": "Humic sulfide intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/ink/rocks/ink_rocks_028.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_028.png",
+      "card": [
+        13.515423,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_rocks_029",
+      "category": "rocks",
+      "name": "Humic rime aggregate",
+      "height": 0.23,
+      "model": "assets/planets/ink/rocks/ink_rocks_029.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_029.png",
+      "card": [
+        0.512762,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "ink_rocks_030",
+      "category": "rocks",
+      "name": "Humic quartzite shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/ink/rocks/ink_rocks_030.glb",
+      "sprite": "assets/planets/ink/rocks/ink_rocks_030.png",
+      "card": [
+        1.194685,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_001",
+      "category": "formations",
+      "name": "Humic arch",
+      "height": 11.7544,
+      "model": "assets/planets/ink/formations/ink_formations_001.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_001.png",
+      "card": [
+        30.099983,
+        12.50468
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_002",
+      "category": "formations",
+      "name": "Humic rim crater",
+      "height": 2.3509,
+      "model": "assets/planets/ink/formations/ink_formations_002.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_002.png",
+      "card": [
+        19.686663,
+        2.500957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.657,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_003",
+      "category": "formations",
+      "name": "Humic needle",
+      "height": 22.5292,
+      "model": "assets/planets/ink/formations/ink_formations_003.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_003.png",
+      "card": [
+        26.279449,
+        23.967234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2683,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_004",
+      "category": "formations",
+      "name": "Humic tiered basin",
+      "height": 4.0161,
+      "model": "assets/planets/ink/formations/ink_formations_004.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_004.png",
+      "card": [
+        31.334957,
+        4.272447
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 4.538,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Successive episodes of filling and retreat mark nested levels on a basin wall. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_005",
+      "category": "formations",
+      "name": "Humic slot canyon",
+      "height": 9.5994,
+      "model": "assets/planets/ink/formations/ink_formations_005.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_005.png",
+      "card": [
+        49.488277,
+        10.212128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 10.847,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_006",
+      "category": "formations",
+      "name": "Humic rim vent",
+      "height": 2.057,
+      "model": "assets/planets/ink/formations/ink_formations_006.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_006.png",
+      "card": [
+        4.681384,
+        2.188298
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 305,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.324,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_007",
+      "category": "formations",
+      "name": "Humic joint cave",
+      "height": 6.4649,
+      "model": "assets/planets/ink/formations/ink_formations_007.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_007.png",
+      "card": [
+        17.598442,
+        6.877553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 7.305,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_008",
+      "category": "formations",
+      "name": "Humic pressure ridge",
+      "height": 3.1345,
+      "model": "assets/planets/ink/formations/ink_formations_008.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_008.png",
+      "card": [
+        8.393444,
+        3.334574
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.14,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 3.542,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "ink_formations_009",
+      "category": "formations",
+      "name": "Humic collapse sinkhole",
+      "height": 4.7017,
+      "model": "assets/planets/ink/formations/ink_formations_009.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_009.png",
+      "card": [
+        23.557146,
+        5.001809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.313,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_010",
+      "category": "formations",
+      "name": "Humic fracture swarm",
+      "height": 1.2146,
+      "model": "assets/planets/ink/formations/ink_formations_010.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_010.png",
+      "card": [
+        5.882971,
+        1.292128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.372,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_011",
+      "category": "formations",
+      "name": "Humic hoodoo",
+      "height": 8.2281,
+      "model": "assets/planets/ink/formations/ink_formations_011.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_011.png",
+      "card": [
+        13.969138,
+        8.753298
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3905,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 9.298,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_012",
+      "category": "formations",
+      "name": "Humic lobate tongue",
+      "height": 1.8023,
+      "model": "assets/planets/ink/formations/ink_formations_012.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_012.png",
+      "card": [
+        8.30075,
+        1.91734
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 2.037,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_013",
+      "category": "formations",
+      "name": "Humic fan apron",
+      "height": 0.8032,
+      "model": "assets/planets/ink/formations/ink_formations_013.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_013.png",
+      "card": [
+        6.054428,
+        0.854468
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.908,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_014",
+      "category": "formations",
+      "name": "Humic nested caldera",
+      "height": 17.6315,
+      "model": "assets/planets/ink/formations/ink_formations_014.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_014.png",
+      "card": [
+        120.334213,
+        18.756916
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 305,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_015",
+      "category": "formations",
+      "name": "Humic mesa",
+      "height": 13.7134,
+      "model": "assets/planets/ink/formations/ink_formations_015.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_015.png",
+      "card": [
+        57.130852,
+        14.588723
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_016",
+      "category": "formations",
+      "name": "Humic sawtooth divide",
+      "height": 20.5701,
+      "model": "assets/planets/ink/formations/ink_formations_016.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_016.png",
+      "card": [
+        74.965714,
+        21.883085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Offset joint sets leave pointed summits along a narrow drainage divide. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_017",
+      "category": "formations",
+      "name": "Humic sastrugi",
+      "height": 0.2253,
+      "model": "assets/planets/ink/formations/ink_formations_017.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_017.png",
+      "card": [
+        6.794762,
+        0.239681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.255,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "ink_formations_018",
+      "category": "formations",
+      "name": "Humic terrace flight",
+      "height": 3.5263,
+      "model": "assets/planets/ink/formations/ink_formations_018.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_018.png",
+      "card": [
+        17.609331,
+        3.751383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 3.985,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated changes of base level cut a staircase of exposed benches. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_019",
+      "category": "formations",
+      "name": "Humic hollow cone",
+      "height": 7.6403,
+      "model": "assets/planets/ink/formations/ink_formations_019.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_019.png",
+      "card": [
+        31.541353,
+        8.127978
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 305,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 8.634,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_020",
+      "category": "formations",
+      "name": "Humic sinuous channel",
+      "height": 2.8406,
+      "model": "assets/planets/ink/formations/ink_formations_020.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_020.png",
+      "card": [
+        30.232424,
+        3.021915
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 3.21,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Flow focused into a shallow trough leaves two curving lateral levees. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_021",
+      "category": "formations",
+      "name": "Humic slump blocks",
+      "height": 5.7792,
+      "model": "assets/planets/ink/formations/ink_formations_021.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_021.png",
+      "card": [
+        27.094572,
+        6.148085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 6.53,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_022",
+      "category": "formations",
+      "name": "Humic buttress wall",
+      "height": 11.3625,
+      "model": "assets/planets/ink/formations/ink_formations_022.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_022.png",
+      "card": [
+        48.815525,
+        12.087767
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_023",
+      "category": "formations",
+      "name": "Humic dome field",
+      "height": 5.0936,
+      "model": "assets/planets/ink/formations/ink_formations_023.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_023.png",
+      "card": [
+        24.514193,
+        5.418723
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.756,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_024",
+      "category": "formations",
+      "name": "Humic radial ejecta",
+      "height": 1.0775,
+      "model": "assets/planets/ink/formations/ink_formations_024.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_024.png",
+      "card": [
+        10.217856,
+        1.146277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 3.1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.218,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_025",
+      "category": "formations",
+      "name": "Humic cleft tower",
+      "height": 16.1622,
+      "model": "assets/planets/ink/formations/ink_formations_025.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_025.png",
+      "card": [
+        20.363541,
+        17.19383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2898,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_026",
+      "category": "formations",
+      "name": "Humic scalloped scarp",
+      "height": 6.3669,
+      "model": "assets/planets/ink/formations/ink_formations_026.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_026.png",
+      "card": [
+        40.96727,
+        6.773298
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 293,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 7.195,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_027",
+      "category": "formations",
+      "name": "Humic frost polygons",
+      "height": 0.4702,
+      "model": "assets/planets/ink/formations/ink_formations_027.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_027.png",
+      "card": [
+        15.108704,
+        0.500213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.531,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "ink_formations_028",
+      "category": "formations",
+      "name": "Humic talus chute",
+      "height": 3.0365,
+      "model": "assets/planets/ink/formations/ink_formations_028.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_028.png",
+      "card": [
+        12.272248,
+        3.230319
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.431,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_029",
+      "category": "formations",
+      "name": "Humic pierced fin",
+      "height": 9.7953,
+      "model": "assets/planets/ink/formations/ink_formations_029.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_029.png",
+      "card": [
+        47.72121,
+        10.420531
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 11.069,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. Organic mud compacts to shale and gas escape disrupts the bedding."
+    },
+    {
+      "id": "ink_formations_030",
+      "category": "formations",
+      "name": "Humic summit complex",
+      "height": 36.2426,
+      "model": "assets/planets/ink/formations/ink_formations_030.glb",
+      "sprite": "assets/planets/ink/formations/ink_formations_030.png",
+      "card": [
+        82.076012,
+        38.555958
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. Organic mud compacts to shale and gas escape disrupts the bedding."
+    }
+  ],
+  "normal": "assets/planets/ink/textures/normal.png",
+  "roughness": "assets/planets/ink/textures/roughness.png",
+  "albedo": "assets/planets/ink/textures/albedo.png"
+}

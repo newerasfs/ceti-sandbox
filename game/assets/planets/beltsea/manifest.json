@@ -1,0 +1,5352 @@
+{
+  "id": "beltsea",
+  "profile": {
+    "referenceGravity": 0.89,
+    "bar": 0.9,
+    "kelvin": 282,
+    "solvent": "water",
+    "environment": "coast",
+    "context": "Warm equatorial shores favour clustered narrow blades resilient to sea breezes. A restricted wave belt cuts benches beside frost-fractured uplands."
+  },
+  "rules": {
+    "cover": [
+      1.21,
+      1.32,
+      0.93
+    ],
+    "stone": 0.87,
+    "relief": 1.03,
+    "patch": 34,
+    "dominant": "Equatorial vault tree",
+    "landmark": "Equatorial needle",
+    "gravity": 0.89,
+    "air": 0.9,
+    "mode": "coast",
+    "growth": "weeping",
+    "fracture": "bedded",
+    "dip": 0.21,
+    "roughness": 0.65,
+    "transmission": 0.59,
+    "aquatic": true
+  },
+  "atlas": "assets/planets/beltsea/textures/impostors.png",
+  "assets": [
+    {
+      "id": "beltsea_flora_001",
+      "category": "flora",
+      "name": "Equatorial starwort",
+      "height": 0.21,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_001.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_001.png",
+      "card": [
+        0.360255,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.55,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.07000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_002",
+      "category": "flora",
+      "name": "Equatorial cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_002.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_002.png",
+      "card": [
+        0.447041,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.77,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "forest",
+          "fen"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.29000000000000004,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_003",
+      "category": "flora",
+      "name": "Equatorial vault tree",
+      "height": 17.6871,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_003.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_003.png",
+      "card": [
+        17.009594,
+        18.816063
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0102,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 8.49,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.16000000000000003,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_004",
+      "category": "flora",
+      "name": "Equatorial ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_004.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_004.png",
+      "card": [
+        0.899618,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.88
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_005",
+      "category": "flora",
+      "name": "Equatorial brush reed",
+      "height": 1.7063,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_005.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_005.png",
+      "card": [
+        2.634991,
+        1.815213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.89,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "specialist",
+        "collision": 0.052,
+        "flex": 0.1055,
+        "biomes": [
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.819,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.41000000000000003,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_006",
+      "category": "flora",
+      "name": "Equatorial scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_006.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_006.png",
+      "card": [
+        1.262538,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.32,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "upland",
+          "tundra"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          252,
+          332
+        ],
+        "wet": [
+          0,
+          0.8
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_007",
+      "category": "flora",
+      "name": "Equatorial fork scrub",
+      "height": 2.1849,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_007.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_007.png",
+      "card": [
+        3.32222,
+        2.324362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0824,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 1.049,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.71
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_008",
+      "category": "flora",
+      "name": "Equatorial twining runner",
+      "height": 2.7571,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_008.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_008.png",
+      "card": [
+        3.486042,
+        2.933085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.72,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0653,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 1.323,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.24,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_009",
+      "category": "flora",
+      "name": "Equatorial gill hood",
+      "height": 0.42,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_009.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_009.png",
+      "card": [
+        1.184541,
+        0.446808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.87,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "forest",
+          "fen"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.39,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_010",
+      "category": "flora",
+      "name": "Equatorial shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_010.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_010.png",
+      "card": [
+        2.315282,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.65,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.17000000000000004,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_011",
+      "category": "flora",
+      "name": "Equatorial antler reef",
+      "height": 1.4046,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_011.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_011.png",
+      "card": [
+        2.158881,
+        1.494255
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "reef",
+        "humidity": 0.92,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": true,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.1282,
+        "biomes": [
+          "shelf"
+        ],
+        "spacing": 2.4,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.44000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0,
+        "depth": [
+          0.12,
+          1.5
+        ],
+        "exposure": 0.55
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_012",
+      "category": "flora",
+      "name": "Equatorial bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_012.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_012.png",
+      "card": [
+        1.731866,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.98,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": true,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "shelf"
+        ],
+        "spacing": 2.4,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.5,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0,
+        "depth": [
+          0.12,
+          3.8
+        ],
+        "exposure": 0.55
+      },
+      "rationale": "Gas chambers keep the radial colony at the illuminated fluid interface. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_013",
+      "category": "flora",
+      "name": "Equatorial barrel store",
+      "height": 0.93,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_013.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_013.png",
+      "card": [
+        1.584864,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.12,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.6
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_014",
+      "category": "flora",
+      "name": "Equatorial sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_014.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_014.png",
+      "card": [
+        2.968282,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.27,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.75
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_015",
+      "category": "flora",
+      "name": "Equatorial lace fern",
+      "height": 0.84,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_015.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_015.png",
+      "card": [
+        2.211062,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.83,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "fen",
+          "forest"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.35,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_016",
+      "category": "flora",
+      "name": "Equatorial fan shrub",
+      "height": 2.4138,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_016.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_016.png",
+      "card": [
+        6.585187,
+        2.567872
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0746,
+        "biomes": [
+          "meadow"
+        ],
+        "spacing": 1.159,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.94
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_017",
+      "category": "flora",
+      "name": "Equatorial spore mace",
+      "height": 0.52,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_017.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_017.png",
+      "card": [
+        0.790013,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.52,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.040000000000000036,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_018",
+      "category": "flora",
+      "name": "Equatorial creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_018.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_018.png",
+      "card": [
+        2.647231,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.67,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.19000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_019",
+      "category": "flora",
+      "name": "Equatorial cup trap",
+      "height": 0.79,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_019.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_019.png",
+      "card": [
+        1.619228,
+        0.840426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.16000000000000003,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_020",
+      "category": "flora",
+      "name": "Equatorial needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_020.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_020.png",
+      "card": [
+        0.26724,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.28,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          252,
+          332
+        ],
+        "wet": [
+          0,
+          0.76
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_021",
+      "category": "flora",
+      "name": "Equatorial pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_021.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_021.png",
+      "card": [
+        2.034544,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "meadow"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.010000000000000009,
+          0.97
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_022",
+      "category": "flora",
+      "name": "Equatorial bead vine",
+      "height": 1.1653,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_022.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_022.png",
+      "card": [
+        1.456309,
+        1.239681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shade",
+        "humidity": 0.76,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1545,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 0.559,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.28,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_023",
+      "category": "flora",
+      "name": "Equatorial plate reef",
+      "height": 0.64,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_023.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_023.png",
+      "card": [
+        4.294062,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.96,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": true,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "shore",
+          "shelf"
+        ],
+        "spacing": 2.4,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.48,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0,
+        "depth": [
+          0.12,
+          1.5
+        ],
+        "exposure": 0.55
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_024",
+      "category": "flora",
+      "name": "Equatorial stilt tree",
+      "height": 6.4506,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_024.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_024.png",
+      "card": [
+        5.000466,
+        6.86234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "shore",
+        "humidity": 0.8,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "specialist",
+        "collision": 0.052,
+        "flex": 0.0279,
+        "biomes": [
+          "shore",
+          "fen"
+        ],
+        "spacing": 3.096,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.32000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_025",
+      "category": "flora",
+      "name": "Equatorial spire conifer",
+      "height": 13.5254,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_025.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_025.png",
+      "card": [
+        6.14154,
+        14.388723
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.45,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0133,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 6.492,
+        "cluster": 1,
+        "kelvin": [
+          252,
+          332
+        ],
+        "wet": [
+          0,
+          0.9299999999999999
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_026",
+      "category": "flora",
+      "name": "Equatorial parasol tree",
+      "height": 9.3638,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_026.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_026.png",
+      "card": [
+        12.423902,
+        9.96149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "arid",
+        "humidity": 0.3,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0192,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 4.495,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.78
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_027",
+      "category": "flora",
+      "name": "Equatorial pendant tree",
+      "height": 11.4446,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_027.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_027.png",
+      "card": [
+        9.875654,
+        12.175107
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.81,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0157,
+        "biomes": [
+          "fen"
+        ],
+        "spacing": 5.493,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.33000000000000007,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_028",
+      "category": "flora",
+      "name": "Equatorial screw tree",
+      "height": 7.6991,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_028.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_028.png",
+      "card": [
+        5.837255,
+        8.190532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.48,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0234,
+        "biomes": [
+          "upland",
+          "meadow"
+        ],
+        "spacing": 3.696,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.96
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_029",
+      "category": "flora",
+      "name": "Equatorial buttress elder",
+      "height": 33.2933,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_029.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_029.png",
+      "card": [
+        38.036903,
+        35.418404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.74,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.0054,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.26,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_flora_030",
+      "category": "flora",
+      "name": "Equatorial nursery clump",
+      "height": 4.3698,
+      "model": "assets/planets/beltsea/flora/beltsea_flora_030.glb",
+      "sprite": "assets/planets/beltsea/flora/beltsea_flora_030.png",
+      "card": [
+        2.697548,
+        4.648724
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.61,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0412,
+        "biomes": [
+          "meadow",
+          "fen"
+        ],
+        "spacing": 2.098,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.13,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. Warm equatorial shores favour clustered narrow blades resilient to sea breezes. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "beltsea_rocks_001",
+      "category": "rocks",
+      "name": "Equatorial pumice pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_001.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_001.png",
+      "card": [
+        0.508543,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated contact during transport rounds loose fragments and sorts them into low clusters. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_002",
+      "category": "rocks",
+      "name": "Equatorial basalt joint block",
+      "height": 1.45,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_002.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_002.png",
+      "card": [
+        3.659507,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_003",
+      "category": "rocks",
+      "name": "Equatorial calcite prism group",
+      "height": 0.67,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_003.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_003.png",
+      "card": [
+        1.10201,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Growth from a supersaturated fluid exposes crystal faces on crowded parallel prisms. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_004",
+      "category": "rocks",
+      "name": "Equatorial andesite rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_004.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_004.png",
+      "card": [
+        2.077737,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_005",
+      "category": "rocks",
+      "name": "Equatorial tuff tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_005.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_005.png",
+      "card": [
+        5.249548,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_006",
+      "category": "rocks",
+      "name": "Equatorial chert split nodule",
+      "height": 0.81,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_006.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_006.png",
+      "card": [
+        2.720018,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_007",
+      "category": "rocks",
+      "name": "Equatorial quartz geode window",
+      "height": 1.1,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_007.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_007.png",
+      "card": [
+        1.911776,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystals grow inwards from the walls of a fluid or vapour filled cavity. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_008",
+      "category": "rocks",
+      "name": "Equatorial gypsum blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_008.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_008.png",
+      "card": [
+        0.762014,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_009",
+      "category": "rocks",
+      "name": "Equatorial basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_009.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_009.png",
+      "card": [
+        7.198493,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_010",
+      "category": "rocks",
+      "name": "Equatorial silica vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_010.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_010.png",
+      "card": [
+        5.517421,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A contrasting infill traces tensile cracks across a fractured exposure. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_011",
+      "category": "rocks",
+      "name": "Equatorial calcite concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_011.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_011.png",
+      "card": [
+        2.13296,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Cement or frost accretion around separate nuclei builds rounded nodules. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_012",
+      "category": "rocks",
+      "name": "Equatorial ash laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_012.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_012.png",
+      "card": [
+        4.971285,
+        1.914894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_013",
+      "category": "rocks",
+      "name": "Equatorial tuff breccia",
+      "height": 1.03,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_013.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_013.png",
+      "card": [
+        2.304664,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_014",
+      "category": "rocks",
+      "name": "Equatorial hoarfrost spray",
+      "height": 0.33,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_014.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_014.png",
+      "card": [
+        0.420782,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "beltsea_rocks_015",
+      "category": "rocks",
+      "name": "Equatorial dacite block train",
+      "height": 2.23,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_015.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_015.png",
+      "card": [
+        16.152691,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_016",
+      "category": "rocks",
+      "name": "Equatorial mica flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_016.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_016.png",
+      "card": [
+        4.297474,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_017",
+      "category": "rocks",
+      "name": "Equatorial scoria porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_017.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_017.png",
+      "card": [
+        1.59234,
+        0.765957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_018",
+      "category": "rocks",
+      "name": "Equatorial gypsum radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_018.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_018.png",
+      "card": [
+        0.52274,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Competing plates nucleate at a shared centre and diverge as they grow. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_019",
+      "category": "rocks",
+      "name": "Equatorial andesite fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_019.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_019.png",
+      "card": [
+        4.601111,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_020",
+      "category": "rocks",
+      "name": "Equatorial chert banded lens",
+      "height": 0.89,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_020.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_020.png",
+      "card": [
+        2.284165,
+        0.946809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_021",
+      "category": "rocks",
+      "name": "Equatorial basalt rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_021.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_021.png",
+      "card": [
+        5.650137,
+        2.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_022",
+      "category": "rocks",
+      "name": "Equatorial stepped ice",
+      "height": 0.48,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_022.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_022.png",
+      "card": [
+        1.004014,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "beltsea_rocks_023",
+      "category": "rocks",
+      "name": "Equatorial clay mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_023.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_023.png",
+      "card": [
+        6.317529,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_024",
+      "category": "rocks",
+      "name": "Equatorial silica sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_024.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_024.png",
+      "card": [
+        1.453104,
+        0.734043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Material condensing near an outlet accumulates in successive bulbous coats. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_025",
+      "category": "rocks",
+      "name": "Equatorial ice twins",
+      "height": 0.91,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_025.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_025.png",
+      "card": [
+        0.823073,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "beltsea_rocks_026",
+      "category": "rocks",
+      "name": "Equatorial lava striated boss",
+      "height": 1.28,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_026.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_026.png",
+      "card": [
+        3.167193,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_027",
+      "category": "rocks",
+      "name": "Equatorial basalt scree cone",
+      "height": 1.36,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_027.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_027.png",
+      "card": [
+        7.472884,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_028",
+      "category": "rocks",
+      "name": "Equatorial magnetite intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_028.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_028.png",
+      "card": [
+        20.030815,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_rocks_029",
+      "category": "rocks",
+      "name": "Equatorial rime aggregate",
+      "height": 0.23,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_029.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_029.png",
+      "card": [
+        0.556383,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "beltsea_rocks_030",
+      "category": "rocks",
+      "name": "Equatorial andesite shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/beltsea/rocks/beltsea_rocks_030.glb",
+      "sprite": "assets/planets/beltsea/rocks/beltsea_rocks_030.png",
+      "card": [
+        1.287028,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_001",
+      "category": "formations",
+      "name": "Equatorial arch",
+      "height": 12.3404,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_001.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_001.png",
+      "card": [
+        33.739883,
+        13.128086
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_002",
+      "category": "formations",
+      "name": "Equatorial rim crater",
+      "height": 2.4681,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_002.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_002.png",
+      "card": [
+        23.606953,
+        2.625638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.789,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_003",
+      "category": "formations",
+      "name": "Equatorial needle",
+      "height": 23.6523,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_003.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_003.png",
+      "card": [
+        34.47768,
+        25.162022
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.21700000000000003,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3353,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_004",
+      "category": "formations",
+      "name": "Equatorial tiered basin",
+      "height": 4.2163,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_004.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_004.png",
+      "card": [
+        32.950657,
+        4.485425
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 4.764,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Successive episodes of filling and retreat mark nested levels on a basin wall. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_005",
+      "category": "formations",
+      "name": "Equatorial slot canyon",
+      "height": 10.078,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_005.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_005.png",
+      "card": [
+        49.886227,
+        10.721276
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 11.388,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_006",
+      "category": "formations",
+      "name": "Equatorial rim vent",
+      "height": 2.1596,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_006.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_006.png",
+      "card": [
+        5.022539,
+        2.297447
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.44,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_007",
+      "category": "formations",
+      "name": "Equatorial joint cave",
+      "height": 6.7872,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_007.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_007.png",
+      "card": [
+        20.126009,
+        7.220426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 7.67,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_008",
+      "category": "formations",
+      "name": "Equatorial pressure ridge",
+      "height": 3.2908,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_008.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_008.png",
+      "card": [
+        12.19667,
+        3.500851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.14,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 3.719,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "beltsea_formations_009",
+      "category": "formations",
+      "name": "Equatorial collapse sinkhole",
+      "height": 4.9361,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_009.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_009.png",
+      "card": [
+        25.011475,
+        5.25117
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.578,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_010",
+      "category": "formations",
+      "name": "Equatorial fracture swarm",
+      "height": 1.2752,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_010.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_010.png",
+      "card": [
+        6.658843,
+        1.356596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.441,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_011",
+      "category": "formations",
+      "name": "Equatorial hoodoo",
+      "height": 8.6382,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_011.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_011.png",
+      "card": [
+        21.070953,
+        9.189574
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 9.761,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_012",
+      "category": "formations",
+      "name": "Equatorial lobate tongue",
+      "height": 1.8922,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_012.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_012.png",
+      "card": [
+        11.213758,
+        2.012979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 2.138,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_013",
+      "category": "formations",
+      "name": "Equatorial fan apron",
+      "height": 0.8433,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_013.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_013.png",
+      "card": [
+        9.679182,
+        0.897128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.953,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_014",
+      "category": "formations",
+      "name": "Equatorial nested caldera",
+      "height": 18.5105,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_014.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_014.png",
+      "card": [
+        125.390945,
+        19.69202
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_015",
+      "category": "formations",
+      "name": "Equatorial mesa",
+      "height": 14.3971,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_015.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_015.png",
+      "card": [
+        63.934265,
+        15.316064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_016",
+      "category": "formations",
+      "name": "Equatorial sawtooth divide",
+      "height": 21.5956,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_016.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_016.png",
+      "card": [
+        84.482704,
+        22.974043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Offset joint sets leave pointed summits along a narrow drainage divide. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_017",
+      "category": "formations",
+      "name": "Equatorial sastrugi",
+      "height": 0.2365,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_017.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_017.png",
+      "card": [
+        9.89257,
+        0.251596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.267,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "beltsea_formations_018",
+      "category": "formations",
+      "name": "Equatorial terrace flight",
+      "height": 3.7021,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_018.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_018.png",
+      "card": [
+        25.920309,
+        3.938404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 4.183,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated changes of base level cut a staircase of exposed benches. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_019",
+      "category": "formations",
+      "name": "Equatorial hollow cone",
+      "height": 8.0212,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_019.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_019.png",
+      "card": [
+        32.120949,
+        8.533192
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 294,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 9.064,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_020",
+      "category": "formations",
+      "name": "Equatorial sinuous channel",
+      "height": 2.9823,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_020.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_020.png",
+      "card": [
+        35.769855,
+        3.17266
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 3.37,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Flow focused into a shallow trough leaves two curving lateral levees. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_021",
+      "category": "formations",
+      "name": "Equatorial slump blocks",
+      "height": 6.0673,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_021.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_021.png",
+      "card": [
+        31.977821,
+        6.454574
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 6.856,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_022",
+      "category": "formations",
+      "name": "Equatorial buttress wall",
+      "height": 11.929,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_022.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_022.png",
+      "card": [
+        57.544369,
+        12.690426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_023",
+      "category": "formations",
+      "name": "Equatorial dome field",
+      "height": 5.3475,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_023.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_023.png",
+      "card": [
+        37.210506,
+        5.688829
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 6.043,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_024",
+      "category": "formations",
+      "name": "Equatorial radial ejecta",
+      "height": 1.1312,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_024.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_024.png",
+      "card": [
+        10.271228,
+        1.203404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.278,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_025",
+      "category": "formations",
+      "name": "Equatorial cleft tower",
+      "height": 16.968,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_025.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_025.png",
+      "card": [
+        23.668671,
+        18.051064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3208,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_026",
+      "category": "formations",
+      "name": "Equatorial scalloped scarp",
+      "height": 6.6844,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_026.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_026.png",
+      "card": [
+        41.542431,
+        7.111064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 282,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 7.553,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_027",
+      "category": "formations",
+      "name": "Equatorial frost polygons",
+      "height": 0.4936,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_027.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_027.png",
+      "card": [
+        27.861462,
+        0.525106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.558,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "beltsea_formations_028",
+      "category": "formations",
+      "name": "Equatorial talus chute",
+      "height": 3.1879,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_028.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_028.png",
+      "card": [
+        15.692789,
+        3.391383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.602,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_029",
+      "category": "formations",
+      "name": "Equatorial pierced fin",
+      "height": 10.2836,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_029.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_029.png",
+      "card": [
+        50.808235,
+        10.94
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 11.62,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. A restricted wave belt cuts benches beside frost-fractured uplands."
+    },
+    {
+      "id": "beltsea_formations_030",
+      "category": "formations",
+      "name": "Equatorial summit complex",
+      "height": 38.0494,
+      "model": "assets/planets/beltsea/formations/beltsea_formations_030.glb",
+      "sprite": "assets/planets/beltsea/formations/beltsea_formations_030.png",
+      "card": [
+        96.151169,
+        40.478085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. A restricted wave belt cuts benches beside frost-fractured uplands."
+    }
+  ],
+  "normal": "assets/planets/beltsea/textures/normal.png",
+  "roughness": "assets/planets/beltsea/textures/roughness.png",
+  "albedo": "assets/planets/beltsea/textures/albedo.png"
+}

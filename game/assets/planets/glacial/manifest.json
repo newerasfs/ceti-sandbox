@@ -1,0 +1,5409 @@
+{
+  "id": "glacial",
+  "profile": {
+    "referenceGravity": 0.93,
+    "bar": 0.84,
+    "kelvin": 258,
+    "solvent": "seasonal meltwater",
+    "environment": "ice",
+    "context": "Dark pigments and compact growth help capture heat during local thaw. Ice flow fractures the frozen margin and transports angular erratics."
+  },
+  "rules": {
+    "cover": [
+      0.67,
+      0.62,
+      0.45
+    ],
+    "stone": 1.21,
+    "relief": 0.97,
+    "patch": 44,
+    "dominant": "Moraine parasol tree",
+    "landmark": "Moraine fracture swarm",
+    "gravity": 0.93,
+    "air": 0.84,
+    "mode": "ice",
+    "growth": "spire",
+    "fracture": "cleavage",
+    "dip": 0.76,
+    "roughness": 0.32,
+    "transmission": 0.4,
+    "aquatic": false
+  },
+  "atlas": "assets/planets/glacial/textures/impostors.png",
+  "assets": [
+    {
+      "id": "glacial_flora_001",
+      "category": "flora",
+      "name": "Moraine starwort",
+      "height": 0.21,
+      "model": "assets/planets/glacial/flora/glacial_flora_001.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_001.png",
+      "card": [
+        0.230099,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.55,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          203.6,
+          312.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_002",
+      "category": "flora",
+      "name": "Moraine cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/glacial/flora/glacial_flora_002.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_002.png",
+      "card": [
+        0.224434,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.77,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "snow",
+          "tundra"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          203.6,
+          312.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_003",
+      "category": "flora",
+      "name": "Moraine vault tree",
+      "height": 9.5836,
+      "model": "assets/planets/glacial/flora/glacial_flora_003.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_003.png",
+      "card": [
+        4.536761,
+        10.195319
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0188,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 4.6,
+        "cluster": 1,
+        "kelvin": [
+          203.6,
+          312.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_004",
+      "category": "flora",
+      "name": "Moraine ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/glacial/flora/glacial_flora_004.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_004.png",
+      "card": [
+        0.643688,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          203.6,
+          312.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_005",
+      "category": "flora",
+      "name": "Moraine brush reed",
+      "height": 0.9245,
+      "model": "assets/planets/glacial/flora/glacial_flora_005.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_005.png",
+      "card": [
+        1.019134,
+        0.983511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.89,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1947,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.444,
+        "cluster": 7,
+        "kelvin": [
+          203.6,
+          312.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_006",
+      "category": "flora",
+      "name": "Moraine scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/glacial/flora/glacial_flora_006.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_006.png",
+      "card": [
+        0.663491,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.32,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "snow",
+          "tundra"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          191.6,
+          300.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_007",
+      "category": "flora",
+      "name": "Moraine fork scrub",
+      "height": 1.1839,
+      "model": "assets/planets/glacial/flora/glacial_flora_007.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_007.png",
+      "card": [
+        1.55809,
+        1.259468
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.152,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.568,
+        "cluster": 3,
+        "kelvin": [
+          215.6,
+          324.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_008",
+      "category": "flora",
+      "name": "Moraine twining runner",
+      "height": 1.4939,
+      "model": "assets/planets/glacial/flora/glacial_flora_008.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_008.png",
+      "card": [
+        1.26671,
+        1.589255
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.72,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.1205,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.717,
+        "cluster": 3,
+        "kelvin": [
+          203.6,
+          312.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_009",
+      "category": "flora",
+      "name": "Moraine gill hood",
+      "height": 0.42,
+      "model": "assets/planets/glacial/flora/glacial_flora_009.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_009.png",
+      "card": [
+        0.823233,
+        0.446808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.87,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          203.6,
+          312.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_010",
+      "category": "flora",
+      "name": "Moraine shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/glacial/flora/glacial_flora_010.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_010.png",
+      "card": [
+        1.512819,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.65,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          203.6,
+          312.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_011",
+      "category": "flora",
+      "name": "Moraine antler reef",
+      "height": 0.761,
+      "model": "assets/planets/glacial/flora/glacial_flora_011.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_011.png",
+      "card": [
+        0.968732,
+        0.809574
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "reef",
+        "humidity": 0.92,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2365,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.365,
+        "cluster": 7,
+        "kelvin": [
+          203.6,
+          312.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_012",
+      "category": "flora",
+      "name": "Moraine bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/glacial/flora/glacial_flora_012.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_012.png",
+      "card": [
+        0.950826,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.98,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.235,
+        "cluster": 7,
+        "kelvin": [
+          203.6,
+          312.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Gas chambers keep the radial colony at the illuminated fluid interface. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_013",
+      "category": "flora",
+      "name": "Moraine barrel store",
+      "height": 0.93,
+      "model": "assets/planets/glacial/flora/glacial_flora_013.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_013.png",
+      "card": [
+        1.566188,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.12,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          215.6,
+          324.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_014",
+      "category": "flora",
+      "name": "Moraine sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/glacial/flora/glacial_flora_014.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_014.png",
+      "card": [
+        1.26821,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.27,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          215.6,
+          324.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_015",
+      "category": "flora",
+      "name": "Moraine lace fern",
+      "height": 0.84,
+      "model": "assets/planets/glacial/flora/glacial_flora_015.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_015.png",
+      "card": [
+        1.657255,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.83,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          203.6,
+          312.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_016",
+      "category": "flora",
+      "name": "Moraine fan shrub",
+      "height": 1.3079,
+      "model": "assets/planets/glacial/flora/glacial_flora_016.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_016.png",
+      "card": [
+        2.608869,
+        1.391383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.1376,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.628,
+        "cluster": 3,
+        "kelvin": [
+          203.6,
+          312.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_017",
+      "category": "flora",
+      "name": "Moraine spore mace",
+      "height": 0.52,
+      "model": "assets/planets/glacial/flora/glacial_flora_017.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_017.png",
+      "card": [
+        0.667924,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.52,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          203.6,
+          312.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_018",
+      "category": "flora",
+      "name": "Moraine creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/glacial/flora/glacial_flora_018.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_018.png",
+      "card": [
+        1.303873,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.67,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          203.6,
+          312.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_019",
+      "category": "flora",
+      "name": "Moraine cup trap",
+      "height": 0.79,
+      "model": "assets/planets/glacial/flora/glacial_flora_019.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_019.png",
+      "card": [
+        1.553841,
+        0.840426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          215.6,
+          324.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_020",
+      "category": "flora",
+      "name": "Moraine needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/glacial/flora/glacial_flora_020.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_020.png",
+      "card": [
+        0.190636,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.28,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "snow",
+          "tundra"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          191.6,
+          300.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_021",
+      "category": "flora",
+      "name": "Moraine pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/glacial/flora/glacial_flora_021.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_021.png",
+      "card": [
+        0.923773,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          203.6,
+          312.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_022",
+      "category": "flora",
+      "name": "Moraine bead vine",
+      "height": 0.6314,
+      "model": "assets/planets/glacial/flora/glacial_flora_022.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_022.png",
+      "card": [
+        0.593808,
+        0.671702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.76,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.303,
+        "cluster": 7,
+        "kelvin": [
+          203.6,
+          312.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_023",
+      "category": "flora",
+      "name": "Moraine plate reef",
+      "height": 0.64,
+      "model": "assets/planets/glacial/flora/glacial_flora_023.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_023.png",
+      "card": [
+        2.174536,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shore",
+        "humidity": 0.96,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 1.28,
+        "cluster": 7,
+        "kelvin": [
+          203.6,
+          312.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_024",
+      "category": "flora",
+      "name": "Moraine stilt tree",
+      "height": 3.4952,
+      "model": "assets/planets/glacial/flora/glacial_flora_024.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_024.png",
+      "card": [
+        2.25331,
+        3.718298
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.8,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0515,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 1.678,
+        "cluster": 3,
+        "kelvin": [
+          203.6,
+          312.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_025",
+      "category": "flora",
+      "name": "Moraine spire conifer",
+      "height": 7.3286,
+      "model": "assets/planets/glacial/flora/glacial_flora_025.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_025.png",
+      "card": [
+        3.263953,
+        7.796383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.45,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0246,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 3.518,
+        "cluster": 1,
+        "kelvin": [
+          191.6,
+          300.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_026",
+      "category": "flora",
+      "name": "Moraine parasol tree",
+      "height": 5.0737,
+      "model": "assets/planets/glacial/flora/glacial_flora_026.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_026.png",
+      "card": [
+        2.588403,
+        5.397553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "arid",
+        "humidity": 0.3,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0355,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 2.435,
+        "cluster": 3,
+        "kelvin": [
+          215.6,
+          324.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_027",
+      "category": "flora",
+      "name": "Moraine pendant tree",
+      "height": 6.2011,
+      "model": "assets/planets/glacial/flora/glacial_flora_027.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_027.png",
+      "card": [
+        2.820393,
+        6.596914
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.81,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.029,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.977,
+        "cluster": 1,
+        "kelvin": [
+          203.6,
+          312.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_028",
+      "category": "flora",
+      "name": "Moraine screw tree",
+      "height": 4.1717,
+      "model": "assets/planets/glacial/flora/glacial_flora_028.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_028.png",
+      "card": [
+        1.731175,
+        4.437979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.48,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0431,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 2.002,
+        "cluster": 3,
+        "kelvin": [
+          191.6,
+          300.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_029",
+      "category": "flora",
+      "name": "Moraine buttress elder",
+      "height": 18.0397,
+      "model": "assets/planets/glacial/flora/glacial_flora_029.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_029.png",
+      "card": [
+        9.246227,
+        19.19117
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.74,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.01,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 8.659,
+        "cluster": 1,
+        "kelvin": [
+          203.6,
+          312.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_flora_030",
+      "category": "flora",
+      "name": "Moraine nursery clump",
+      "height": 2.3677,
+      "model": "assets/planets/glacial/flora/glacial_flora_030.glb",
+      "sprite": "assets/planets/glacial/flora/glacial_flora_030.png",
+      "card": [
+        1.477774,
+        2.51883
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.61,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.076,
+        "biomes": [
+          "steppe",
+          "vent"
+        ],
+        "spacing": 1.136,
+        "cluster": 3,
+        "kelvin": [
+          203.6,
+          312.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. Dark pigments and compact growth help capture heat during local thaw. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "glacial_rocks_001",
+      "category": "rocks",
+      "name": "Moraine ice pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_001.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_001.png",
+      "card": [
+        0.526053,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated fragmentation and local settling collect worn grains in low pockets. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_002",
+      "category": "rocks",
+      "name": "Moraine gneiss joint block",
+      "height": 1.45,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_002.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_002.png",
+      "card": [
+        2.686773,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4262,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_003",
+      "category": "rocks",
+      "name": "Moraine ice prism group",
+      "height": 0.67,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_003.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_003.png",
+      "card": [
+        1.256824,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_004",
+      "category": "rocks",
+      "name": "Moraine granite rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_004.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_004.png",
+      "card": [
+        1.509675,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_005",
+      "category": "rocks",
+      "name": "Moraine ice tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_005.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_005.png",
+      "card": [
+        4.191834,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_006",
+      "category": "rocks",
+      "name": "Moraine till split nodule",
+      "height": 0.81,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_006.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_006.png",
+      "card": [
+        1.99906,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_007",
+      "category": "rocks",
+      "name": "Moraine ice geode window",
+      "height": 1.1,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_007.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_007.png",
+      "card": [
+        1.919337,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_008",
+      "category": "rocks",
+      "name": "Moraine ice blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_008.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_008.png",
+      "card": [
+        0.67207,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_009",
+      "category": "rocks",
+      "name": "Moraine basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_009.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_009.png",
+      "card": [
+        7.16802,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_010",
+      "category": "rocks",
+      "name": "Moraine ice vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_010.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_010.png",
+      "card": [
+        5.61232,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_011",
+      "category": "rocks",
+      "name": "Moraine calcite concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_011.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_011.png",
+      "card": [
+        1.049236,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_012",
+      "category": "rocks",
+      "name": "Moraine ice laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_012.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_012.png",
+      "card": [
+        7.291005,
+        1.914894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_013",
+      "category": "rocks",
+      "name": "Moraine tillite breccia",
+      "height": 1.03,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_013.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_013.png",
+      "card": [
+        1.881211,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_014",
+      "category": "rocks",
+      "name": "Moraine ice needle spray",
+      "height": 0.33,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_014.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_014.png",
+      "card": [
+        0.446112,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "tundra",
+          "upland",
+          "snow"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fast growth along a preferred axis outpaces thickening of narrow crystals. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_015",
+      "category": "rocks",
+      "name": "Moraine ice block train",
+      "height": 2.23,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_015.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_015.png",
+      "card": [
+        8.014052,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_016",
+      "category": "rocks",
+      "name": "Moraine mica flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_016.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_016.png",
+      "card": [
+        3.024951,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland",
+          "snow"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_017",
+      "category": "rocks",
+      "name": "Moraine ice porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_017.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_017.png",
+      "card": [
+        1.175607,
+        0.765957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent",
+          "snow"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_018",
+      "category": "rocks",
+      "name": "Moraine frost radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_018.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_018.png",
+      "card": [
+        0.430799,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_019",
+      "category": "rocks",
+      "name": "Moraine slate fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_019.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_019.png",
+      "card": [
+        2.880153,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.3897,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_020",
+      "category": "rocks",
+      "name": "Moraine ice banded lens",
+      "height": 0.89,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_020.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_020.png",
+      "card": [
+        2.003431,
+        0.946809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_021",
+      "category": "rocks",
+      "name": "Moraine granite rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_021.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_021.png",
+      "card": [
+        4.973094,
+        2.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland",
+          "snow"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_022",
+      "category": "rocks",
+      "name": "Moraine ice step crystal",
+      "height": 0.48,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_022.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_022.png",
+      "card": [
+        1.084794,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_023",
+      "category": "rocks",
+      "name": "Moraine permafrost mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_023.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_023.png",
+      "card": [
+        3.434918,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_024",
+      "category": "rocks",
+      "name": "Moraine frost sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_024.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_024.png",
+      "card": [
+        1.181363,
+        0.734043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent",
+          "snow"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_025",
+      "category": "rocks",
+      "name": "Moraine ice twin prism",
+      "height": 0.91,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_025.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_025.png",
+      "card": [
+        0.936716,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "tundra",
+          "upland",
+          "snow"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_026",
+      "category": "rocks",
+      "name": "Moraine ice striated boss",
+      "height": 1.28,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_026.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_026.png",
+      "card": [
+        2.587781,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_027",
+      "category": "rocks",
+      "name": "Moraine till scree cone",
+      "height": 1.36,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_027.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_027.png",
+      "card": [
+        6.695284,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_028",
+      "category": "rocks",
+      "name": "Moraine ice intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_028.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_028.png",
+      "card": [
+        12.34496,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_029",
+      "category": "rocks",
+      "name": "Moraine snow accretion ball",
+      "height": 0.23,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_029.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_029.png",
+      "card": [
+        0.533045,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fine particles agglomerate around a nucleus and acquire a knobbly rind. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_rocks_030",
+      "category": "rocks",
+      "name": "Moraine quartzite shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/glacial/rocks/glacial_rocks_030.glb",
+      "sprite": "assets/planets/glacial/rocks/glacial_rocks_030.png",
+      "card": [
+        1.104156,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_001",
+      "category": "formations",
+      "name": "Moraine arch",
+      "height": 12.2108,
+      "model": "assets/planets/glacial/formations/glacial_formations_001.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_001.png",
+      "card": [
+        31.728649,
+        12.990213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_002",
+      "category": "formations",
+      "name": "Moraine rim crater",
+      "height": 2.4422,
+      "model": "assets/planets/glacial/formations/glacial_formations_002.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_002.png",
+      "card": [
+        19.347496,
+        2.598085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 2.76,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_003",
+      "category": "formations",
+      "name": "Moraine needle",
+      "height": 23.4041,
+      "model": "assets/planets/glacial/formations/glacial_formations_003.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_003.png",
+      "card": [
+        29.591501,
+        24.89798
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2908,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_004",
+      "category": "formations",
+      "name": "Moraine nested scarps",
+      "height": 4.172,
+      "model": "assets/planets/glacial/formations/glacial_formations_004.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_004.png",
+      "card": [
+        28.127682,
+        4.438298
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 4.714,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_005",
+      "category": "formations",
+      "name": "Moraine slot canyon",
+      "height": 9.9722,
+      "model": "assets/planets/glacial/formations/glacial_formations_005.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_005.png",
+      "card": [
+        44.991337,
+        10.608724
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 11.269,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_006",
+      "category": "formations",
+      "name": "Moraine cryogeyser throat",
+      "height": 2.1369,
+      "model": "assets/planets/glacial/formations/glacial_formations_006.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_006.png",
+      "card": [
+        4.744825,
+        2.273298
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent",
+          "snow"
+        ],
+        "spacing": 2.415,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_007",
+      "category": "formations",
+      "name": "Moraine ice cave",
+      "height": 6.716,
+      "model": "assets/planets/glacial/formations/glacial_formations_007.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_007.png",
+      "card": [
+        19.327602,
+        7.144681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 7.589,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_008",
+      "category": "formations",
+      "name": "Moraine pressure ridge",
+      "height": 3.2562,
+      "model": "assets/planets/glacial/formations/glacial_formations_008.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_008.png",
+      "card": [
+        9.535342,
+        3.464043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 3.68,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Compression shortens a brittle sheet by thrusting overlapping slabs upwards. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_009",
+      "category": "formations",
+      "name": "Moraine collapse sinkhole",
+      "height": 4.8843,
+      "model": "assets/planets/glacial/formations/glacial_formations_009.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_009.png",
+      "card": [
+        21.828682,
+        5.196064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 5.519,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_010",
+      "category": "formations",
+      "name": "Moraine fracture swarm",
+      "height": 1.2618,
+      "model": "assets/planets/glacial/formations/glacial_formations_010.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_010.png",
+      "card": [
+        5.879885,
+        1.34234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 3.1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 1.426,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_011",
+      "category": "formations",
+      "name": "Moraine hoodoo",
+      "height": 8.5476,
+      "model": "assets/planets/glacial/formations/glacial_formations_011.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_011.png",
+      "card": [
+        13.932426,
+        9.093191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3749,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 9.659,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_012",
+      "category": "formations",
+      "name": "Moraine lobate tongue",
+      "height": 1.8723,
+      "model": "assets/planets/glacial/formations/glacial_formations_012.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_012.png",
+      "card": [
+        8.050026,
+        1.991809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 2.116,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_013",
+      "category": "formations",
+      "name": "Moraine fan apron",
+      "height": 0.8344,
+      "model": "assets/planets/glacial/formations/glacial_formations_013.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_013.png",
+      "card": [
+        7.458234,
+        0.88766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 0.943,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_014",
+      "category": "formations",
+      "name": "Moraine nested caldera",
+      "height": 18.3163,
+      "model": "assets/planets/glacial/formations/glacial_formations_014.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_014.png",
+      "card": [
+        109.946373,
+        19.485424
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent",
+          "snow"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_015",
+      "category": "formations",
+      "name": "Moraine mesa",
+      "height": 14.246,
+      "model": "assets/planets/glacial/formations/glacial_formations_015.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_015.png",
+      "card": [
+        56.27705,
+        15.155319
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_016",
+      "category": "formations",
+      "name": "Moraine fault divide",
+      "height": 21.369,
+      "model": "assets/planets/glacial/formations/glacial_formations_016.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_016.png",
+      "card": [
+        71.318871,
+        22.732979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_017",
+      "category": "formations",
+      "name": "Moraine pressure folds",
+      "height": 0.234,
+      "model": "assets/planets/glacial/formations/glacial_formations_017.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_017.png",
+      "card": [
+        6.874493,
+        0.248936
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 0.264,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_018",
+      "category": "formations",
+      "name": "Moraine fault steps",
+      "height": 3.6633,
+      "model": "assets/planets/glacial/formations/glacial_formations_018.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_018.png",
+      "card": [
+        19.491152,
+        3.897128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin",
+          "snow"
+        ],
+        "spacing": 4.14,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_019",
+      "category": "formations",
+      "name": "Moraine hollow cone",
+      "height": 7.937,
+      "model": "assets/planets/glacial/formations/glacial_formations_019.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_019.png",
+      "card": [
+        29.191126,
+        8.443617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 270,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent",
+          "snow"
+        ],
+        "spacing": 8.969,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_020",
+      "category": "formations",
+      "name": "Moraine collapsed conduit",
+      "height": 2.951,
+      "model": "assets/planets/glacial/formations/glacial_formations_020.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_020.png",
+      "card": [
+        28.51442,
+        3.139362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 3.335,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_021",
+      "category": "formations",
+      "name": "Moraine slump blocks",
+      "height": 6.0037,
+      "model": "assets/planets/glacial/formations/glacial_formations_021.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_021.png",
+      "card": [
+        27.288025,
+        6.386915
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 6.784,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_022",
+      "category": "formations",
+      "name": "Moraine buttress wall",
+      "height": 11.8038,
+      "model": "assets/planets/glacial/formations/glacial_formations_022.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_022.png",
+      "card": [
+        47.123379,
+        12.557234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_023",
+      "category": "formations",
+      "name": "Moraine dome field",
+      "height": 5.2914,
+      "model": "assets/planets/glacial/formations/glacial_formations_023.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_023.png",
+      "card": [
+        27.183598,
+        5.629149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 5.979,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_024",
+      "category": "formations",
+      "name": "Moraine radial ejecta",
+      "height": 1.1193,
+      "model": "assets/planets/glacial/formations/glacial_formations_024.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_024.png",
+      "card": [
+        8.2287,
+        1.190745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 1.265,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_025",
+      "category": "formations",
+      "name": "Moraine cleft tower",
+      "height": 16.7899,
+      "model": "assets/planets/glacial/formations/glacial_formations_025.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_025.png",
+      "card": [
+        23.67935,
+        17.861595
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3244,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_026",
+      "category": "formations",
+      "name": "Moraine scalloped scarp",
+      "height": 6.6142,
+      "model": "assets/planets/glacial/formations/glacial_formations_026.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_026.png",
+      "card": [
+        38.926701,
+        7.036383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 258,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 7.474,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_027",
+      "category": "formations",
+      "name": "Moraine polygon field",
+      "height": 0.4884,
+      "model": "assets/planets/glacial/formations/glacial_formations_027.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_027.png",
+      "card": [
+        18.117737,
+        0.519574
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "tundra",
+          "upland",
+          "snow"
+        ],
+        "spacing": 0.552,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction of a coherent layer concentrates cracks at the edges of polygonal cells. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_028",
+      "category": "formations",
+      "name": "Moraine talus chute",
+      "height": 3.1545,
+      "model": "assets/planets/glacial/formations/glacial_formations_028.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_028.png",
+      "card": [
+        12.002504,
+        3.355851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 3.565,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_029",
+      "category": "formations",
+      "name": "Moraine pierced fin",
+      "height": 10.1757,
+      "model": "assets/planets/glacial/formations/glacial_formations_029.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_029.png",
+      "card": [
+        46.471573,
+        10.825213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 11.499,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. Ice flow fractures the frozen margin and transports angular erratics."
+    },
+    {
+      "id": "glacial_formations_030",
+      "category": "formations",
+      "name": "Moraine summit complex",
+      "height": 37.6501,
+      "model": "assets/planets/glacial/formations/glacial_formations_030.glb",
+      "sprite": "assets/planets/glacial/formations/glacial_formations_030.png",
+      "card": [
+        86.231018,
+        40.053299
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 246,
+        "tolerance": 34,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. Ice flow fractures the frozen margin and transports angular erratics."
+    }
+  ],
+  "normal": "assets/planets/glacial/textures/normal.png",
+  "roughness": "assets/planets/glacial/textures/roughness.png",
+  "albedo": "assets/planets/glacial/textures/albedo.png"
+}

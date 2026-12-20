@@ -1,0 +1,5348 @@
+{
+  "id": "superoceanic",
+  "profile": {
+    "referenceGravity": 1.67,
+    "bar": 2.1,
+    "kelvin": 298,
+    "solvent": "seawater",
+    "environment": "sea",
+    "context": "Rafts offset strong gravity by displacing water and spreading the load laterally. High pressure favours compact volcanic rock on the few exposed summits."
+  },
+  "rules": {
+    "cover": [
+      0.53,
+      1.13,
+      1.52
+    ],
+    "stone": 0.38,
+    "relief": 1.12,
+    "patch": 102,
+    "dominant": "Abyssal parasol tree",
+    "landmark": "Abyssal fracture swarm",
+    "gravity": 1.67,
+    "air": 2.1,
+    "mode": "sea",
+    "growth": "bladder",
+    "fracture": "column",
+    "dip": 0.02,
+    "roughness": 0.4,
+    "transmission": 0.7,
+    "aquatic": true
+  },
+  "atlas": "assets/planets/superoceanic/textures/impostors.png",
+  "assets": [
+    {
+      "id": "superoceanic_flora_001",
+      "category": "flora",
+      "name": "Abyssal starwort",
+      "height": 0.21,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_001.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_001.png",
+      "card": [
+        0.31027,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.55,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.07000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_002",
+      "category": "flora",
+      "name": "Abyssal cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_002.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_002.png",
+      "card": [
+        0.393983,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.77,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "forest",
+          "fen"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.29000000000000004,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_003",
+      "category": "flora",
+      "name": "Abyssal vault tree",
+      "height": 14.2799,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_003.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_003.png",
+      "card": [
+        12.718938,
+        15.191382
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0126,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 6.854,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.16000000000000003,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_004",
+      "category": "flora",
+      "name": "Abyssal ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_004.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_004.png",
+      "card": [
+        0.826203,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.88
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_005",
+      "category": "flora",
+      "name": "Abyssal brush reed",
+      "height": 1.3776,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_005.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_005.png",
+      "card": [
+        1.567096,
+        1.465532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.89,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "specialist",
+        "collision": 0.052,
+        "flex": 0.1307,
+        "biomes": [
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.661,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.41000000000000003,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_006",
+      "category": "flora",
+      "name": "Abyssal scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_006.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_006.png",
+      "card": [
+        1.160136,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.32,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "upland",
+          "tundra"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          252,
+          332
+        ],
+        "wet": [
+          0,
+          0.8
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_007",
+      "category": "flora",
+      "name": "Abyssal fork scrub",
+      "height": 1.764,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_007.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_007.png",
+      "card": [
+        2.698226,
+        1.876596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 310,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.102,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.847,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.71
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_008",
+      "category": "flora",
+      "name": "Abyssal twining runner",
+      "height": 2.226,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_008.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_008.png",
+      "card": [
+        2.316253,
+        2.368085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.72,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0809,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 1.068,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.24,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_009",
+      "category": "flora",
+      "name": "Abyssal gill hood",
+      "height": 0.42,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_009.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_009.png",
+      "card": [
+        1.03843,
+        0.446808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.87,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "forest",
+          "fen"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.39,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_010",
+      "category": "flora",
+      "name": "Abyssal shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_010.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_010.png",
+      "card": [
+        1.674233,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.65,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.17000000000000004,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_011",
+      "category": "flora",
+      "name": "Abyssal antler reef",
+      "height": 1.134,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_011.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_011.png",
+      "card": [
+        1.523347,
+        1.206383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "reef",
+        "humidity": 0.92,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": true,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.1587,
+        "biomes": [
+          "shelf"
+        ],
+        "spacing": 2.4,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.44000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0,
+        "depth": [
+          0.12,
+          1.5
+        ],
+        "exposure": 0.55
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_012",
+      "category": "flora",
+      "name": "Abyssal bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_012.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_012.png",
+      "card": [
+        1.337772,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.98,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": true,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "shelf"
+        ],
+        "spacing": 2.4,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.5,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0,
+        "depth": [
+          0.12,
+          3.8
+        ],
+        "exposure": 0.55
+      },
+      "rationale": "Gas chambers keep the radial colony at the illuminated fluid interface. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_013",
+      "category": "flora",
+      "name": "Abyssal barrel store",
+      "height": 0.93,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_013.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_013.png",
+      "card": [
+        1.633106,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.12,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 310,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.6
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_014",
+      "category": "flora",
+      "name": "Abyssal sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_014.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_014.png",
+      "card": [
+        1.943187,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.27,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 310,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.75
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_015",
+      "category": "flora",
+      "name": "Abyssal lace fern",
+      "height": 0.84,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_015.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_015.png",
+      "card": [
+        1.999993,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.83,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "fen",
+          "forest"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.35,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_016",
+      "category": "flora",
+      "name": "Abyssal fan shrub",
+      "height": 1.9488,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_016.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_016.png",
+      "card": [
+        4.401362,
+        2.073191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "drift",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.0924,
+        "biomes": [
+          "meadow"
+        ],
+        "spacing": 0.935,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.94
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_017",
+      "category": "flora",
+      "name": "Abyssal spore mace",
+      "height": 0.52,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_017.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_017.png",
+      "card": [
+        0.723203,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.52,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.040000000000000036,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_018",
+      "category": "flora",
+      "name": "Abyssal creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_018.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_018.png",
+      "card": [
+        1.846652,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.67,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.19000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_019",
+      "category": "flora",
+      "name": "Abyssal cup trap",
+      "height": 0.79,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_019.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_019.png",
+      "card": [
+        1.527138,
+        0.840426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 310,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.16000000000000003,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_020",
+      "category": "flora",
+      "name": "Abyssal needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_020.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_020.png",
+      "card": [
+        0.234235,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.28,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          252,
+          332
+        ],
+        "wet": [
+          0,
+          0.76
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_021",
+      "category": "flora",
+      "name": "Abyssal pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_021.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_021.png",
+      "card": [
+        1.074541,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "meadow"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.010000000000000009,
+          0.97
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_022",
+      "category": "flora",
+      "name": "Abyssal bead vine",
+      "height": 0.9408,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_022.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_022.png",
+      "card": [
+        0.996151,
+        1.000851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shade",
+        "humidity": 0.76,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1913,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.28,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_023",
+      "category": "flora",
+      "name": "Abyssal plate reef",
+      "height": 0.64,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_023.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_023.png",
+      "card": [
+        3.720646,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.96,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": true,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "shore",
+          "shelf"
+        ],
+        "spacing": 2.4,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.48,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0,
+        "depth": [
+          0.12,
+          1.5
+        ],
+        "exposure": 0.55
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_024",
+      "category": "flora",
+      "name": "Abyssal stilt tree",
+      "height": 5.208,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_024.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_024.png",
+      "card": [
+        3.669188,
+        5.540426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "drift",
+        "humidity": 0.8,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "specialist",
+        "collision": 0,
+        "flex": 0.0346,
+        "biomes": [
+          "shore",
+          "fen"
+        ],
+        "spacing": 2.5,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.32000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_025",
+      "category": "flora",
+      "name": "Abyssal spire conifer",
+      "height": 10.9199,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_025.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_025.png",
+      "card": [
+        6.12483,
+        11.616915
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.45,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0165,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 5.242,
+        "cluster": 1,
+        "kelvin": [
+          252,
+          332
+        ],
+        "wet": [
+          0,
+          0.9299999999999999
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_026",
+      "category": "flora",
+      "name": "Abyssal parasol tree",
+      "height": 7.5599,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_026.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_026.png",
+      "card": [
+        8.649156,
+        8.042447
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "arid",
+        "humidity": 0.3,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 310,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0238,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 3.629,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.78
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_027",
+      "category": "flora",
+      "name": "Abyssal pendant tree",
+      "height": 9.2399,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_027.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_027.png",
+      "card": [
+        7.202538,
+        9.82968
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.81,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0195,
+        "biomes": [
+          "fen"
+        ],
+        "spacing": 4.435,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.33000000000000007,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_028",
+      "category": "flora",
+      "name": "Abyssal screw tree",
+      "height": 6.216,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_028.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_028.png",
+      "card": [
+        5.288239,
+        6.612766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "drift",
+        "humidity": 0.48,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.029,
+        "biomes": [
+          "upland",
+          "meadow"
+        ],
+        "spacing": 2.984,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.96
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_029",
+      "category": "flora",
+      "name": "Abyssal buttress elder",
+      "height": 26.8798,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_029.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_029.png",
+      "card": [
+        29.466656,
+        28.595533
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.74,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.0067,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.26,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_flora_030",
+      "category": "flora",
+      "name": "Abyssal nursery clump",
+      "height": 3.528,
+      "model": "assets/planets/superoceanic/flora/superoceanic_flora_030.glb",
+      "sprite": "assets/planets/superoceanic/flora/superoceanic_flora_030.png",
+      "card": [
+        1.994911,
+        3.753192
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.61,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.051,
+        "biomes": [
+          "meadow",
+          "fen"
+        ],
+        "spacing": 1.693,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.13,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. Rafts offset strong gravity by displacing water and spreading the load laterally. Subdivided branches shorten diffusion distances at the margin."
+    },
+    {
+      "id": "superoceanic_rocks_001",
+      "category": "rocks",
+      "name": "Abyssal coralline pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_001.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_001.png",
+      "card": [
+        0.398676,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated contact during transport rounds loose fragments and sorts them into low clusters. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_002",
+      "category": "rocks",
+      "name": "Abyssal basalt joint block",
+      "height": 1.45,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_002.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_002.png",
+      "card": [
+        3.282157,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_003",
+      "category": "rocks",
+      "name": "Abyssal calcite prism group",
+      "height": 0.67,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_003.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_003.png",
+      "card": [
+        1.094415,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Growth from a supersaturated fluid exposes crystal faces on crowded parallel prisms. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_004",
+      "category": "rocks",
+      "name": "Abyssal tuff rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_004.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_004.png",
+      "card": [
+        1.677558,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_005",
+      "category": "rocks",
+      "name": "Abyssal chalk tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_005.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_005.png",
+      "card": [
+        4.717573,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_006",
+      "category": "rocks",
+      "name": "Abyssal flint split nodule",
+      "height": 0.81,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_006.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_006.png",
+      "card": [
+        2.17924,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_007",
+      "category": "rocks",
+      "name": "Abyssal calcite geode window",
+      "height": 1.1,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_007.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_007.png",
+      "card": [
+        1.844991,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystals grow inwards from the walls of a fluid or vapour filled cavity. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_008",
+      "category": "rocks",
+      "name": "Abyssal gypsum blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_008.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_008.png",
+      "card": [
+        0.739946,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_009",
+      "category": "rocks",
+      "name": "Abyssal basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_009.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_009.png",
+      "card": [
+        6.54037,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_010",
+      "category": "rocks",
+      "name": "Abyssal silica vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_010.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_010.png",
+      "card": [
+        6.92228,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A contrasting infill traces tensile cracks across a fractured exposure. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_011",
+      "category": "rocks",
+      "name": "Abyssal limestone concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_011.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_011.png",
+      "card": [
+        2.166866,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Cement or frost accretion around separate nuclei builds rounded nodules. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_012",
+      "category": "rocks",
+      "name": "Abyssal chalk laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_012.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_012.png",
+      "card": [
+        5.438416,
+        1.914894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_013",
+      "category": "rocks",
+      "name": "Abyssal breccia breccia",
+      "height": 1.03,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_013.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_013.png",
+      "card": [
+        2.34675,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_014",
+      "category": "rocks",
+      "name": "Abyssal hoarfrost spray",
+      "height": 0.33,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_014.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_014.png",
+      "card": [
+        0.442167,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "superoceanic_rocks_015",
+      "category": "rocks",
+      "name": "Abyssal tuff block train",
+      "height": 2.23,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_015.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_015.png",
+      "card": [
+        14.988631,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_016",
+      "category": "rocks",
+      "name": "Abyssal shell flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_016.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_016.png",
+      "card": [
+        3.288864,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_017",
+      "category": "rocks",
+      "name": "Abyssal scoria porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_017.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_017.png",
+      "card": [
+        1.916589,
+        0.765957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 310,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_018",
+      "category": "rocks",
+      "name": "Abyssal calcite radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_018.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_018.png",
+      "card": [
+        0.511044,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Competing plates nucleate at a shared centre and diverge as they grow. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_019",
+      "category": "rocks",
+      "name": "Abyssal basalt fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_019.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_019.png",
+      "card": [
+        3.581927,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_020",
+      "category": "rocks",
+      "name": "Abyssal chert banded lens",
+      "height": 0.89,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_020.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_020.png",
+      "card": [
+        1.97074,
+        0.946809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_021",
+      "category": "rocks",
+      "name": "Abyssal limestone rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_021.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_021.png",
+      "card": [
+        6.156547,
+        2.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_022",
+      "category": "rocks",
+      "name": "Abyssal stepped ice",
+      "height": 0.48,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_022.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_022.png",
+      "card": [
+        0.624055,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "superoceanic_rocks_023",
+      "category": "rocks",
+      "name": "Abyssal carbonate mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_023.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_023.png",
+      "card": [
+        5.559142,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_024",
+      "category": "rocks",
+      "name": "Abyssal silica sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_024.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_024.png",
+      "card": [
+        1.215702,
+        0.734043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 310,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Material condensing near an outlet accumulates in successive bulbous coats. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_025",
+      "category": "rocks",
+      "name": "Abyssal ice twins",
+      "height": 0.91,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_025.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_025.png",
+      "card": [
+        0.922906,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "superoceanic_rocks_026",
+      "category": "rocks",
+      "name": "Abyssal chalk striated boss",
+      "height": 1.28,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_026.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_026.png",
+      "card": [
+        2.776373,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_027",
+      "category": "rocks",
+      "name": "Abyssal limestone scree cone",
+      "height": 1.36,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_027.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_027.png",
+      "card": [
+        6.981109,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_028",
+      "category": "rocks",
+      "name": "Abyssal basalt intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_028.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_028.png",
+      "card": [
+        19.147905,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_rocks_029",
+      "category": "rocks",
+      "name": "Abyssal rime aggregate",
+      "height": 0.23,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_029.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_029.png",
+      "card": [
+        0.578679,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "superoceanic_rocks_030",
+      "category": "rocks",
+      "name": "Abyssal basalt shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/superoceanic/rocks/superoceanic_rocks_030.glb",
+      "sprite": "assets/planets/superoceanic/rocks/superoceanic_rocks_030.png",
+      "card": [
+        1.098988,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_001",
+      "category": "formations",
+      "name": "Abyssal arch",
+      "height": 10.6103,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_001.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_001.png",
+      "card": [
+        26.620832,
+        11.287553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 11.99,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_002",
+      "category": "formations",
+      "name": "Abyssal rim crater",
+      "height": 2.1221,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_002.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_002.png",
+      "card": [
+        16.864281,
+        2.257553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.398,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_003",
+      "category": "formations",
+      "name": "Abyssal needle",
+      "height": 20.3365,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_003.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_003.png",
+      "card": [
+        25.702444,
+        21.634575
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2907,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_004",
+      "category": "formations",
+      "name": "Abyssal tiered basin",
+      "height": 3.6252,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_004.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_004.png",
+      "card": [
+        27.186262,
+        3.856596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 4.096,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Successive episodes of filling and retreat mark nested levels on a basin wall. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_005",
+      "category": "formations",
+      "name": "Abyssal slot canyon",
+      "height": 8.6651,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_005.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_005.png",
+      "card": [
+        38.738194,
+        9.218191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 9.792,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_006",
+      "category": "formations",
+      "name": "Abyssal rim vent",
+      "height": 1.8568,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_006.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_006.png",
+      "card": [
+        3.809897,
+        1.975319
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 310,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.098,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_007",
+      "category": "formations",
+      "name": "Abyssal joint cave",
+      "height": 5.8357,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_007.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_007.png",
+      "card": [
+        17.382326,
+        6.208191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 6.594,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_008",
+      "category": "formations",
+      "name": "Abyssal pressure ridge",
+      "height": 2.8294,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_008.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_008.png",
+      "card": [
+        9.568208,
+        3.01
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.14,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 3.197,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "superoceanic_formations_009",
+      "category": "formations",
+      "name": "Abyssal collapse sinkhole",
+      "height": 4.2441,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_009.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_009.png",
+      "card": [
+        20.695244,
+        4.515
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 4.796,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_010",
+      "category": "formations",
+      "name": "Abyssal fracture swarm",
+      "height": 1.0964,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_010.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_010.png",
+      "card": [
+        5.220339,
+        1.166383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 3.1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.239,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_011",
+      "category": "formations",
+      "name": "Abyssal hoodoo",
+      "height": 7.4272,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_011.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_011.png",
+      "card": [
+        15.628237,
+        7.901277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 8.393,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_012",
+      "category": "formations",
+      "name": "Abyssal lobate tongue",
+      "height": 1.6269,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_012.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_012.png",
+      "card": [
+        8.174085,
+        1.730745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.838,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_013",
+      "category": "formations",
+      "name": "Abyssal fan apron",
+      "height": 0.725,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_013.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_013.png",
+      "card": [
+        5.872091,
+        0.771277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.819,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_014",
+      "category": "formations",
+      "name": "Abyssal nested caldera",
+      "height": 15.9155,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_014.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_014.png",
+      "card": [
+        103.092613,
+        16.931383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 310,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_015",
+      "category": "formations",
+      "name": "Abyssal mesa",
+      "height": 12.3787,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_015.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_015.png",
+      "card": [
+        51.166489,
+        13.16883
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_016",
+      "category": "formations",
+      "name": "Abyssal sawtooth divide",
+      "height": 18.5681,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_016.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_016.png",
+      "card": [
+        75.33075,
+        19.753298
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Offset joint sets leave pointed summits along a narrow drainage divide. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_017",
+      "category": "formations",
+      "name": "Abyssal sastrugi",
+      "height": 0.2034,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_017.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_017.png",
+      "card": [
+        7.470042,
+        0.216383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.23,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "superoceanic_formations_018",
+      "category": "formations",
+      "name": "Abyssal terrace flight",
+      "height": 3.1831,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_018.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_018.png",
+      "card": [
+        19.296734,
+        3.386276
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 3.597,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated changes of base level cut a staircase of exposed benches. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_019",
+      "category": "formations",
+      "name": "Abyssal hollow cone",
+      "height": 6.8967,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_019.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_019.png",
+      "card": [
+        25.188183,
+        7.336915
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 310,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 7.793,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_020",
+      "category": "formations",
+      "name": "Abyssal sinuous channel",
+      "height": 2.5642,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_020.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_020.png",
+      "card": [
+        27.582829,
+        2.727873
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 2.898,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Flow focused into a shallow trough leaves two curving lateral levees. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_021",
+      "category": "formations",
+      "name": "Abyssal slump blocks",
+      "height": 5.2168,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_021.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_021.png",
+      "card": [
+        26.256525,
+        5.549788
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.895,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_022",
+      "category": "formations",
+      "name": "Abyssal buttress wall",
+      "height": 10.2567,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_022.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_022.png",
+      "card": [
+        46.365402,
+        10.911383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 11.59,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_023",
+      "category": "formations",
+      "name": "Abyssal dome field",
+      "height": 4.5978,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_023.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_023.png",
+      "card": [
+        27.484989,
+        4.891276
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.196,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_024",
+      "category": "formations",
+      "name": "Abyssal radial ejecta",
+      "height": 0.9726,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_024.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_024.png",
+      "card": [
+        8.977712,
+        1.034681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.099,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_025",
+      "category": "formations",
+      "name": "Abyssal cleft tower",
+      "height": 14.5892,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_025.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_025.png",
+      "card": [
+        17.496191,
+        15.520426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2758,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_026",
+      "category": "formations",
+      "name": "Abyssal scalloped scarp",
+      "height": 5.7473,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_026.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_026.png",
+      "card": [
+        34.082115,
+        6.114149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 298,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 6.494,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_027",
+      "category": "formations",
+      "name": "Abyssal frost polygons",
+      "height": 0.4244,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_027.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_027.png",
+      "card": [
+        20.693836,
+        0.451489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.48,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "superoceanic_formations_028",
+      "category": "formations",
+      "name": "Abyssal talus chute",
+      "height": 2.741,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_028.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_028.png",
+      "card": [
+        11.995667,
+        2.915958
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.097,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_029",
+      "category": "formations",
+      "name": "Abyssal pierced fin",
+      "height": 8.8419,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_029.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_029.png",
+      "card": [
+        38.677479,
+        9.406277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 9.991,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. High pressure favours compact volcanic rock on the few exposed summits."
+    },
+    {
+      "id": "superoceanic_formations_030",
+      "category": "formations",
+      "name": "Abyssal summit complex",
+      "height": 32.7152,
+      "model": "assets/planets/superoceanic/formations/superoceanic_formations_030.glb",
+      "sprite": "assets/planets/superoceanic/formations/superoceanic_formations_030.png",
+      "card": [
+        74.051918,
+        34.803402
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 286,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. High pressure favours compact volcanic rock on the few exposed summits."
+    }
+  ],
+  "normal": "assets/planets/superoceanic/textures/normal.png",
+  "roughness": "assets/planets/superoceanic/textures/roughness.png",
+  "albedo": "assets/planets/superoceanic/textures/albedo.png"
+}

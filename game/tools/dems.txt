@@ -1,0 +1,5 @@
+gmt.txt https://oceania.generic-mapping-tools.org/gmt_data_server.txt
+gmt2.txt https://oceania.generic-mapping-tools.org/server/
+gmt3.txt https://oceania.generic-mapping-tools.org/server/mars/
+meg016.html https://pds-geosciences.wustl.edu/mgs/mgs-m-mola-5-megdr-l3-v1/mgsl_300x/meg016/
+mars_topo.jpg https://planetarymaps.usgs.gov/mosaic/Mars_MGS_MOLA_DEM_mola_128ppdE_clon_0.jpg

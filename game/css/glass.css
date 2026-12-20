@@ -1,0 +1,356 @@
+/* Ceti • transparent lenses over the planetarium and the simulation */
+:root{
+ --ice:#a6eaff;--dim:#b3c4d6;--edge:#dbedff29;--text:#f4f9ff;
+ --small:15px;--radius:18px;--panel:24px;
+ --glass:rgba(11,21,36,.67);--blur:blur(11px) saturate(128%);
+ font-family:Manrope,system-ui,sans-serif;font-weight:550;
+}
+:where(button,summary,.glass-select,#communities a){
+ --glass-bezel:8;--glass-depth:14;--glass-gap:5;--glass-ior:1.51;
+ --glass-blur:.55;--glass-saturate:1.32;--glass-bright:1.08;
+ --glass-shine:.46;--glass-light:-33;--glass-side:.18;--glass-back:.61;
+ --glass-rim:1.12;--glass-glow:.055;--glass-shade:.12;
+ --dye:rgba(122,161,205,.105);--reflection:rgba(213,239,255,.105);
+ --focus:#b2efff;
+}
+/* Layer order: sampled scene, pigment, reflected skylight, specular rim, ink. */
+body :is(button,summary,.glass-select,#communities a){
+ border-radius:var(--small);border:0;
+ background:var(--dye);
+ color:var(--ink,#f3f8ff);
+ font-weight:620;
+ box-shadow:inset 0 0 0 1px #dcefff21,inset 0 -2px 6px #9dd5ff0d,0 3px 8px #0002;
+ text-shadow:0 1px 3px #00132b7a;
+ transition:color .18s,box-shadow .22s;
+}
+body :is(button,summary,.glass-select,#communities a).lg-host{
+ background:transparent!important;
+}
+.lg-button>.lg-pane>.lg-tint{
+ background:
+  radial-gradient(ellipse 66% 80% at 92% 119%,var(--reflection),transparent 82%),
+  linear-gradient(161deg,var(--reflection),#fff0 50%),
+  linear-gradient(180deg,#ffffff0b,#fff0 50%,#01081812 72%,#ffffff08),
+  var(--dye)!important;
+ transition:background-color .22s;
+ box-shadow:inset 0 1px 4px #f4fcff12,inset 0 -1px 2px #c5eaff13;
+}
+.lg-tint::before{
+ content:"";position:absolute;inset:0;border-radius:inherit;opacity:0;
+ background:radial-gradient(ellipse 95px 66px at var(--beam-x,50%) var(--beam-y,0),#eeffff35,#bfe2ff00);
+ transition:opacity .28s ease-out;
+}
+.lg-button .lg-glow{
+ background:radial-gradient(ellipse 125px 84px at var(--lg-x,50%) var(--lg-y,50%),#fff6,#d5faff0d);
+}
+.lg-view>.lens-sample{position:absolute!important;width:auto!important;height:auto!important;max-width:none;pointer-events:none}
+.lg-view:has(.lens-sample){backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+#info-chip,.preview,.glass-select,#geo-open{min-width:0}
+body :is(.square,#ia,#ix,#pb,.more,#grip,#sh [data-ic=x],#backHome,#toHome,.headKeys button,
+ #sr button,#utilities button,#actions button,#map-bar button,.tabs button){border-radius:100px}
+body :is(.on,.primary,[aria-expanded=true]:not(.section-toggle),[aria-current=true],[data-a=create],[data-a=vsurf],#pb){
+ --dye:rgba(33,155,216,.27);--reflection:rgba(141,236,255,.21);
+ --ink:#c5f6ff;--glass-shine:.68;
+ box-shadow:inset 0 0 0 1px #8dedff59,inset 0 -3px 9px #57ceff21,0 3px 14px #037aa522;
+}
+body :is(.d,[data-a=smash],[data-a=rem],[data-a=nova]){
+ --dye:#e5546026;--ink:#ffb6ab;--reflection:#ffb09326;--focus:#ffb2a1;
+}
+body :is(button,summary,.glass-select,#communities a):focus-visible,
+.glass-select:focus-within{outline:2px solid var(--focus);outline-offset:-3px}
+@media(hover:hover){
+ .lg-button:hover:not(:disabled)>.lg-pane>.lg-tint::before{opacity:1}
+ body :is(button,summary,.glass-select,#communities a):hover:not(:disabled){
+  box-shadow:inset 0 0 0 1px #dffbff55,inset 0 1px 7px #cdeeff21,0 5px 16px #01081745;
+  color:#fff;
+ }
+}
+/* Leave hit targets fixed in tightly packed controls during the spring response. */
+body .lg-button:not(#startOrbit,[data-panel],#backHome,#communities a){
+ scale:1!important;translate:none!important;
+}
+body .lg-button>.lg-pane{transition:scale .32s cubic-bezier(.22,1.9,.4,1)}
+body .lg-button:active:not(:disabled)>.lg-pane{scale:.95;transition-duration:.095s}
+body .lg-button:disabled{opacity:.47;cursor:default}
+body .lg-button:disabled .lg-pane{filter:saturate(.38)}
+/* Detached groups bring the unblurred scene right to each lens. */
+body:not(.flat) :is(#sr,#utilities,#actions,#map-zoom){
+ background:none!important;box-shadow:none;border-color:transparent;
+ -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+}
+:is(#sr,#utilities,#actions,#map-bar,#map-zoom,#tb) button,
+#info-chip,#toHome,#surface-hud .gl:is(button,summary){
+ --dye:rgba(12,27,46,.57);--reflection:#c6e8ff2b;
+ --glass-bezel:10;--glass-depth:17;--glass-shine:.59;--glass-glow:.075;
+}
+#actions [data-a=create],#tb #pb,#sr .on,#actions .on,#utilities .on,
+#map-bar [aria-expanded=true],#sr [aria-expanded=true]{
+ --dye:rgba(11,99,145,.66);--reflection:#82eaff42;--ink:#e0faff;
+}
+#sr #mbt{padding-inline:17px 14px}
+#actions button{padding-inline:16px}
+#actions .b:last-child,#pb,#mbt .i{color:var(--ink,#e4f2ff)}
+#info-chip{border-radius:100px;padding-left:7px;--glass-bezel:13}
+#info-chip .nm,#identity .nm{font-weight:680;letter-spacing:-.03em}
+#info-chip .cl{color:#cedce9}
+body:not(.flat) :is(#tb,#map-bar){
+ background:linear-gradient(125deg,#516c8b38,transparent 58%,#6388ae18),#091525ab;
+ backdrop-filter:none;-webkit-backdrop-filter:none;
+}
+#tb,#map-bar,#ts,#delete-toast{border-radius:60px}
+#tb{padding-inline:8px;gap:7px}
+.time-rate{margin-inline:4px}
+#time-value,#utc,.steps output,.slider output,#photo-value{font-family:Plex,monospace}
+#time-value{font-size:12px}
+#tb #pb.on{--dye:#bc50237a;--reflection:#ffae6c36;--ink:#ffdfb6}
+body:not(.flat) :is(#tools,#settings,#menu,#finder,#info,#map-info,#layers,#cruise,#primaries,#satellites,#ring-coordinates),
+#geo-site,#atlas-about{
+ background:radial-gradient(ellipse 110% 240px at 0 0,#9ecbff1d,transparent 95%),
+  linear-gradient(152deg,#182637a1,transparent 48%,#56749212),var(--glass);
+ border-color:#e7f8ff50 #d5ecff21 #c4eeff2e #e2fbff35;
+ box-shadow:inset 0 1px 0 #e7f7ff14,inset 0 -1px 6px #cae7ff0a,0 14px 40px #0005;
+ border-radius:var(--panel);
+}
+#tools,#info,#settings,#map-info{padding-block:13px}
+#sh b,#map-title,#map-name{font-size:17px;font-weight:730;letter-spacing:-.02em}
+#tsc summary,#tsc .section-toggle{padding-inline:15px;color:#d4e5f5;--dye:#bedfff0c}
+#tsc .section-toggle[aria-expanded=true],#tsc details[open] summary{color:var(--ice)}
+#tsc :is(details,.tool-section){padding-top:0;border-top:none}
+#tsc .tool-section{margin-top:14px}
+#pal button{flex-direction:column;gap:4px;font-size:12px}
+#pal button::before{content:"";width:16px;height:4px;border-radius:3px;background:var(--el);box-shadow:0 0 7px var(--el),0 0 0 1px #ffffff38}
+#primaries .tile,#moons .tile{padding:1px}
+.tile .preview{border-radius:18px;overflow:hidden;--glass-bezel:12}
+.tile .more{top:3px;right:3px;width:36px;height:36px;--dye:#0d1d30a3}
+.tile .more .i{background:none}
+#ancestor{margin:8px 8px 0;width:calc(100% - 16px)}
+#settings .grp{padding:0 2px 3px}
+#settings #mix{padding-inline:0;border-bottom:1px solid var(--edge)}
+#mix output{font-family:Plex,monospace}
+.glass-switch{flex:none;--glass-accent:#2185b4;--glass-track:#8cafcd45;--glass-drop-grow:.23}
+.glass-switch.lg-switch{width:53px;height:26px;box-shadow:0 0 0 1px #e6f4ff33}
+.glass-switch.lg-switch input{width:100%;height:100%;margin:0;position:absolute;opacity:0}
+.glass-switch:has(input:disabled){opacity:.42}
+#launch .glass-switch{--glass-accent:#e07137}
+.glass-select{display:block;max-width:72%;position:relative}
+.r>.glass-select{max-width:100%;width:100%}
+.glass-select select.b{background:none!important;border:none;max-width:100%;width:100%;outline:none}
+.glass-select:has(:disabled){opacity:.58}
+input[type=range]::-webkit-slider-thumb{
+ width:18px;height:18px;margin-top:-7.5px;border:1px solid #edfcff9c;
+ box-shadow:inset 1px 2px 3px #fff9,inset -2px -3px 5px #24628b55,0 1px 6px #020e1d99;
+}
+#stick i{background:radial-gradient(ellipse at 30% 10%,#ffffff69,transparent 55%),#97ddff52;box-shadow:inset 0 0 7px #e4faff66,0 4px 10px #0005}
+@media(max-width:899px){
+ #actions button{padding:0}
+ #info-chip{padding-inline:6px 12px}
+ #tb{gap:5px}
+}
+@media(max-width:620px){
+ #sr #mbt{padding:0}
+ #tools,#info{padding-block:10px}
+ #tsc summary,#tsc .section-toggle{padding-inline:12px}
+ #map-title{font-size:14px}
+ #settings{padding-inline:10px}
+ #render-mode,#render-tier{width:115px}
+ #actions .b{gap:0}
+}
+
+/* Observatory: ice over the star field with one sunlit amber lens. */
+#launch{--sun:#ff9b60;--silver:#d1dfed}
+#launch .headKeys{margin:0;gap:12px;filter:none}
+#launch .headKeys::before{display:none}
+#launch .headKeys button{
+ --dye:#0c1c3278;--reflection:#dceeff33;--glass-bezel:11;--glass-depth:19;
+ --glass-shine:.71;--glass-rainbow:.5;
+}
+#launch .headKeys button svg{width:21px;height:21px}
+#launch .symbol{width:51px;height:auto}
+#launch .edition{gap:12px;color:#ebf4ff;letter-spacing:.13em}
+#launch .edition::before{height:2px;box-shadow:0 0 10px #ff94678a}
+#launch .clock i{box-shadow:0 0 9px #ff975aab}
+#launch h1{filter:drop-shadow(0 3px 14px #83bbff22)}
+#launch .sandbox{color:#dbeaff}
+#launch .actions{display:grid;gap:clamp(9px,1.42dvh,17px);margin-top:clamp(24px,4.7dvh,62px)}
+#launch .actions button,#launch #communities a,#launch #backHome,#reloadApp{
+ border:0;border-radius:100px;margin:0;
+ --dye:rgba(48,81,121,.22);--reflection:rgba(210,238,255,.2);
+ --glass-bezel:13;--glass-depth:24;--glass-gap:8;--glass-profile:soft;
+ --glass-shine:.72;--glass-light:-36;--glass-side:.14;--glass-back:.75;
+ --glass-rim:1.28;--glass-glow:.105;--glass-blur:.72;--glass-rainbow:.7;
+ --glass-bright:1.22;
+ box-shadow:inset 0 0 0 1px #e4faff29,inset 0 -2px 6px #b1dbff12,0 6px 19px #01081759;
+ font-weight:650;letter-spacing:.005em;
+}
+#launch .actions button{padding-inline:7.6%;gap:16px}
+#launch .actions button[data-panel]::after{border-color:#e6f4ffac}
+#launch .actions button[data-panel] svg{color:#d9ecff}
+#launch #startOrbit{
+ clip-path:none;--glass-bezel:15;--glass-shine:.98;--glass-glow:.17;
+ --glass-rim:1.55;--glass-rainbow:.65;--dye:rgba(219,85,12,.54);--reflection:#ffd39580;
+ color:#fff9ee;--focus:#ffe4ce;font-weight:790;
+ text-shadow:0 1px 5px #782705a3;
+ box-shadow:inset 0 0 0 1px #ffe3b481,inset 0 -3px 12px #ff994363,0 6px 23px #d84d1126,0 3px 8px #0005;
+}
+#launch #startOrbit .lg-tint{
+ background:radial-gradient(ellipse at 9% -12%,#ffd294bc,transparent 58%),
+  radial-gradient(ellipse at 88% 110%,#ffb762a8,transparent 57%),
+  linear-gradient(176deg,#ff9b517d,#ff691425 54%,#ed46075c),var(--dye)!important;
+}
+#launch #startOrbit:focus-visible{outline-color:#fff1cf}
+#launch #backHome{padding:0 18px;font-size:15px;gap:10px;color:#eff8ff}
+#launch #communities a{height:76px}
+#launch #communities a:hover,#launch .actions button[data-panel]:hover{color:white}
+#launch #mix input{--ice:#ffac7f}
+#launch #mix output{color:#ffc19e}
+#launch .caption svg{width:36px;height:36px}
+#launch #fsNote{background:#0b1425de;border:1px solid var(--edge);border-radius:16px;backdrop-filter:blur(16px)}
+#reloadApp{margin:24px auto}
+#departure .track{height:4px;border-radius:10px;overflow:hidden}
+#loadFill{background:linear-gradient(90deg,#ff7c40,#ffce9c);border-radius:inherit}
+@media(min-aspect-ratio:1/1){
+ #observatory:after{background:linear-gradient(90deg,#04091966,transparent 58%),linear-gradient(0deg,#02050bc9,transparent 20%,transparent 84%,#02050b44)}
+}
+@media(max-aspect-ratio:1/1){
+ #observatory:after{background:linear-gradient(0deg,#02060d9c 4%,#0307104d 49%,transparent 78%,#02050b85)}
+ #launch .stage{--width:min(82vw,39dvh,390px);bottom:max(11dvh,calc(70px + env(safe-area-inset-bottom)))}
+ #launch .actions{margin-top:3.2dvh;gap:1.28dvh}
+ #launch .symbol{width:42px}
+ #launch .headKeys{gap:7px}
+ #launch .headKeys button{width:42px;height:42px}
+ #launch .caption svg{width:27px;height:27px}
+}
+@media(max-width:930px){
+ #launch .actions button,#launch #startOrbit{gap:12px;padding-inline:7%;font-size:16px}
+}
+@media(max-height:680px){
+ #launch .actions{margin-top:3dvh;gap:1.2dvh}
+ #launch .stage{--row:clamp(40px,7.4dvh,49px)}
+}
+@media(max-height:550px) and (orientation:landscape){
+ #launch .stage{top:50%;--width:min(42vw,242px);--row:clamp(38px,10.8dvh,47px)}
+ #launch .foot,#launch .identity{display:none}
+ #launch .deck{left:auto}
+ #launch .actions{margin-top:3.4dvh;gap:1.45dvh}
+ #launch .edition{font-size:11px}
+ #launch #startOrbit{font-size:15px}
+ #launch h2{margin-block:10px}
+ #launch #mix label{margin-top:0;gap:0}
+}
+@media(max-height:350px) and (orientation:landscape){
+ #launch .stage{top:155px;--width:min(42vw,214px)}
+ #launch .edition{display:none}
+ #launch #startOrbit{gap:8px;font-size:14px}
+}
+@media(max-width:359px){
+ #launch .identity span{margin-left:4px;padding-left:7px;font-size:9px}
+ #launch .headKeys{gap:5px}
+ #launch .caption strong{font-size:10px}
+ #launch .caption small{font-size:10px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .actions button{animation:riseLens .44s cubic-bezier(.21,.76,.32,1) backwards}
+ .actions button:nth-child(2){animation-delay:45ms}
+ .actions button:nth-child(3){animation-delay:90ms}
+ .actions button:nth-child(4){animation-delay:135ms}
+ #launch #startOrbit .lg-pane::after{
+  content:"";position:absolute;inset:0;border-radius:90px;pointer-events:none;
+  background:linear-gradient(112deg,transparent 38%,#fff5 50%,transparent 62%) 120% 0/260% 100% no-repeat;
+  animation:solarGlint 1.15s .42s ease-in-out both;
+ }
+}
+@keyframes riseLens{from{opacity:0;transform:translateY(9px) scale(.99)}to{opacity:1;transform:none}}
+@keyframes solarGlint{from{background-position:110% 0}to{background-position:-10% 0}}
+@media(prefers-reduced-motion:reduce){
+ .lg-button,.lg-button *{animation:none!important;transition:none!important}
+ .lg-button:active .lg-pane{scale:1!important}
+}
+body.flat :is(button,summary,#communities a,.glass-select):not(.lg-host){
+ background:linear-gradient(var(--dye),var(--dye)),#122031!important;
+}
+body.flat #launch #startOrbit{background:#b94a16!important}
+@media(prefers-reduced-transparency:reduce){
+ body :is(.gl,button,summary,#communities a,.glass-select){background:#152538!important;backdrop-filter:none!important}
+ body #launch #startOrbit{background:#b94a16!important}
+ body :is(.on,.primary,[aria-expanded=true]){background:#16536c!important}
+}
+
+/* A portrait frame can stay on screen during rotation while the worker
+   computes the next landscape. Keep circular orbits circular in between. */
+#observatory canvas{object-fit:cover}
+body:not(.flat) :is(button,summary).gl{-webkit-backdrop-filter:none;backdrop-filter:none}
+body button#info-chip{border-radius:100px}
+#tb #pb.on{color:var(--ink)}
+#launch #startOrbit{margin-bottom:clamp(1px,.6dvh,7px)}
+#launch #startOrbit .lg-glow{background:radial-gradient(ellipse at var(--lg-x,50%) var(--lg-y,50%),#fff9,#ffe5b211 66%)}
+body .glass-switch:not(.lg-host) input{opacity:1;transition:none}
+body .glass-select:not(.lg-host){background-color:#1a293b}
+body #geo-site,body #atlas-about{background-color:#0a1422ee;backdrop-filter:blur(16px)}
+body #geo-site button{display:inline-flex}
+#geo-site h3,#atlas-about h3{margin-top:4px}
+#geo-site button:first-of-type{--dye:#1885bf66;--reflection:#88eeff38}
+@media(max-width:355px){
+ #sr,#utilities{gap:4px;padding-inline:0}
+ #info-chip .cl{font-size:10px}
+ #info-chip>i{display:none}
+ #sr .b,#utilities .b{max-width:42px}
+ #actions{gap:4px}
+ .r .b,.tabs .b{font-size:12px}
+ #pal{gap:5px}
+ #tools .r .b{gap:4px}
+ #sh{gap:5px}
+}
+@media(max-width:1090px) and (min-width:900px){
+ #actions .b{padding-inline:9px;font-size:13px}
+ #tb{width:37vw}
+ .time-rate label{display:none}
+}
+@media(max-width:740px) and (max-height:500px){
+ #actions{gap:4px}
+ #launch .stage:has(#subView:not([hidden])){top:max(50%,153px)}
+ #launch .stage:has(#subView:not([hidden])) #backHome{min-height:40px}
+ #subView #mix label{font-size:14px}
+}
+
+/* Flight controls. Keep the corner panels inside the usable screen.
+   The left thumb zone ends above time controls. Its whole area is visible. */
+.surface #geo-open span{white-space:pre-line;font-variant-numeric:tabular-nums;line-height:1.45}
+.surface #cruise .readouts{min-width:0}
+.surface #nav-alt{position:static}
+.surface #nav-speed{font-size:clamp(11px,2.4vw,14px)}
+.surface #stick-zone{width:min(170px,calc(46vw - var(--left)),max(78px,calc(var(--room) - 62px)))}
+.surface #stick{width:100%}
+.surface #ring-observer>summary{text-transform:none;letter-spacing:.01em;font-size:13px}
+.surface #ring-observer[open]{z-index:var(--popup)}
+.surface #ring-coordinates{max-width:calc(100vw - var(--left) - var(--right))}
+.surface #surface-hud:has(#ring-observer[open]){z-index:calc(var(--popup) - 1)}
+@media(max-height:500px) and (orientation:landscape){
+ .surface{--flight-space:calc(100vw - var(--left) - var(--right))}
+ .surface #surface-hud{right:var(--right);flex-wrap:nowrap}
+ .surface #tb{left:var(--left);width:min(310px,calc(var(--flight-space)*.42));transform:none;height:56px;padding-block:5px}
+ .surface #cruise{
+   bottom:var(--bottom);width:min(275px,calc(var(--flight-space)*.54));padding:6px 9px;
+   grid-template-columns:minmax(0,1fr) 94px;gap:0 6px;
+ }
+ .surface #cruise .readouts{grid-row:1;grid-column:1;line-height:1.35;min-height:44px}
+ .surface #nav-speed{font-size:clamp(10px,1.9vw,13px)}
+ .surface #cruise #geo-open{grid-column:2;grid-row:1;font-size:11px!important}
+ .surface #nav-rate{grid-row:2;grid-column:1/-1}
+ .surface #ring-coordinates{position:fixed;left:var(--left);top:calc(var(--below) + 44px);
+   width:min(300px,var(--flight-space));max-height:calc(100dvh - var(--below) - 56px - var(--bottom))}
+ .surface #stick-zone{width:clamp(70px,calc(var(--room) - 58px),138px)}
+ .surface #cruise #nav-rate{margin-bottom:-4px}
+}
+@media(max-width:500px) and (orientation:landscape){
+ .surface #cruise{display:flex;flex-direction:column}
+ .surface #cruise #geo-open{display:flex}
+}
+@media(max-width:360px){
+ .surface #ring-observer>summary{font-size:11px;padding-inline:5px}
+ .surface #cruise{width:calc(54vw - var(--right))}
+ .surface #nav-speed{font-size:10px}
+}
+/* A wide viewport has room alongside the centered time controls. */
+@media(min-width:960px) and (min-height:501px) and (orientation:landscape){
+ .surface #cruise{bottom:var(--bottom);width:min(254px,calc(30vw - var(--right) - 8px))}
+}

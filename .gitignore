@@ -1,0 +1,5 @@
+/android/out/
+__pycache__/
+*.apk
+*.keystore
+*.p12

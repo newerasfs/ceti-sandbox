@@ -1,0 +1,5334 @@
+{
+  "id": "desert",
+  "profile": {
+    "referenceGravity": 0.73,
+    "bar": 0.42,
+    "kelvin": 323,
+    "solvent": "groundwater",
+    "environment": "dry",
+    "context": "Rare groundwater pockets reward storage tissue and narrow waxy collectors. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+  },
+  "rules": {
+    "cover": [
+      0.37,
+      0.54,
+      0.21
+    ],
+    "stone": 1.04,
+    "relief": 1.37,
+    "patch": 92,
+    "dominant": "Dune spire conifer",
+    "landmark": "Dune fracture swarm",
+    "gravity": 0.73,
+    "air": 0.42,
+    "mode": "dry",
+    "growth": "rosette",
+    "fracture": "fluted",
+    "dip": 0.13,
+    "roughness": 0.86,
+    "transmission": 0.27,
+    "aquatic": false
+  },
+  "atlas": "assets/planets/desert/textures/impostors.png",
+  "assets": [
+    {
+      "id": "desert_flora_001",
+      "category": "flora",
+      "name": "Dune starwort",
+      "height": 0.21,
+      "model": "assets/planets/desert/flora/desert_flora_001.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_001.png",
+      "card": [
+        0.385407,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.275,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          255.8,
+          390.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_002",
+      "category": "flora",
+      "name": "Dune cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/desert/flora/desert_flora_002.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_002.png",
+      "card": [
+        0.307436,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.385,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          255.8,
+          390.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_003",
+      "category": "flora",
+      "name": "Dune vault tree",
+      "height": 10.406,
+      "model": "assets/planets/desert/flora/desert_flora_003.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_003.png",
+      "card": [
+        6.191837,
+        11.070213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.32,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0173,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 4.995,
+        "cluster": 1,
+        "kelvin": [
+          255.8,
+          390.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_004",
+      "category": "flora",
+      "name": "Dune ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/desert/flora/desert_flora_004.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_004.png",
+      "card": [
+        0.942732,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.2,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          255.8,
+          390.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_005",
+      "category": "flora",
+      "name": "Dune brush reed",
+      "height": 1.0039,
+      "model": "assets/planets/desert/flora/desert_flora_005.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_005.png",
+      "card": [
+        1.443729,
+        1.067979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.445,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1793,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.482,
+        "cluster": 3,
+        "kelvin": [
+          255.8,
+          390.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_006",
+      "category": "flora",
+      "name": "Dune scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/desert/flora/desert_flora_006.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_006.png",
+      "card": [
+        0.87534,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.16,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          243.8,
+          378.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_007",
+      "category": "flora",
+      "name": "Dune fork scrub",
+      "height": 1.2854,
+      "model": "assets/planets/desert/flora/desert_flora_007.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_007.png",
+      "card": [
+        1.564913,
+        1.367447
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.115,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 335,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.14,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.617,
+        "cluster": 3,
+        "kelvin": [
+          267.8,
+          402.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_008",
+      "category": "flora",
+      "name": "Dune twining runner",
+      "height": 1.6221,
+      "model": "assets/planets/desert/flora/desert_flora_008.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_008.png",
+      "card": [
+        1.971217,
+        1.725638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.36,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.111,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.779,
+        "cluster": 3,
+        "kelvin": [
+          255.8,
+          390.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_009",
+      "category": "flora",
+      "name": "Dune gill hood",
+      "height": 0.42,
+      "model": "assets/planets/desert/flora/desert_flora_009.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_009.png",
+      "card": [
+        1.165272,
+        0.446808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.435,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          255.8,
+          390.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_010",
+      "category": "flora",
+      "name": "Dune shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/desert/flora/desert_flora_010.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_010.png",
+      "card": [
+        2.619268,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.325,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          255.8,
+          390.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_011",
+      "category": "flora",
+      "name": "Dune antler reef",
+      "height": 0.8264,
+      "model": "assets/planets/desert/flora/desert_flora_011.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_011.png",
+      "card": [
+        1.168919,
+        0.879149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "reef",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2178,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.397,
+        "cluster": 7,
+        "kelvin": [
+          255.8,
+          390.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_012",
+      "category": "flora",
+      "name": "Dune bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/desert/flora/desert_flora_012.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_012.png",
+      "card": [
+        1.808385,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.235,
+        "cluster": 7,
+        "kelvin": [
+          255.8,
+          390.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "This buoyant dispersal form is reconstructed at a former or hypothetical fluid interface. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_013",
+      "category": "flora",
+      "name": "Dune barrel store",
+      "height": 0.93,
+      "model": "assets/planets/desert/flora/desert_flora_013.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_013.png",
+      "card": [
+        1.875957,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.06,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 335,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          267.8,
+          402.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_014",
+      "category": "flora",
+      "name": "Dune sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/desert/flora/desert_flora_014.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_014.png",
+      "card": [
+        2.048721,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.135,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 335,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          267.8,
+          402.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_015",
+      "category": "flora",
+      "name": "Dune lace fern",
+      "height": 0.84,
+      "model": "assets/planets/desert/flora/desert_flora_015.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_015.png",
+      "card": [
+        2.328261,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.415,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          255.8,
+          390.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_016",
+      "category": "flora",
+      "name": "Dune fan shrub",
+      "height": 1.4201,
+      "model": "assets/planets/desert/flora/desert_flora_016.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_016.png",
+      "card": [
+        4.749542,
+        1.510745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.1268,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.682,
+        "cluster": 3,
+        "kelvin": [
+          255.8,
+          390.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_017",
+      "category": "flora",
+      "name": "Dune spore mace",
+      "height": 0.52,
+      "model": "assets/planets/desert/flora/desert_flora_017.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_017.png",
+      "card": [
+        0.884995,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.26,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          255.8,
+          390.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_018",
+      "category": "flora",
+      "name": "Dune creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/desert/flora/desert_flora_018.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_018.png",
+      "card": [
+        1.751921,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.335,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          255.8,
+          390.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_019",
+      "category": "flora",
+      "name": "Dune cup trap",
+      "height": 0.79,
+      "model": "assets/planets/desert/flora/desert_flora_019.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_019.png",
+      "card": [
+        1.951562,
+        0.840426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.32,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 335,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          267.8,
+          402.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_020",
+      "category": "flora",
+      "name": "Dune needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/desert/flora/desert_flora_020.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_020.png",
+      "card": [
+        0.273329,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.14,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          243.8,
+          378.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_021",
+      "category": "flora",
+      "name": "Dune pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/desert/flora/desert_flora_021.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_021.png",
+      "card": [
+        1.510526,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.245,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          255.8,
+          390.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_022",
+      "category": "flora",
+      "name": "Dune bead vine",
+      "height": 0.6856,
+      "model": "assets/planets/desert/flora/desert_flora_022.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_022.png",
+      "card": [
+        0.96388,
+        0.729362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.38,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.329,
+        "cluster": 7,
+        "kelvin": [
+          255.8,
+          390.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_023",
+      "category": "flora",
+      "name": "Dune plate reef",
+      "height": 0.64,
+      "model": "assets/planets/desert/flora/desert_flora_023.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_023.png",
+      "card": [
+        3.517527,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shore",
+        "humidity": 0.48,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 1.28,
+        "cluster": 7,
+        "kelvin": [
+          255.8,
+          390.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_024",
+      "category": "flora",
+      "name": "Dune stilt tree",
+      "height": 3.7951,
+      "model": "assets/planets/desert/flora/desert_flora_024.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_024.png",
+      "card": [
+        2.524023,
+        4.037341
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0474,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 1.822,
+        "cluster": 3,
+        "kelvin": [
+          255.8,
+          390.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_025",
+      "category": "flora",
+      "name": "Dune spire conifer",
+      "height": 7.9575,
+      "model": "assets/planets/desert/flora/desert_flora_025.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_025.png",
+      "card": [
+        3.214171,
+        8.465425
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.225,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0226,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 3.82,
+        "cluster": 1,
+        "kelvin": [
+          243.8,
+          378.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_026",
+      "category": "flora",
+      "name": "Dune parasol tree",
+      "height": 5.509,
+      "model": "assets/planets/desert/flora/desert_flora_026.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_026.png",
+      "card": [
+        4.330277,
+        5.860638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "arid",
+        "humidity": 0.15,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 335,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0327,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 2.644,
+        "cluster": 3,
+        "kelvin": [
+          267.8,
+          402.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_027",
+      "category": "flora",
+      "name": "Dune pendant tree",
+      "height": 6.7333,
+      "model": "assets/planets/desert/flora/desert_flora_027.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_027.png",
+      "card": [
+        3.880419,
+        7.163085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.405,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0267,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 3.232,
+        "cluster": 1,
+        "kelvin": [
+          255.8,
+          390.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_028",
+      "category": "flora",
+      "name": "Dune screw tree",
+      "height": 4.5296,
+      "model": "assets/planets/desert/flora/desert_flora_028.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_028.png",
+      "card": [
+        2.454459,
+        4.818724
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0397,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 2.174,
+        "cluster": 3,
+        "kelvin": [
+          243.8,
+          378.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_029",
+      "category": "flora",
+      "name": "Dune buttress elder",
+      "height": 19.5877,
+      "model": "assets/planets/desert/flora/desert_flora_029.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_029.png",
+      "card": [
+        14.237729,
+        20.837978
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.37,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.0092,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 9.402,
+        "cluster": 1,
+        "kelvin": [
+          255.8,
+          390.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_flora_030",
+      "category": "flora",
+      "name": "Dune nursery clump",
+      "height": 2.5709,
+      "model": "assets/planets/desert/flora/desert_flora_030.glb",
+      "sprite": "assets/planets/desert/flora/desert_flora_030.png",
+      "card": [
+        1.223485,
+        2.735
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.305,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.07,
+        "biomes": [
+          "steppe",
+          "vent"
+        ],
+        "spacing": 1.234,
+        "cluster": 3,
+        "kelvin": [
+          255.8,
+          390.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. Rare groundwater pockets reward storage tissue and narrow waxy collectors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "desert_rocks_001",
+      "category": "rocks",
+      "name": "Dune basalt pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/desert/rocks/desert_rocks_001.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_001.png",
+      "card": [
+        0.367076,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated contact during transport rounds loose fragments and sorts them into low clusters. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_002",
+      "category": "rocks",
+      "name": "Dune dolerite joint block",
+      "height": 1.45,
+      "model": "assets/planets/desert/rocks/desert_rocks_002.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_002.png",
+      "card": [
+        2.990809,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_003",
+      "category": "rocks",
+      "name": "Dune gypsum prism group",
+      "height": 0.67,
+      "model": "assets/planets/desert/rocks/desert_rocks_003.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_003.png",
+      "card": [
+        1.226224,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Growth from a supersaturated fluid exposes crystal faces on crowded parallel prisms. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_004",
+      "category": "rocks",
+      "name": "Dune breccia rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/desert/rocks/desert_rocks_004.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_004.png",
+      "card": [
+        1.800537,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_005",
+      "category": "rocks",
+      "name": "Dune sandstone tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/desert/rocks/desert_rocks_005.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_005.png",
+      "card": [
+        4.348001,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_006",
+      "category": "rocks",
+      "name": "Dune chert split nodule",
+      "height": 0.81,
+      "model": "assets/planets/desert/rocks/desert_rocks_006.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_006.png",
+      "card": [
+        2.219135,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_007",
+      "category": "rocks",
+      "name": "Dune quartz geode window",
+      "height": 1.1,
+      "model": "assets/planets/desert/rocks/desert_rocks_007.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_007.png",
+      "card": [
+        2.174633,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystals grow inwards from the walls of a fluid or vapour filled cavity. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_008",
+      "category": "rocks",
+      "name": "Dune gypsum blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/desert/rocks/desert_rocks_008.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_008.png",
+      "card": [
+        0.616363,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_009",
+      "category": "rocks",
+      "name": "Dune basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/desert/rocks/desert_rocks_009.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_009.png",
+      "card": [
+        6.410716,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4468,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_010",
+      "category": "rocks",
+      "name": "Dune silica vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/desert/rocks/desert_rocks_010.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_010.png",
+      "card": [
+        5.118279,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.436,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A contrasting infill traces tensile cracks across a fractured exposure. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_011",
+      "category": "rocks",
+      "name": "Dune hematite concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/desert/rocks/desert_rocks_011.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_011.png",
+      "card": [
+        1.991799,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Cement or frost accretion around separate nuclei builds rounded nodules. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_012",
+      "category": "rocks",
+      "name": "Dune sandstone laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/desert/rocks/desert_rocks_012.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_012.png",
+      "card": [
+        6.370714,
+        1.914894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_013",
+      "category": "rocks",
+      "name": "Dune basalt breccia",
+      "height": 1.03,
+      "model": "assets/planets/desert/rocks/desert_rocks_013.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_013.png",
+      "card": [
+        1.932878,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_014",
+      "category": "rocks",
+      "name": "Dune hoarfrost spray",
+      "height": 0.33,
+      "model": "assets/planets/desert/rocks/desert_rocks_014.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_014.png",
+      "card": [
+        0.373318,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "desert_rocks_015",
+      "category": "rocks",
+      "name": "Dune basalt block train",
+      "height": 2.23,
+      "model": "assets/planets/desert/rocks/desert_rocks_015.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_015.png",
+      "card": [
+        11.618303,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_016",
+      "category": "rocks",
+      "name": "Dune mica flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/desert/rocks/desert_rocks_016.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_016.png",
+      "card": [
+        3.263246,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_017",
+      "category": "rocks",
+      "name": "Dune scoria porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/desert/rocks/desert_rocks_017.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_017.png",
+      "card": [
+        1.316044,
+        0.765957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 335,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_018",
+      "category": "rocks",
+      "name": "Dune gypsum radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/desert/rocks/desert_rocks_018.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_018.png",
+      "card": [
+        0.578218,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Competing plates nucleate at a shared centre and diverge as they grow. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_019",
+      "category": "rocks",
+      "name": "Dune mudstone fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/desert/rocks/desert_rocks_019.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_019.png",
+      "card": [
+        3.366357,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_020",
+      "category": "rocks",
+      "name": "Dune chert banded lens",
+      "height": 0.89,
+      "model": "assets/planets/desert/rocks/desert_rocks_020.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_020.png",
+      "card": [
+        2.378429,
+        0.946809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_021",
+      "category": "rocks",
+      "name": "Dune basalt rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/desert/rocks/desert_rocks_021.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_021.png",
+      "card": [
+        4.472402,
+        2.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4233,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_022",
+      "category": "rocks",
+      "name": "Dune stepped ice",
+      "height": 0.48,
+      "model": "assets/planets/desert/rocks/desert_rocks_022.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_022.png",
+      "card": [
+        0.71052,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "desert_rocks_023",
+      "category": "rocks",
+      "name": "Dune clay mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/desert/rocks/desert_rocks_023.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_023.png",
+      "card": [
+        4.598519,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_024",
+      "category": "rocks",
+      "name": "Dune silica sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/desert/rocks/desert_rocks_024.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_024.png",
+      "card": [
+        1.24129,
+        0.734043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 335,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Material condensing near an outlet accumulates in successive bulbous coats. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_025",
+      "category": "rocks",
+      "name": "Dune ice twins",
+      "height": 0.91,
+      "model": "assets/planets/desert/rocks/desert_rocks_025.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_025.png",
+      "card": [
+        0.876795,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "desert_rocks_026",
+      "category": "rocks",
+      "name": "Dune basalt striated boss",
+      "height": 1.28,
+      "model": "assets/planets/desert/rocks/desert_rocks_026.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_026.png",
+      "card": [
+        2.613793,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_027",
+      "category": "rocks",
+      "name": "Dune sandstone scree cone",
+      "height": 1.36,
+      "model": "assets/planets/desert/rocks/desert_rocks_027.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_027.png",
+      "card": [
+        6.787191,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_028",
+      "category": "rocks",
+      "name": "Dune ironstone intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/desert/rocks/desert_rocks_028.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_028.png",
+      "card": [
+        14.11995,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_rocks_029",
+      "category": "rocks",
+      "name": "Dune rime aggregate",
+      "height": 0.23,
+      "model": "assets/planets/desert/rocks/desert_rocks_029.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_029.png",
+      "card": [
+        0.459284,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "desert_rocks_030",
+      "category": "rocks",
+      "name": "Dune basalt shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/desert/rocks/desert_rocks_030.glb",
+      "sprite": "assets/planets/desert/rocks/desert_rocks_030.png",
+      "card": [
+        1.180021,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_001",
+      "category": "formations",
+      "name": "Dune arch",
+      "height": 12.9415,
+      "model": "assets/planets/desert/formations/desert_formations_001.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_001.png",
+      "card": [
+        32.86351,
+        13.767553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_002",
+      "category": "formations",
+      "name": "Dune rim crater",
+      "height": 2.5883,
+      "model": "assets/planets/desert/formations/desert_formations_002.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_002.png",
+      "card": [
+        21.370033,
+        2.753511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.925,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_003",
+      "category": "formations",
+      "name": "Dune needle",
+      "height": 24.8045,
+      "model": "assets/planets/desert/formations/desert_formations_003.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_003.png",
+      "card": [
+        31.584003,
+        26.387766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2929,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_004",
+      "category": "formations",
+      "name": "Dune tiered basin",
+      "height": 4.4217,
+      "model": "assets/planets/desert/formations/desert_formations_004.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_004.png",
+      "card": [
+        31.857403,
+        4.703936
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 4.997,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Successive episodes of filling and retreat mark nested levels on a basin wall. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_005",
+      "category": "formations",
+      "name": "Dune slot canyon",
+      "height": 10.5689,
+      "model": "assets/planets/desert/formations/desert_formations_005.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_005.png",
+      "card": [
+        45.146091,
+        11.243511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 11.943,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_006",
+      "category": "formations",
+      "name": "Dune rim vent",
+      "height": 2.2648,
+      "model": "assets/planets/desert/formations/desert_formations_006.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_006.png",
+      "card": [
+        4.895786,
+        2.409362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 335,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.559,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_007",
+      "category": "formations",
+      "name": "Dune joint cave",
+      "height": 7.1178,
+      "model": "assets/planets/desert/formations/desert_formations_007.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_007.png",
+      "card": [
+        19.683144,
+        7.572128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 8.043,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_008",
+      "category": "formations",
+      "name": "Dune pressure ridge",
+      "height": 3.4511,
+      "model": "assets/planets/desert/formations/desert_formations_008.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_008.png",
+      "card": [
+        11.043325,
+        3.671383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.14,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 3.9,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "desert_formations_009",
+      "category": "formations",
+      "name": "Dune collapse sinkhole",
+      "height": 5.1766,
+      "model": "assets/planets/desert/formations/desert_formations_009.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_009.png",
+      "card": [
+        23.618324,
+        5.507021
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.85,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_010",
+      "category": "formations",
+      "name": "Dune fracture swarm",
+      "height": 1.3373,
+      "model": "assets/planets/desert/formations/desert_formations_010.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_010.png",
+      "card": [
+        6.607935,
+        1.42266
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 3.1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.511,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_011",
+      "category": "formations",
+      "name": "Dune hoodoo",
+      "height": 9.059,
+      "model": "assets/planets/desert/formations/desert_formations_011.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_011.png",
+      "card": [
+        15.681617,
+        9.637234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3981,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 10.237,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_012",
+      "category": "formations",
+      "name": "Dune lobate tongue",
+      "height": 1.9844,
+      "model": "assets/planets/desert/formations/desert_formations_012.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_012.png",
+      "card": [
+        9.454115,
+        2.111064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 2.242,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_013",
+      "category": "formations",
+      "name": "Dune fan apron",
+      "height": 0.8843,
+      "model": "assets/planets/desert/formations/desert_formations_013.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_013.png",
+      "card": [
+        8.675367,
+        0.940745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.999,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_014",
+      "category": "formations",
+      "name": "Dune nested caldera",
+      "height": 19.4122,
+      "model": "assets/planets/desert/formations/desert_formations_014.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_014.png",
+      "card": [
+        118.947517,
+        20.651278
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 335,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_015",
+      "category": "formations",
+      "name": "Dune mesa",
+      "height": 15.0984,
+      "model": "assets/planets/desert/formations/desert_formations_015.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_015.png",
+      "card": [
+        61.048889,
+        16.062128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_016",
+      "category": "formations",
+      "name": "Dune sawtooth divide",
+      "height": 22.6476,
+      "model": "assets/planets/desert/formations/desert_formations_016.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_016.png",
+      "card": [
+        86.218178,
+        24.093191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Offset joint sets leave pointed summits along a narrow drainage divide. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_017",
+      "category": "formations",
+      "name": "Dune sastrugi",
+      "height": 0.248,
+      "model": "assets/planets/desert/formations/desert_formations_017.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_017.png",
+      "card": [
+        8.150364,
+        0.26383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.28,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "desert_formations_018",
+      "category": "formations",
+      "name": "Dune terrace flight",
+      "height": 3.8824,
+      "model": "assets/planets/desert/formations/desert_formations_018.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_018.png",
+      "card": [
+        22.174885,
+        4.130213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 4.387,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated changes of base level cut a staircase of exposed benches. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_019",
+      "category": "formations",
+      "name": "Dune hollow cone",
+      "height": 8.412,
+      "model": "assets/planets/desert/formations/desert_formations_019.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_019.png",
+      "card": [
+        32.808292,
+        8.948936
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 335,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 9.506,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_020",
+      "category": "formations",
+      "name": "Dune sinuous channel",
+      "height": 3.1275,
+      "model": "assets/planets/desert/formations/desert_formations_020.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_020.png",
+      "card": [
+        33.925842,
+        3.327128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 3.534,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Flow focused into a shallow trough leaves two curving lateral levees. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_021",
+      "category": "formations",
+      "name": "Dune slump blocks",
+      "height": 6.3629,
+      "model": "assets/planets/desert/formations/desert_formations_021.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_021.png",
+      "card": [
+        29.392317,
+        6.769042
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 7.19,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_022",
+      "category": "formations",
+      "name": "Dune buttress wall",
+      "height": 12.5101,
+      "model": "assets/planets/desert/formations/desert_formations_022.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_022.png",
+      "card": [
+        56.204956,
+        13.308618
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_023",
+      "category": "formations",
+      "name": "Dune dome field",
+      "height": 5.608,
+      "model": "assets/planets/desert/formations/desert_formations_023.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_023.png",
+      "card": [
+        33.646637,
+        5.965957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 6.337,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_024",
+      "category": "formations",
+      "name": "Dune radial ejecta",
+      "height": 1.1863,
+      "model": "assets/planets/desert/formations/desert_formations_024.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_024.png",
+      "card": [
+        9.915463,
+        1.262021
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.341,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_025",
+      "category": "formations",
+      "name": "Dune cleft tower",
+      "height": 17.7945,
+      "model": "assets/planets/desert/formations/desert_formations_025.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_025.png",
+      "card": [
+        24.170824,
+        18.930319
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3124,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_026",
+      "category": "formations",
+      "name": "Dune scalloped scarp",
+      "height": 7.01,
+      "model": "assets/planets/desert/formations/desert_formations_026.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_026.png",
+      "card": [
+        40.111568,
+        7.457448
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 323,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 7.921,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_027",
+      "category": "formations",
+      "name": "Dune frost polygons",
+      "height": 0.5177,
+      "model": "assets/planets/desert/formations/desert_formations_027.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_027.png",
+      "card": [
+        22.898865,
+        0.550745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.585,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "desert_formations_028",
+      "category": "formations",
+      "name": "Dune talus chute",
+      "height": 3.3432,
+      "model": "assets/planets/desert/formations/desert_formations_028.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_028.png",
+      "card": [
+        14.681148,
+        3.556596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.778,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_029",
+      "category": "formations",
+      "name": "Dune pierced fin",
+      "height": 10.7846,
+      "model": "assets/planets/desert/formations/desert_formations_029.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_029.png",
+      "card": [
+        48.211452,
+        11.472979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    },
+    {
+      "id": "desert_formations_030",
+      "category": "formations",
+      "name": "Dune summit complex",
+      "height": 39.9029,
+      "model": "assets/planets/desert/formations/desert_formations_030.glb",
+      "sprite": "assets/planets/desert/formations/desert_formations_030.png",
+      "card": [
+        90.918922,
+        42.449894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 311,
+        "tolerance": 42,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. Abrasion cuts sandstone while retreating brines leave sulfate and chloride crusts."
+    }
+  ],
+  "normal": "assets/planets/desert/textures/normal.png",
+  "roughness": "assets/planets/desert/textures/roughness.png",
+  "albedo": "assets/planets/desert/textures/albedo.png"
+}

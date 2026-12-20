@@ -1,0 +1,594 @@
+Карты текущей сборки. Обработка и условия описаны в MAPS.md.
+
+Mercury · mercury.jpg · 8192 × 4096 → 8192 × 4096
+Solar System Scope / INOVE
+https://www.solarsystemscope.com/textures/download/8k_mercury.jpg
+CC BY 4.0 · https://www.solarsystemscope.com/textures/
+
+Venus · venus.jpg · 8192 × 4096 → 8192 × 4096
+Solar System Scope / INOVE
+https://www.solarsystemscope.com/textures/download/8k_venus_surface.jpg
+CC BY 4.0 · https://www.solarsystemscope.com/textures/
+
+Earth · earth_color.jpg · 8192 × 4096 → 8192 × 4096
+Solar System Scope / INOVE
+https://www.solarsystemscope.com/textures/download/8k_earth_daymap.jpg
+CC BY 4.0 · https://www.solarsystemscope.com/textures/
+
+Moon · moon.jpg · 8192 × 4096 → 8192 × 4096
+Solar System Scope / INOVE
+https://www.solarsystemscope.com/textures/download/8k_moon.jpg
+CC BY 4.0 · https://www.solarsystemscope.com/textures/
+
+Mars · mars.jpg · 8192 × 4096 → 8192 × 4096
+Solar System Scope / INOVE
+https://www.solarsystemscope.com/textures/download/8k_mars.jpg
+CC BY 4.0 · https://www.solarsystemscope.com/textures/
+
+Io · io.jpg · 4096 × 2048 → 4096 × 2048
+2024-2025 ItzImcool
+NASA/JPL-Caltech/ASI/USGS
+NASA / JPL / SwRI / MSSS / Gerald Eichstädt / Jason Perry / John Rogers
+2026 AstroChara
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/io.png
+CC-BY-4.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/io.png.license
+
+Titan · titan.jpg · 4096 × 2048 → 4096 × 2048
+2026 Askaniy Anpilogov, Pedro Garcia, AstroChara
+Martonchik & Orton (1994)
+Karkoschka et al. (2016)
+Seignovert et al. (2019)
+NASA/JPL-Caltech/ASI/USGS
+Caltech-JPL/Univ. of Arizona/LPG-Univ. of Nantes-CNRS
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/titan.png
+CC-BY-3.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/titan.png.license
+
+Phobos · phobos.jpg · 4096 × 2048 → 4096 × 2048
+2019 Askaniy Anpilogov
+Stooke. P., Stooke Small Bodies Maps V3.0. MULTI-SA-MULTI-6-STOOKEMAPS-V3.0. NASA Planetary Data System, 2015
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/phobos.jpg
+CC-BY-3.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/phobos.jpg.license
+
+Deimos · deimos.jpg · 4096 × 2048 → 4096 × 2048
+Stooke. P., Stooke Small Bodies Maps V3.0. MULTI-SA-MULTI-6-STOOKEMAPS-V3.0. NASA Planetary Data System, 2015.
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/deimos.jpg
+CC0-1.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/deimos.jpg.license
+
+Jupiter · jupiter.jpg · 4096 × 2048 → 4096 × 2048
+2018 Askaniy Anpilogov
+NASA / JPL-Caltech / SSI / Southwest Research Institute / Malin Space Science Systems / Italian Space Agency (ASI) / Italian National Institute for Astrophysics (INAF) / JIRAM / Björn Jónsson
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/jupiter.jpg
+CC-BY-3.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/jupiter.jpg.license
+
+Ganymede · ganymede.jpg · 4096 × 2048 → 4096 × 2048
+2019 Askaniy Anpilogov
+NASA/JPL-Caltech/ASI/USGS
+NASA/JPL-Caltech/Björn Jónsson
+NASA/JPL-Caltech/SwRI/MSSS/Brian Swift
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/ganymede.jpg
+CC-BY-3.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/ganymede.jpg.license
+
+Saturn · saturn.jpg · 4096 × 2048 → 4096 × 2048
+2019 Askaniy Anpilogov
+NASA/JPL-Caltech/Björn Jónsson
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/saturn.jpg
+CC-BY-3.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/saturn.jpg.license
+
+Uranus · uranus.jpg · 4096 × 2048 → 4096 × 2048
+2018 Askaniy Anpilogov
+NASA/JPL-Caltech/Björn Jónsson
+Simon et al. 2015
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/master/textures/hires/uranus.jpg
+CC-BY-NC-SA-3.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/master/textures/hires/uranus.jpg.license
+
+Neptune · neptune.jpg · 2048 × 1024 → 4096 × 2048
+2026 ItzImcool
+NASA / JPL
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/neptune.jpg
+CC-BY-4.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/neptune.jpg.license
+
+Triton · triton.jpg · 4096 × 2048 → 4096 × 2048
+2018 Askaniy Anpilogov
+NASA/JPL-Caltech/ASI/USGS
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/triton.jpg
+CC-BY-3.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/triton.jpg.license
+
+Charon · charon.jpg · 4096 × 2048 → 4096 × 2048
+2018 Askaniy Anpilogov
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/charon.jpg
+CC-BY-NC-SA-3.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/charon.jpg.license
+
+Pluto · pluto.jpg · 4096 × 2048 → 4096 × 2048
+2018 Askaniy Anpilogov
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/pluto.jpg
+CC-BY-NC-SA-3.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/pluto.jpg.license
+
+Titania · titania.jpg · 2048 × 1024 → 4096 × 2048
+2025-2026 ItzImcool
+2020 Paul Schenk
+NASA / JPL / Ted Stryk
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/titania.jpg
+CC-BY-SA-4.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/titania.jpg.license
+
+Oberon · oberon.jpg · 2048 × 1024 → 4096 × 2048
+2025-2026 ItzImcool
+2020 Paul Schenk
+NASA / JPL / Ted Stryk
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/oberon.jpg
+CC-BY-SA-4.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/oberon.jpg.license
+
+Пан · pan.jpg · 1024 × 512 → 4096 × 2048
+2025 ItzImcool
+NASA/JPL-Caltech/Space Science Institute
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/lores/pan.jpg
+CC-BY-4.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/lores/pan.jpg.license
+
+Дафнис · daphnis.jpg · 512 × 256 → 4096 × 2048
+2025 ItzImcool
+NASA/JPL-Caltech/Space Science Institute
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/lores/daphnis.jpg
+CC-BY-4.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/lores/daphnis.jpg.license
+
+Атлас · atlas.jpg · 2048 × 1024 → 4096 × 2048
+2025 ItzImcool
+NASA/JPL-Caltech/Space Science Institute
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/atlas.jpg
+CC-BY-4.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/atlas.jpg.license
+
+Прометей · prometheus.jpg · 2048 × 1024 → 4096 × 2048
+2025 ItzImcool
+NASA/JPL-Caltech/Space Science Institute
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/prometheus.jpg
+CC-BY-4.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/prometheus.jpg.license
+
+Пандора · pandora.jpg · 2048 × 1024 → 4096 × 2048
+2025 ItzImcool
+NASA/JPL-Caltech/Space Science Institute
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/pandora.jpg
+CC-BY-4.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/pandora.jpg.license
+
+Янус · janus.jpg · 2048 × 1024 → 4096 × 2048
+2025 ItzImcool
+NASA/JPL-Caltech/Space Science Institute
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/janus.jpg
+CC-BY-4.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/janus.jpg.license
+
+Эпиметей · epimetheus.jpg · 2048 × 1024 → 4096 × 2048
+2024 ItzImcool
+NASA/JPL-Caltech/Space Science Institute
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/epimetheus.jpg
+CC-BY-4.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/epimetheus.jpg.license
+
+Europa · europa.jpg · 19631 × 9816 → 4096 × 2048
+NASA/JPL/USGS, Voyager и Galileo
+https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Europa_Voyager_GalileoSSI_global_mosaic_500m.tif
+Данные NASA / USGS · https://www.doi.gov/copyright
+
+Callisto · callisto.jpg · 15138 × 7569 → 4096 × 2048
+NASA/JPL/USGS, Voyager и Galileo
+https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Callisto_Voyager_GalileoSSI_global_mosaic_1km.tif
+Данные NASA / USGS · https://www.doi.gov/copyright
+
+Ceres · ceres.jpg · 7383 × 3691 → 4096 × 2048
+NASA/JPL-Caltech/UCLA/MPS/DLR/IDA, Dawn FC, USGS
+https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Ceres_Dawn_FC_DLR_global_20ppd_Oct2015.tif
+Dawn / PDS, атрибуция · https://pds.nasa.gov/datastandards/citing/
+
+Vesta · vesta.jpg · 26704 × 13352 → 4096 × 2048
+NASA/JPL-Caltech/UCLA/MPS/DLR/IDA, Dawn FC, USGS
+https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Vesta_Dawn_FC_HAMO_Mosaic_Global_74ppd.tif
+Dawn / PDS, атрибуция · https://pds.nasa.gov/datastandards/citing/
+
+Rhea · rhea.jpg · 12015 × 6008 → 4096 × 2048
+NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute, Cassini PIA18438
+https://images-assets.nasa.gov/image/PIA18438/PIA18438~orig.jpg
+Условия JPL · https://www.jpl.nasa.gov/jpl-image-use-policy/
+
+Мимас · mimas.jpg · 6356 × 3178 → 4096 × 2048
+NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute, Cassini PIA18437
+https://images-assets.nasa.gov/image/PIA18437/PIA18437~orig.jpg
+Условия JPL · https://www.jpl.nasa.gov/jpl-image-use-policy/
+
+Enceladus · enceladus.jpg · 15960 × 7980 → 4096 × 2048
+NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute, Cassini PIA18435
+https://images-assets.nasa.gov/image/PIA18435/PIA18435~orig.jpg
+Условия JPL · https://www.jpl.nasa.gov/jpl-image-use-policy/
+
+Miranda · miranda.jpg · 4096 × 2048 → 4096 × 2048
+2025-2026 ItzImcool
+2020 Paul Schenk
+NASA / JPL / Ted Stryk
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/miranda.jpg
+CC-BY-SA-4.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/miranda.jpg.license
+
+Ariel · ariel.jpg · 4096 × 2048 → 4096 × 2048
+2024-2026 ItzImcool
+2020 Paul Schenk
+NASA / JPL / Ted Stryk
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/ariel.jpg
+CC-BY-SA-4.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/ariel.jpg.license
+
+Umbriel · umbriel.jpg · 2048 × 1024 → 4096 × 2048
+2025-2026 ItzImcool
+2020 Paul Schenk
+2006 Phil Stooke
+NASA / JPL / Ted Stryk
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/umbriel.jpg
+CC-BY-SA-4.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/umbriel.jpg.license
+
+Tethys · tethys.jpg · 13467 × 6734 → 4096 × 2048
+NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute, Cassini PIA18439
+https://images-assets.nasa.gov/image/PIA18439/PIA18439~orig.jpg
+Условия JPL · https://www.jpl.nasa.gov/jpl-image-use-policy/
+
+Dione · dione.jpg · 14134 × 7067 → 4096 × 2048
+NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute, Cassini PIA18434
+https://images-assets.nasa.gov/image/PIA18434/PIA18434~orig.jpg
+Условия JPL · https://www.jpl.nasa.gov/jpl-image-use-policy/
+
+Iapetus · iapetus.jpg · 11741 × 5871 → 4096 × 2048
+NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute, Cassini PIA18436
+https://images-assets.nasa.gov/image/PIA18436/PIA18436~orig.jpg
+Условия JPL · https://www.jpl.nasa.gov/jpl-image-use-policy/
+
+Архив исходных уведомлений (перечень файлов предыдущей версии)
+
+CETI SANDBOX • Происхождение материалов
+
+Сборка для локального использования. В текстурах Урана, Плутона и Харона есть ограничения CC BY-NC-SA 3.0 на коммерческое использование. Производные карты и миниатюры подпадают под соответствующие условия исходников, включая ShareAlike. Перед публикацией или продажей проверьте также позиции без отдельной лицензии. Условия лицензий лежат в assets/licenses/. Организации и авторы снимков не заявляют о поддержке проекта.
+
+Код, графика интерфейса и звук
+• Исходный проект Astra _1_.html предоставлен пользователем. Импортированы стили, интерфейс, код симуляции, синтез Web Audio, исходные значки (ui/icons.svg). Отдельная лицензия проекта не предоставлена. Новая графика ui/ceti.svg, логика запуска и изменения проекта подготовлены для этой сборки.
+• ui/Manrope.ttf — The Manrope Project Authors, 2018. SIL OFL 1.1, licenses/Manrope.txt.
+• ui/Plex.ttf — IBM Corp., 2017. SIL OFL 1.1, licenses/Plex.txt. Оба файла извлечены из исходного HTML.
+• lib/liquid-glass.min.js — Liquid Glass 1.4.1, © 2026 millkivey. Исходная сборка из https://github.com/millkivey/Liquid-glass (b707f7e5c877f9b871b76874a35d83ed52630fe9). MIT. Отдельные компоненты на основе AndroidLiquidGlass, © 2025 Kyant, Apache 2.0. Лицензии и уведомление находятся в assets/licenses/LiquidGlass/.
+• lib/three.min.js, CopyShader.js, LuminosityHighPassShader.js, EffectComposer.js, RenderPass.js, ShaderPass.js, UnrealBloomPass.js — локальная копия из исходного HTML. Three.js r128, Three.js Authors, MIT, licenses/THREE.txt. https://github.com/mrdoob/three.js/tree/r128
+• textures/detail/regolith.png — созданная для игры бесшовная карта 1024 × 1024 с упакованными нормалями, высотой и шумом. Процедурный синтез, без внешнего исходника.
+• Мозаики CelestiaContent взяты из ревизии 85134337e37480251055615bc1a3ead763c64312. Сведения об авторах из README и индивидуальных файлов .license. Лицензия на программу Celestia и файл README не распространяется автоматически на отдельные карты.
+• Условия NASA и JPL для исходных данных — https://www.nasa.gov/nasa-brand-center/images-and-media/ и licenses/JPL-image.txt. Сведения для каждой производной работы приведены ниже.
+
+Картография
+Все файлы ниже находятся в assets/textures/. Для Юпитера, Сатурна и Урана включены исходные JPEG 4096 × 2048, для Нептуна — 2048 × 1024. Эти четыре файла сохранены без перекодирования. На экзопланетах их координаты меняются в шейдере во время отрисовки. Для остальных объектов используются миниатюры с процедурным восстановлением деталей при отсутствии полных карт. Для каждого альбедо создана одноимённая миниатюра в preview/ (512 × 256). Уменьшение разрешения, конвертация каналов, сглаживание у полюсов и дополнительная обработка выполнены для визуализации. Научная точность высот и цветов не предполагается. Заголовки SPDX относятся к источникам.
+
+—— atlas.jpg  /  preview/atlas.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/atlas.jpg
+SPDX-FileCopyrightText: 2025 ItzImcool
+SPDX-FileCopyrightText: NASA/JPL-Caltech/Space Science Institute
+
+SPDX-License-Identifier: CC-BY-4.0
+Дорисовка рельефа и кратеров с опорой на исходную проекцию.
+
+—— callisto.jpg  /  preview/callisto.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/callisto.jpg
+Askaniy Anpilogov, John Van Vliet
+В CelestiaContent отдельно не указана лицензия на этот файл. Источники и права приведены в licenses/Celestia.txt и Celestia-LICENSE.md. Для распространения уточните права у авторов.
+RGB
+
+—— ceres.jpg  /  preview/ceres.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/ceres.jpg
+FarGetaNik, SevenSpheres, NASA Dawn
+В CelestiaContent отдельно не указана лицензия на этот файл. Источники и права приведены в licenses/Celestia.txt и Celestia-LICENSE.md. Для распространения уточните права у авторов.
+RGB Компенсация экспозиции.
+
+—— ceres_height.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/ceres-normal.png
+FarGetaNik, USGS DEM
+В CelestiaContent отдельно не указана лицензия на этот файл. Источники и права приведены в licenses/Celestia.txt и Celestia-LICENSE.md. Для распространения уточните права у авторов.
+Относительные высоты из карты нормалей, интегрирование градиента. Не абсолютная высота.
+
+—— charon.jpg  /  preview/charon.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/charon.jpg
+SPDX-FileCopyrightText: 2018 Askaniy Anpilogov
+
+SPDX-License-Identifier: CC-BY-NC-SA-3.0
+RGB
+
+—— charon_height.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/charon-normal.png
+FarGetaNik, USGS DEM
+В CelestiaContent отдельно не указана лицензия на этот файл. Источники и права приведены в licenses/Celestia.txt и Celestia-LICENSE.md. Для распространения уточните права у авторов.
+Относительные высоты из карты нормалей, интегрирование градиента. Не абсолютная высота.
+
+—— daphnis.jpg  /  preview/daphnis.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/lores/daphnis.jpg
+SPDX-FileCopyrightText: 2025 ItzImcool
+SPDX-FileCopyrightText: NASA/JPL-Caltech/Space Science Institute
+
+SPDX-License-Identifier: CC-BY-4.0
+Дорисовка рельефа и кратеров с опорой на исходную проекцию.
+
+—— deimos.jpg  /  preview/deimos.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/deimos.jpg
+SPDX-FileCopyrightText: Stooke. P., Stooke Small Bodies Maps V3.0. MULTI-SA-MULTI-6-STOOKEMAPS-V3.0. NASA Planetary Data System, 2015.
+
+SPDX-License-Identifier: CC0-1.0
+RGB Компенсация экспозиции.
+
+—— earth_clouds.jpg
+https://www.solarsystemscope.com/textures/download/8k_earth_clouds.jpg
+Solar System Scope, INOVE, https://www.solarsystemscope.com/textures/
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+Градации серого.
+
+—— earth_color.jpg  /  preview/earth_color.jpg
+https://www.solarsystemscope.com/textures/download/8k_earth_daymap.jpg
+Solar System Scope, INOVE, https://www.solarsystemscope.com/textures/
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+RGB
+
+—— earth_height.jpg
+https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/topography/gebco_08_rev_elev_5400x2700.jpg
+NASA Earth Observatory, Jesse Allen, GEBCO_08 (GEBCO / BODC, IHO & IOC).
+Политика NASA Earth Observatory и условия GEBCO, с указанием авторства.
+https://www.gebco.net/data-products/gridded-bathymetry-data/gebco-terms-of-use
+Градации серого.
+
+—— earth_night.jpg
+https://www.solarsystemscope.com/textures/download/8k_earth_nightmap.jpg
+Solar System Scope, INOVE, https://www.solarsystemscope.com/textures/
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+Градации серого.
+
+—— earth_spec.jpg
+https://www.solarsystemscope.com/textures/download/8k_earth_specular_map.tif
+Solar System Scope, INOVE, https://www.solarsystemscope.com/textures/
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+Градации серого.
+
+—— enceladus.jpg  /  preview/enceladus.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/enceladus.jpg
+FarGetaNik, Paul Schenk, NASA/JPL
+В CelestiaContent отдельно не указана лицензия на этот файл. Источники и права приведены в licenses/Celestia.txt и Celestia-LICENSE.md. Для распространения уточните права у авторов.
+RGB
+
+—— epimetheus.jpg  /  preview/epimetheus.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/epimetheus.jpg
+SPDX-FileCopyrightText: 2024 ItzImcool
+SPDX-FileCopyrightText: NASA/JPL-Caltech/Space Science Institute
+
+SPDX-License-Identifier: CC-BY-4.0
+Дорисовка рельефа и кратеров с опорой на исходную проекцию.
+
+—— europa.jpg  /  preview/europa.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/europa.jpg
+John Van Vliet
+В CelestiaContent отдельно не указана лицензия на этот файл. Источники и права приведены в licenses/Celestia.txt и Celestia-LICENSE.md. Для распространения уточните права у авторов.
+RGB
+
+—— ganymede.jpg  /  preview/ganymede.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/ganymede.jpg
+SPDX-FileCopyrightText: 2019 Askaniy Anpilogov
+SPDX-FileCopyrightText: NASA/JPL-Caltech/ASI/USGS
+SPDX-FileCopyrightText: NASA/JPL-Caltech/Björn Jónsson
+SPDX-FileCopyrightText: NASA/JPL-Caltech/SwRI/MSSS/Brian Swift
+
+SPDX-License-Identifier: CC-BY-3.0
+RGB
+
+—— io.jpg  /  preview/io.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/io.png
+SPDX-FileCopyrightText: 2024-2025 ItzImcool
+SPDX-FileCopyrightText: NASA/JPL-Caltech/ASI/USGS
+SPDX-FileCopyrightText: NASA / JPL / SwRI / MSSS / Gerald Eichstädt / Jason Perry / John Rogers
+SPDX-FileCopyrightText: 2026 AstroChara
+
+SPDX-License-Identifier: CC-BY-4.0
+Альфа отделена, усилена насыщенность серы.
+
+—— io_spec.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/io.png
+SPDX-FileCopyrightText: 2024-2025 ItzImcool
+SPDX-FileCopyrightText: NASA/JPL-Caltech/ASI/USGS
+SPDX-FileCopyrightText: NASA / JPL / SwRI / MSSS / Gerald Eichstädt / Jason Perry / John Rogers
+SPDX-FileCopyrightText: 2026 AstroChara
+
+SPDX-License-Identifier: CC-BY-4.0
+Маска из альфа-канала.
+
+—— janus.jpg  /  preview/janus.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/janus.jpg
+SPDX-FileCopyrightText: 2025 ItzImcool
+SPDX-FileCopyrightText: NASA/JPL-Caltech/Space Science Institute
+
+SPDX-License-Identifier: CC-BY-4.0
+Дорисовка рельефа и кратеров с опорой на исходную проекцию.
+
+—— jupiter.jpg  /  preview/jupiter.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/jupiter.jpg
+SPDX-FileCopyrightText: 2018 Askaniy Anpilogov
+SPDX-FileCopyrightText: NASA / JPL-Caltech / SSI / Southwest Research Institute / Malin Space Science Systems / Italian Space Agency (ASI) / Italian National Institute for Astrophysics (INAF) / JIRAM / Björn Jónsson
+
+SPDX-License-Identifier: CC-BY-3.0
+RGB
+
+—— mars.jpg  /  preview/mars.jpg
+https://www.solarsystemscope.com/textures/download/8k_mars.jpg
+Solar System Scope, INOVE, https://www.solarsystemscope.com/textures/
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+RGB
+
+—— mars_height.jpg
+https://pds-geosciences.wustl.edu/mgs/mgs-m-mola-5-megdr-l3-v1/mgsl_300x/meg016/megt90n000eb.img
+NASA / GSFC / Arizona State University, Mars Global Surveyor, MOLA MEGDR.
+Открытые научные данные NASA PDS. https://pds.nasa.gov/datastandards/citing-data.shtml
+Высоты, меридиан в центре, шкала в config.js.
+
+—— mercury.jpg  /  preview/mercury.jpg
+https://www.solarsystemscope.com/textures/download/8k_mercury.jpg
+Solar System Scope, INOVE, https://www.solarsystemscope.com/textures/
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+RGB
+
+—— mercury_height.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/mercury-normal.png
+FarGetaNik, USGS DEM, Kexitt
+В CelestiaContent отдельно не указана лицензия на этот файл. Источники и права приведены в licenses/Celestia.txt и Celestia-LICENSE.md. Для распространения уточните права у авторов.
+Относительные высоты из карты нормалей, интегрирование градиента. Не абсолютная высота.
+
+—— mimas.jpg  /  preview/mimas.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/mimas.jpg
+FarGetaNik, Paul Schenk, NASA/JPL
+В CelestiaContent отдельно не указана лицензия на этот файл. Источники и права приведены в licenses/Celestia.txt и Celestia-LICENSE.md. Для распространения уточните права у авторов.
+RGB
+
+—— moon.jpg  /  preview/moon.jpg
+https://www.solarsystemscope.com/textures/download/8k_moon.jpg
+Solar System Scope, INOVE, https://www.solarsystemscope.com/textures/
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+RGB
+
+—— moon_height.jpg
+https://imbrium.mit.edu/DATA/LOLA_GDR/CYLINDRICAL/IMG/LDEM_16.IMG
+NASA / GSFC / MIT, Lunar Reconnaissance Orbiter, LOLA Science Team, LDEM 16.
+Открытые научные данные NASA PDS. https://pds.nasa.gov/datastandards/citing-data.shtml
+Высоты, меридиан в центре, шкала в config.js.
+
+—— neptune.jpg  /  preview/neptune.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/neptune.jpg
+SPDX-FileCopyrightText: 2026 ItzImcool
+SPDX-FileCopyrightText: NASA / JPL
+
+SPDX-License-Identifier: CC-BY-4.0
+Синее представление Voyager со смоделированными струями и Большим тёмным пятном.
+
+—— oberon.jpg  /  preview/oberon.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/oberon.jpg
+SPDX-FileCopyrightText: 2025-2026 ItzImcool
+SPDX-FileCopyrightText: 2020 Paul Schenk
+SPDX-FileCopyrightText: NASA / JPL / Ted Stryk
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+Дорисовка рельефа и кратеров с опорой на исходную проекцию.
+
+—— pan.jpg  /  preview/pan.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/lores/pan.jpg
+SPDX-FileCopyrightText: 2025 ItzImcool
+SPDX-FileCopyrightText: NASA/JPL-Caltech/Space Science Institute
+
+SPDX-License-Identifier: CC-BY-4.0
+Дорисовка рельефа и кратеров с опорой на исходную проекцию.
+
+—— pandora.jpg  /  preview/pandora.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/pandora.jpg
+SPDX-FileCopyrightText: 2025 ItzImcool
+SPDX-FileCopyrightText: NASA/JPL-Caltech/Space Science Institute
+
+SPDX-License-Identifier: CC-BY-4.0
+Дорисовка рельефа и кратеров с опорой на исходную проекцию.
+
+—— phobos.jpg  /  preview/phobos.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/phobos.jpg
+SPDX-FileCopyrightText: 2019 Askaniy Anpilogov
+SPDX-FileCopyrightText: Stooke. P., Stooke Small Bodies Maps V3.0. MULTI-SA-MULTI-6-STOOKEMAPS-V3.0. NASA Planetary Data System, 2015
+
+SPDX-License-Identifier: CC-BY-3.0
+RGB Компенсация экспозиции.
+
+—— pluto.jpg  /  preview/pluto.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/pluto.jpg
+SPDX-FileCopyrightText: 2018 Askaniy Anpilogov
+
+SPDX-License-Identifier: CC-BY-NC-SA-3.0
+RGB
+
+—— pluto_height.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/pluto-normal.png
+FarGetaNik, USGS DEM
+В CelestiaContent отдельно не указана лицензия на этот файл. Источники и права приведены в licenses/Celestia.txt и Celestia-LICENSE.md. Для распространения уточните права у авторов.
+Относительные высоты из карты нормалей, интегрирование градиента. Не абсолютная высота.
+
+—— prometheus.jpg  /  preview/prometheus.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/prometheus.jpg
+SPDX-FileCopyrightText: 2025 ItzImcool
+SPDX-FileCopyrightText: NASA/JPL-Caltech/Space Science Institute
+
+SPDX-License-Identifier: CC-BY-4.0
+Дорисовка рельефа и кратеров с опорой на исходную проекцию.
+
+—— rhea.jpg  /  preview/rhea.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/rhea.jpg
+FarGetaNik, Björn Jónsson, NASA/JPL
+В CelestiaContent отдельно не указана лицензия на этот файл. Источники и права приведены в licenses/Celestia.txt и Celestia-LICENSE.md. Для распространения уточните права у авторов.
+RGB
+
+—— saturn.jpg  /  preview/saturn.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/saturn.jpg
+SPDX-FileCopyrightText: 2019 Askaniy Anpilogov
+SPDX-FileCopyrightText: NASA/JPL-Caltech/Björn Jónsson
+
+SPDX-License-Identifier: CC-BY-3.0
+RGB Уточнена граница северного шестиугольника.
+
+—— titan.jpg  /  preview/titan.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/titan.png
+SPDX-FileCopyrightText: 2026 Askaniy Anpilogov, Pedro Garcia, AstroChara
+SPDX-FileCopyrightText: Martonchik & Orton (1994)
+SPDX-FileCopyrightText: Karkoschka et al. (2016)
+SPDX-FileCopyrightText: Seignovert et al. (2019)
+SPDX-FileCopyrightText: NASA/JPL-Caltech/ASI/USGS
+SPDX-FileCopyrightText: Caltech-JPL/Univ. of Arizona/LPG-Univ. of Nantes-CNRS
+
+SPDX-License-Identifier: CC-BY-3.0
+Альфа отделена.
+
+—— titan_spec.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/titan.png
+SPDX-FileCopyrightText: 2026 Askaniy Anpilogov, Pedro Garcia, AstroChara
+SPDX-FileCopyrightText: Martonchik & Orton (1994)
+SPDX-FileCopyrightText: Karkoschka et al. (2016)
+SPDX-FileCopyrightText: Seignovert et al. (2019)
+SPDX-FileCopyrightText: NASA/JPL-Caltech/ASI/USGS
+SPDX-FileCopyrightText: Caltech-JPL/Univ. of Arizona/LPG-Univ. of Nantes-CNRS
+
+SPDX-License-Identifier: CC-BY-3.0
+Маска из альфа-канала.
+
+—— titania.jpg  /  preview/titania.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/titania.jpg
+SPDX-FileCopyrightText: 2025-2026 ItzImcool
+SPDX-FileCopyrightText: 2020 Paul Schenk
+SPDX-FileCopyrightText: NASA / JPL / Ted Stryk
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+Дорисовка рельефа и кратеров с опорой на исходную проекцию.
+
+—— triton.jpg  /  preview/triton.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/triton.jpg
+SPDX-FileCopyrightText: 2018 Askaniy Anpilogov
+SPDX-FileCopyrightText: NASA/JPL-Caltech/ASI/USGS
+
+SPDX-License-Identifier: CC-BY-3.0
+RGB
+
+—— uranus.jpg  /  preview/uranus.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/uranus.jpg
+SPDX-FileCopyrightText: 2018 Askaniy Anpilogov
+SPDX-FileCopyrightText: NASA/JPL-Caltech/Björn Jónsson
+SPDX-FileCopyrightText: Simon et al. 2015
+
+SPDX-License-Identifier: CC-BY-NC-SA-3.0
+RGB
+
+—— venus.jpg  /  preview/venus.jpg
+https://www.solarsystemscope.com/textures/download/8k_venus_surface.jpg
+Solar System Scope, INOVE, https://www.solarsystemscope.com/textures/
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+RGB
+
+—— venus_clouds.jpg
+https://www.solarsystemscope.com/textures/download/4k_venus_atmosphere.jpg
+Solar System Scope, INOVE, https://www.solarsystemscope.com/textures/
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+Рисунок облаков.
+
+—— venus_height.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/venus-normal.png
+FarGetaNik, USGS DEM
+В CelestiaContent отдельно не указана лицензия на этот файл. Источники и права приведены в licenses/Celestia.txt и Celestia-LICENSE.md. Для распространения уточните права у авторов.
+Относительные высоты из карты нормалей, интегрирование градиента. Не абсолютная высота.
+
+—— vesta.jpg  /  preview/vesta.jpg
+https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/vesta.jpg
+FarGetaNik, Dawn data, USGS, PDS
+В CelestiaContent отдельно не указана лицензия на этот файл. Источники и права приведены в licenses/Celestia.txt и Celestia-LICENSE.md. Для распространения уточните права у авторов.
+RGB

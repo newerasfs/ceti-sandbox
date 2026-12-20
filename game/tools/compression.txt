@@ -1,0 +1,5 @@
+basis.json https://registry.npmjs.org/basisu/latest
+loader.js https://raw.githubusercontent.com/mrdoob/three.js/r128/examples/js/loaders/BasisTextureLoader.js
+transcoder.js https://raw.githubusercontent.com/mrdoob/three.js/r128/examples/js/libs/basis/basis_transcoder.js
+transcoder.wasm https://raw.githubusercontent.com/mrdoob/three.js/r128/examples/js/libs/basis/basis_transcoder.wasm
+basis-license.txt https://raw.githubusercontent.com/BinomialLLC/basis_universal/master/LICENSE

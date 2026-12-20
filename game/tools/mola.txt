@@ -1,0 +1,2 @@
+S90W180.jp2 https://oceania.generic-mapping-tools.org/server/mars/mars_relief/mars_relief_04m_p/S90W180.mars_relief_04m_p.jp2
+S90E000.jp2 https://oceania.generic-mapping-tools.org/server/mars/mars_relief/mars_relief_04m_p/S90E000.mars_relief_04m_p.jp2

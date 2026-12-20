@@ -1,0 +1,5336 @@
+{
+  "id": "scarlet",
+  "profile": {
+    "referenceGravity": 1.25,
+    "bar": 0.95,
+    "kelvin": 285,
+    "solvent": "NaCl and MgCl2 brine",
+    "environment": "salt",
+    "context": "Retinal pigments can harvest light where concentrated brines restrict competitors. Evaporation concentrates magnesium salts after halite forms."
+  },
+  "rules": {
+    "cover": [
+      0.97,
+      1.18,
+      0.53
+    ],
+    "stone": 0.98,
+    "relief": 1.14,
+    "patch": 26,
+    "dominant": "Saltern spire conifer",
+    "landmark": "Saltern fracture swarm",
+    "gravity": 1.25,
+    "air": 0.95,
+    "mode": "salt",
+    "growth": "rosette",
+    "fracture": "slab",
+    "dip": 0.23,
+    "roughness": 0.43,
+    "transmission": 0.45,
+    "aquatic": false
+  },
+  "atlas": "assets/planets/scarlet/textures/impostors.png",
+  "assets": [
+    {
+      "id": "scarlet_flora_001",
+      "category": "flora",
+      "name": "Saltern starwort",
+      "height": 0.21,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_001.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_001.png",
+      "card": [
+        0.361461,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.55,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          225.8,
+          344.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_002",
+      "category": "flora",
+      "name": "Saltern cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_002.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_002.png",
+      "card": [
+        0.343139,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.77,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          225.8,
+          344.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_003",
+      "category": "flora",
+      "name": "Saltern vault tree",
+      "height": 15.7579,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_003.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_003.png",
+      "card": [
+        7.847929,
+        16.763723
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0114,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 7.564,
+        "cluster": 1,
+        "kelvin": [
+          225.8,
+          344.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_004",
+      "category": "flora",
+      "name": "Saltern ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_004.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_004.png",
+      "card": [
+        1.183242,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          225.8,
+          344.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_005",
+      "category": "flora",
+      "name": "Saltern brush reed",
+      "height": 1.5202,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_005.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_005.png",
+      "card": [
+        2.357164,
+        1.617234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.89,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.1184,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.73,
+        "cluster": 3,
+        "kelvin": [
+          225.8,
+          344.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_006",
+      "category": "flora",
+      "name": "Saltern scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_006.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_006.png",
+      "card": [
+        0.723674,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.32,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          213.8,
+          332.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_007",
+      "category": "flora",
+      "name": "Saltern fork scrub",
+      "height": 1.9466,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_007.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_007.png",
+      "card": [
+        2.39675,
+        2.070851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0925,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.934,
+        "cluster": 3,
+        "kelvin": [
+          237.8,
+          356.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_008",
+      "category": "flora",
+      "name": "Saltern twining runner",
+      "height": 2.4564,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_008.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_008.png",
+      "card": [
+        2.952954,
+        2.613191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.72,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0733,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 1.179,
+        "cluster": 3,
+        "kelvin": [
+          225.8,
+          344.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_009",
+      "category": "flora",
+      "name": "Saltern gill hood",
+      "height": 0.42,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_009.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_009.png",
+      "card": [
+        1.517028,
+        0.446808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.87,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          225.8,
+          344.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_010",
+      "category": "flora",
+      "name": "Saltern shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_010.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_010.png",
+      "card": [
+        2.544014,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.65,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          225.8,
+          344.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_011",
+      "category": "flora",
+      "name": "Saltern antler reef",
+      "height": 1.2514,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_011.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_011.png",
+      "card": [
+        1.978748,
+        1.331277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "reef",
+        "humidity": 0.92,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.1438,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.601,
+        "cluster": 3,
+        "kelvin": [
+          225.8,
+          344.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_012",
+      "category": "flora",
+      "name": "Saltern bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_012.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_012.png",
+      "card": [
+        1.640205,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.98,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.235,
+        "cluster": 7,
+        "kelvin": [
+          225.8,
+          344.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Gas chambers keep the radial colony at the illuminated fluid interface. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_013",
+      "category": "flora",
+      "name": "Saltern barrel store",
+      "height": 0.93,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_013.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_013.png",
+      "card": [
+        2.014301,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.12,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          237.8,
+          356.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_014",
+      "category": "flora",
+      "name": "Saltern sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_014.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_014.png",
+      "card": [
+        2.62664,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.27,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          237.8,
+          356.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_015",
+      "category": "flora",
+      "name": "Saltern lace fern",
+      "height": 0.84,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_015.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_015.png",
+      "card": [
+        2.133211,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.83,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          225.8,
+          344.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_016",
+      "category": "flora",
+      "name": "Saltern fan shrub",
+      "height": 2.1505,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_016.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_016.png",
+      "card": [
+        5.689852,
+        2.287766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0837,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 1.032,
+        "cluster": 3,
+        "kelvin": [
+          225.8,
+          344.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_017",
+      "category": "flora",
+      "name": "Saltern spore mace",
+      "height": 0.52,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_017.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_017.png",
+      "card": [
+        0.786728,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.52,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          225.8,
+          344.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_018",
+      "category": "flora",
+      "name": "Saltern creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_018.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_018.png",
+      "card": [
+        1.716982,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.67,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          225.8,
+          344.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_019",
+      "category": "flora",
+      "name": "Saltern cup trap",
+      "height": 0.79,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_019.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_019.png",
+      "card": [
+        2.050434,
+        0.840426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          237.8,
+          356.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_020",
+      "category": "flora",
+      "name": "Saltern needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_020.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_020.png",
+      "card": [
+        0.365146,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.28,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          213.8,
+          332.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_021",
+      "category": "flora",
+      "name": "Saltern pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_021.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_021.png",
+      "card": [
+        1.401528,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          225.8,
+          344.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_022",
+      "category": "flora",
+      "name": "Saltern bead vine",
+      "height": 1.0382,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_022.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_022.png",
+      "card": [
+        1.332854,
+        1.104468
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shade",
+        "humidity": 0.76,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1734,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.498,
+        "cluster": 3,
+        "kelvin": [
+          225.8,
+          344.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_023",
+      "category": "flora",
+      "name": "Saltern plate reef",
+      "height": 0.64,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_023.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_023.png",
+      "card": [
+        2.896175,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.96,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 1.28,
+        "cluster": 7,
+        "kelvin": [
+          225.8,
+          344.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_024",
+      "category": "flora",
+      "name": "Saltern stilt tree",
+      "height": 5.747,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_024.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_024.png",
+      "card": [
+        3.699266,
+        6.11383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "shore",
+        "humidity": 0.8,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0313,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 2.759,
+        "cluster": 3,
+        "kelvin": [
+          225.8,
+          344.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_025",
+      "category": "flora",
+      "name": "Saltern spire conifer",
+      "height": 12.0502,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_025.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_025.png",
+      "card": [
+        4.711116,
+        12.819363
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.45,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0149,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 5.784,
+        "cluster": 1,
+        "kelvin": [
+          213.8,
+          332.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_026",
+      "category": "flora",
+      "name": "Saltern parasol tree",
+      "height": 8.3424,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_026.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_026.png",
+      "card": [
+        5.528717,
+        8.874893
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "arid",
+        "humidity": 0.3,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0216,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 4.004,
+        "cluster": 1,
+        "kelvin": [
+          237.8,
+          356.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_027",
+      "category": "flora",
+      "name": "Saltern pendant tree",
+      "height": 10.1963,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_027.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_027.png",
+      "card": [
+        4.887185,
+        10.847127
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.81,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0177,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 4.894,
+        "cluster": 1,
+        "kelvin": [
+          225.8,
+          344.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_028",
+      "category": "flora",
+      "name": "Saltern screw tree",
+      "height": 6.8593,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_028.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_028.png",
+      "card": [
+        3.199087,
+        7.297128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.48,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0262,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 3.292,
+        "cluster": 1,
+        "kelvin": [
+          213.8,
+          332.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_029",
+      "category": "flora",
+      "name": "Saltern buttress elder",
+      "height": 29.662,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_029.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_029.png",
+      "card": [
+        18.288725,
+        31.555321
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.74,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.0061,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          225.8,
+          344.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_flora_030",
+      "category": "flora",
+      "name": "Saltern nursery clump",
+      "height": 3.8931,
+      "model": "assets/planets/scarlet/flora/scarlet_flora_030.glb",
+      "sprite": "assets/planets/scarlet/flora/scarlet_flora_030.png",
+      "card": [
+        1.805303,
+        4.141596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.61,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0462,
+        "biomes": [
+          "steppe",
+          "vent"
+        ],
+        "spacing": 1.869,
+        "cluster": 3,
+        "kelvin": [
+          225.8,
+          344.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. Retinal pigments can harvest light where concentrated brines restrict competitors. Thick lobes reduce exposed area per unit of stored fluid."
+    },
+    {
+      "id": "scarlet_rocks_001",
+      "category": "rocks",
+      "name": "Saltern halite pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_001.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_001.png",
+      "card": [
+        0.289291,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated contact during transport rounds loose fragments and sorts them into low clusters. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_002",
+      "category": "rocks",
+      "name": "Saltern siltstone joint block",
+      "height": 1.45,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_002.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_002.png",
+      "card": [
+        3.222261,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_003",
+      "category": "rocks",
+      "name": "Saltern halite prism group",
+      "height": 0.67,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_003.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_003.png",
+      "card": [
+        1.406539,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Growth from a supersaturated fluid exposes crystal faces on crowded parallel prisms. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_004",
+      "category": "rocks",
+      "name": "Saltern breccia rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_004.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_004.png",
+      "card": [
+        1.395601,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_005",
+      "category": "rocks",
+      "name": "Saltern marl tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_005.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_005.png",
+      "card": [
+        4.074234,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_006",
+      "category": "rocks",
+      "name": "Saltern gypsum split nodule",
+      "height": 0.81,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_006.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_006.png",
+      "card": [
+        2.049058,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_007",
+      "category": "rocks",
+      "name": "Saltern calcite geode window",
+      "height": 1.1,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_007.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_007.png",
+      "card": [
+        1.813707,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystals grow inwards from the walls of a fluid or vapour filled cavity. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_008",
+      "category": "rocks",
+      "name": "Saltern gypsum blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_008.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_008.png",
+      "card": [
+        0.707476,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_009",
+      "category": "rocks",
+      "name": "Saltern basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_009.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_009.png",
+      "card": [
+        3.533631,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.2463,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_010",
+      "category": "rocks",
+      "name": "Saltern halite vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_010.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_010.png",
+      "card": [
+        5.350655,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A contrasting infill traces tensile cracks across a fractured exposure. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_011",
+      "category": "rocks",
+      "name": "Saltern gypsum concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_011.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_011.png",
+      "card": [
+        1.455967,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Cement or frost accretion around separate nuclei builds rounded nodules. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_012",
+      "category": "rocks",
+      "name": "Saltern siltstone laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_012.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_012.png",
+      "card": [
+        6.907541,
+        1.914894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_013",
+      "category": "rocks",
+      "name": "Saltern breccia breccia",
+      "height": 1.03,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_013.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_013.png",
+      "card": [
+        2.131385,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_014",
+      "category": "rocks",
+      "name": "Saltern hoarfrost spray",
+      "height": 0.33,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_014.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_014.png",
+      "card": [
+        0.434524,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "scarlet_rocks_015",
+      "category": "rocks",
+      "name": "Saltern dolomite block train",
+      "height": 2.23,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_015.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_015.png",
+      "card": [
+        9.715128,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_016",
+      "category": "rocks",
+      "name": "Saltern mica flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_016.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_016.png",
+      "card": [
+        2.277713,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_017",
+      "category": "rocks",
+      "name": "Saltern scoria porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_017.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_017.png",
+      "card": [
+        1.484251,
+        0.765957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_018",
+      "category": "rocks",
+      "name": "Saltern gypsum radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_018.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_018.png",
+      "card": [
+        0.436358,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Competing plates nucleate at a shared centre and diverge as they grow. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_019",
+      "category": "rocks",
+      "name": "Saltern marl fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_019.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_019.png",
+      "card": [
+        3.324104,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4497,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_020",
+      "category": "rocks",
+      "name": "Saltern chert banded lens",
+      "height": 0.89,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_020.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_020.png",
+      "card": [
+        2.042688,
+        0.946809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_021",
+      "category": "rocks",
+      "name": "Saltern dolomite rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_021.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_021.png",
+      "card": [
+        4.354634,
+        2.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4122,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_022",
+      "category": "rocks",
+      "name": "Saltern stepped ice",
+      "height": 0.48,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_022.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_022.png",
+      "card": [
+        0.732003,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "scarlet_rocks_023",
+      "category": "rocks",
+      "name": "Saltern clay mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_023.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_023.png",
+      "card": [
+        4.188938,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_024",
+      "category": "rocks",
+      "name": "Saltern travertine sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_024.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_024.png",
+      "card": [
+        1.245,
+        0.734043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Material condensing near an outlet accumulates in successive bulbous coats. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_025",
+      "category": "rocks",
+      "name": "Saltern ice twins",
+      "height": 0.91,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_025.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_025.png",
+      "card": [
+        1.034344,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "scarlet_rocks_026",
+      "category": "rocks",
+      "name": "Saltern limestone striated boss",
+      "height": 1.28,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_026.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_026.png",
+      "card": [
+        2.538013,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_027",
+      "category": "rocks",
+      "name": "Saltern sandstone scree cone",
+      "height": 1.36,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_027.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_027.png",
+      "card": [
+        5.541751,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_028",
+      "category": "rocks",
+      "name": "Saltern gypsum intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_028.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_028.png",
+      "card": [
+        9.613552,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_rocks_029",
+      "category": "rocks",
+      "name": "Saltern rime aggregate",
+      "height": 0.23,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_029.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_029.png",
+      "card": [
+        0.487066,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "scarlet_rocks_030",
+      "category": "rocks",
+      "name": "Saltern basalt shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/scarlet/rocks/scarlet_rocks_030.glb",
+      "sprite": "assets/planets/scarlet/rocks/scarlet_rocks_030.png",
+      "card": [
+        1.14526,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_001",
+      "category": "formations",
+      "name": "Saltern arch",
+      "height": 11.3743,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_001.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_001.png",
+      "card": [
+        28.679514,
+        12.100319
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_002",
+      "category": "formations",
+      "name": "Saltern rim crater",
+      "height": 2.2749,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_002.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_002.png",
+      "card": [
+        15.538389,
+        2.420106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.571,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_003",
+      "category": "formations",
+      "name": "Saltern needle",
+      "height": 21.8006,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_003.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_003.png",
+      "card": [
+        25.98843,
+        23.192127
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2742,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_004",
+      "category": "formations",
+      "name": "Saltern tiered basin",
+      "height": 3.8862,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_004.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_004.png",
+      "card": [
+        25.847183,
+        4.134255
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 4.391,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Successive episodes of filling and retreat mark nested levels on a basin wall. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_005",
+      "category": "formations",
+      "name": "Saltern slot canyon",
+      "height": 9.289,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_005.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_005.png",
+      "card": [
+        37.250481,
+        9.881914
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 10.497,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_006",
+      "category": "formations",
+      "name": "Saltern rim vent",
+      "height": 1.9905,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_006.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_006.png",
+      "card": [
+        4.124846,
+        2.117553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.249,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_007",
+      "category": "formations",
+      "name": "Saltern joint cave",
+      "height": 6.2558,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_007.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_007.png",
+      "card": [
+        16.320845,
+        6.655106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 7.069,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_008",
+      "category": "formations",
+      "name": "Saltern pressure ridge",
+      "height": 3.0331,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_008.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_008.png",
+      "card": [
+        8.571383,
+        3.226702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.14,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 3.427,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "scarlet_formations_009",
+      "category": "formations",
+      "name": "Saltern collapse sinkhole",
+      "height": 4.5497,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_009.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_009.png",
+      "card": [
+        18.086817,
+        4.840106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.141,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_010",
+      "category": "formations",
+      "name": "Saltern fracture swarm",
+      "height": 1.1753,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_010.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_010.png",
+      "card": [
+        5.125467,
+        1.250319
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 3.1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.328,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_011",
+      "category": "formations",
+      "name": "Saltern hoodoo",
+      "height": 7.962,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_011.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_011.png",
+      "card": [
+        11.901437,
+        8.470213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3438,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 8.997,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_012",
+      "category": "formations",
+      "name": "Saltern lobate tongue",
+      "height": 1.7441,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_012.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_012.png",
+      "card": [
+        7.379599,
+        1.855425
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.971,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_013",
+      "category": "formations",
+      "name": "Saltern fan apron",
+      "height": 0.7772,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_013.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_013.png",
+      "card": [
+        6.546341,
+        0.826809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.878,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_014",
+      "category": "formations",
+      "name": "Saltern nested caldera",
+      "height": 17.0614,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_014.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_014.png",
+      "card": [
+        99.075218,
+        18.150425
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_015",
+      "category": "formations",
+      "name": "Saltern mesa",
+      "height": 13.27,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_015.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_015.png",
+      "card": [
+        49.679554,
+        14.117022
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_016",
+      "category": "formations",
+      "name": "Saltern sawtooth divide",
+      "height": 19.9049,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_016.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_016.png",
+      "card": [
+        66.961792,
+        21.175425
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Offset joint sets leave pointed summits along a narrow drainage divide. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_017",
+      "category": "formations",
+      "name": "Saltern sastrugi",
+      "height": 0.218,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_017.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_017.png",
+      "card": [
+        6.288994,
+        0.231915
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.246,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "scarlet_formations_018",
+      "category": "formations",
+      "name": "Saltern terrace flight",
+      "height": 3.4123,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_018.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_018.png",
+      "card": [
+        16.614201,
+        3.630106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 3.856,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated changes of base level cut a staircase of exposed benches. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_019",
+      "category": "formations",
+      "name": "Saltern hollow cone",
+      "height": 7.3933,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_019.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_019.png",
+      "card": [
+        26.401114,
+        7.865213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 8.354,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_020",
+      "category": "formations",
+      "name": "Saltern sinuous channel",
+      "height": 2.7488,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_020.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_020.png",
+      "card": [
+        25.563816,
+        2.924255
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 3.106,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Flow focused into a shallow trough leaves two curving lateral levees. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_021",
+      "category": "formations",
+      "name": "Saltern slump blocks",
+      "height": 5.5923,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_021.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_021.png",
+      "card": [
+        22.32424,
+        5.949255
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 6.319,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_022",
+      "category": "formations",
+      "name": "Saltern buttress wall",
+      "height": 10.9951,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_022.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_022.png",
+      "card": [
+        40.959003,
+        11.696915
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_023",
+      "category": "formations",
+      "name": "Saltern dome field",
+      "height": 4.9288,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_023.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_023.png",
+      "card": [
+        21.400812,
+        5.243404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.57,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_024",
+      "category": "formations",
+      "name": "Saltern radial ejecta",
+      "height": 1.0426,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_024.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_024.png",
+      "card": [
+        7.996299,
+        1.109149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.178,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_025",
+      "category": "formations",
+      "name": "Saltern cleft tower",
+      "height": 15.6396,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_025.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_025.png",
+      "card": [
+        20.383488,
+        16.637873
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2998,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_026",
+      "category": "formations",
+      "name": "Saltern scalloped scarp",
+      "height": 6.1611,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_026.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_026.png",
+      "card": [
+        31.888916,
+        6.554362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 6.962,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_027",
+      "category": "formations",
+      "name": "Saltern frost polygons",
+      "height": 0.455,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_027.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_027.png",
+      "card": [
+        15.947169,
+        0.484043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.514,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "scarlet_formations_028",
+      "category": "formations",
+      "name": "Saltern talus chute",
+      "height": 2.9383,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_028.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_028.png",
+      "card": [
+        11.425601,
+        3.125851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.32,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_029",
+      "category": "formations",
+      "name": "Saltern pierced fin",
+      "height": 9.4785,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_029.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_029.png",
+      "card": [
+        40.621124,
+        10.083511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 10.711,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. Evaporation concentrates magnesium salts after halite forms."
+    },
+    {
+      "id": "scarlet_formations_030",
+      "category": "formations",
+      "name": "Saltern summit complex",
+      "height": 35.0706,
+      "model": "assets/planets/scarlet/formations/scarlet_formations_030.glb",
+      "sprite": "assets/planets/scarlet/formations/scarlet_formations_030.png",
+      "card": [
+        83.258736,
+        37.309147
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 273,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. Evaporation concentrates magnesium salts after halite forms."
+    }
+  ],
+  "normal": "assets/planets/scarlet/textures/normal.png",
+  "roughness": "assets/planets/scarlet/textures/roughness.png",
+  "albedo": "assets/planets/scarlet/textures/albedo.png"
+}

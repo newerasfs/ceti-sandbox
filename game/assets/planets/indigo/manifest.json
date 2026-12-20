@@ -1,0 +1,5337 @@
+{
+  "id": "indigo",
+  "profile": {
+    "referenceGravity": 1.34,
+    "bar": 1.37,
+    "kelvin": 283,
+    "solvent": "methane seep seawater",
+    "environment": "rift",
+    "context": "Methanotrophic consortia can draw chemical energy from seafloor seeps. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+  },
+  "rules": {
+    "cover": [
+      0.49,
+      1.05,
+      0.99
+    ],
+    "stone": 0.88,
+    "relief": 1.65,
+    "patch": 79,
+    "dominant": "Trench stilt tree",
+    "landmark": "Trench sastrugi",
+    "gravity": 1.34,
+    "air": 1.37,
+    "mode": "rift",
+    "growth": "antler",
+    "fracture": "column",
+    "dip": 0.72,
+    "roughness": 0.44,
+    "transmission": 0.63,
+    "aquatic": false
+  },
+  "atlas": "assets/planets/indigo/textures/impostors.png",
+  "assets": [
+    {
+      "id": "indigo_flora_001",
+      "category": "flora",
+      "name": "Trench starwort",
+      "height": 0.21,
+      "model": "assets/planets/indigo/flora/indigo_flora_001.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_001.png",
+      "card": [
+        0.296587,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.55,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          223.8,
+          342.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_002",
+      "category": "flora",
+      "name": "Trench cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/indigo/flora/indigo_flora_002.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_002.png",
+      "card": [
+        0.363445,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.77,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "forest",
+          "fen"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          223.8,
+          342.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_003",
+      "category": "flora",
+      "name": "Trench vault tree",
+      "height": 15.3898,
+      "model": "assets/planets/indigo/flora/indigo_flora_003.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_003.png",
+      "card": [
+        12.495888,
+        16.372128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0117,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 7.387,
+        "cluster": 1,
+        "kelvin": [
+          223.8,
+          342.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_004",
+      "category": "flora",
+      "name": "Trench ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/indigo/flora/indigo_flora_004.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_004.png",
+      "card": [
+        1.005982,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          223.8,
+          342.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_005",
+      "category": "flora",
+      "name": "Trench brush reed",
+      "height": 1.4847,
+      "model": "assets/planets/indigo/flora/indigo_flora_005.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_005.png",
+      "card": [
+        1.646208,
+        1.579468
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.89,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.1212,
+        "biomes": [
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.713,
+        "cluster": 3,
+        "kelvin": [
+          223.8,
+          342.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_006",
+      "category": "flora",
+      "name": "Trench scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/indigo/flora/indigo_flora_006.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_006.png",
+      "card": [
+        1.176007,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.32,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "upland",
+          "tundra"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          211.8,
+          330.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_007",
+      "category": "flora",
+      "name": "Trench fork scrub",
+      "height": 1.9011,
+      "model": "assets/planets/indigo/flora/indigo_flora_007.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_007.png",
+      "card": [
+        2.743447,
+        2.022447
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 295,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0947,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.913,
+        "cluster": 3,
+        "kelvin": [
+          235.8,
+          354.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_008",
+      "category": "flora",
+      "name": "Trench twining runner",
+      "height": 2.399,
+      "model": "assets/planets/indigo/flora/indigo_flora_008.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_008.png",
+      "card": [
+        2.557767,
+        2.552128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.72,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.075,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 1.152,
+        "cluster": 3,
+        "kelvin": [
+          223.8,
+          342.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_009",
+      "category": "flora",
+      "name": "Trench gill hood",
+      "height": 0.42,
+      "model": "assets/planets/indigo/flora/indigo_flora_009.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_009.png",
+      "card": [
+        1.490738,
+        0.446808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.87,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "forest",
+          "fen"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          223.8,
+          342.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0.095
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. A hypothetical luciferin reaction in damp gills could attract dispersers in low light. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_010",
+      "category": "flora",
+      "name": "Trench shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/indigo/flora/indigo_flora_010.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_010.png",
+      "card": [
+        1.876188,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.65,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          223.8,
+          342.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0.095
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. A hypothetical luciferin reaction in damp gills could attract dispersers in low light. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_011",
+      "category": "flora",
+      "name": "Trench antler reef",
+      "height": 1.2221,
+      "model": "assets/planets/indigo/flora/indigo_flora_011.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_011.png",
+      "card": [
+        1.705995,
+        1.300106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "reef",
+        "humidity": 0.92,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.1473,
+        "biomes": [
+          "basin",
+          "fen"
+        ],
+        "spacing": 0.587,
+        "cluster": 3,
+        "kelvin": [
+          223.8,
+          342.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_012",
+      "category": "flora",
+      "name": "Trench bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/indigo/flora/indigo_flora_012.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_012.png",
+      "card": [
+        1.568172,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.98,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.235,
+        "cluster": 7,
+        "kelvin": [
+          223.8,
+          342.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Gas chambers keep the radial colony at the illuminated fluid interface. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_013",
+      "category": "flora",
+      "name": "Trench barrel store",
+      "height": 0.93,
+      "model": "assets/planets/indigo/flora/indigo_flora_013.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_013.png",
+      "card": [
+        1.918565,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.12,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 295,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          235.8,
+          354.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_014",
+      "category": "flora",
+      "name": "Trench sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/indigo/flora/indigo_flora_014.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_014.png",
+      "card": [
+        1.992494,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.27,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 295,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          235.8,
+          354.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_015",
+      "category": "flora",
+      "name": "Trench lace fern",
+      "height": 0.84,
+      "model": "assets/planets/indigo/flora/indigo_flora_015.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_015.png",
+      "card": [
+        1.861208,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.83,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "fen",
+          "forest"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          223.8,
+          342.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_016",
+      "category": "flora",
+      "name": "Trench fan shrub",
+      "height": 2.1003,
+      "model": "assets/planets/indigo/flora/indigo_flora_016.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_016.png",
+      "card": [
+        5.03586,
+        2.234362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0857,
+        "biomes": [
+          "meadow"
+        ],
+        "spacing": 1.008,
+        "cluster": 3,
+        "kelvin": [
+          223.8,
+          342.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_017",
+      "category": "flora",
+      "name": "Trench spore mace",
+      "height": 0.52,
+      "model": "assets/planets/indigo/flora/indigo_flora_017.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_017.png",
+      "card": [
+        0.583927,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.52,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          223.8,
+          342.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_018",
+      "category": "flora",
+      "name": "Trench creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/indigo/flora/indigo_flora_018.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_018.png",
+      "card": [
+        1.960922,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.67,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          223.8,
+          342.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_019",
+      "category": "flora",
+      "name": "Trench cup trap",
+      "height": 0.79,
+      "model": "assets/planets/indigo/flora/indigo_flora_019.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_019.png",
+      "card": [
+        1.753635,
+        0.840425
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 295,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "specialist",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          235.8,
+          354.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_020",
+      "category": "flora",
+      "name": "Trench needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/indigo/flora/indigo_flora_020.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_020.png",
+      "card": [
+        0.279243,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.28,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          211.8,
+          330.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_021",
+      "category": "flora",
+      "name": "Trench pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/indigo/flora/indigo_flora_021.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_021.png",
+      "card": [
+        1.013285,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "meadow"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          223.8,
+          342.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_022",
+      "category": "flora",
+      "name": "Trench bead vine",
+      "height": 1.0139,
+      "model": "assets/planets/indigo/flora/indigo_flora_022.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_022.png",
+      "card": [
+        1.145781,
+        1.078617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shade",
+        "humidity": 0.76,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1775,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 0.487,
+        "cluster": 3,
+        "kelvin": [
+          223.8,
+          342.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_023",
+      "category": "flora",
+      "name": "Trench plate reef",
+      "height": 0.64,
+      "model": "assets/planets/indigo/flora/indigo_flora_023.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_023.png",
+      "card": [
+        4.422967,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.96,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 1.28,
+        "cluster": 7,
+        "kelvin": [
+          223.8,
+          342.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_024",
+      "category": "flora",
+      "name": "Trench stilt tree",
+      "height": 5.6128,
+      "model": "assets/planets/indigo/flora/indigo_flora_024.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_024.png",
+      "card": [
+        3.926562,
+        5.971064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "shore",
+        "humidity": 0.8,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0321,
+        "biomes": [
+          "shore",
+          "fen"
+        ],
+        "spacing": 2.694,
+        "cluster": 3,
+        "kelvin": [
+          223.8,
+          342.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_025",
+      "category": "flora",
+      "name": "Trench spire conifer",
+      "height": 11.7687,
+      "model": "assets/planets/indigo/flora/indigo_flora_025.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_025.png",
+      "card": [
+        6.486169,
+        12.519894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.45,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0153,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 5.649,
+        "cluster": 1,
+        "kelvin": [
+          211.8,
+          330.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_026",
+      "category": "flora",
+      "name": "Trench parasol tree",
+      "height": 8.1475,
+      "model": "assets/planets/indigo/flora/indigo_flora_026.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_026.png",
+      "card": [
+        8.023293,
+        8.667553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "arid",
+        "humidity": 0.3,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 295,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0221,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 3.911,
+        "cluster": 1,
+        "kelvin": [
+          235.8,
+          354.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_027",
+      "category": "flora",
+      "name": "Trench pendant tree",
+      "height": 9.9581,
+      "model": "assets/planets/indigo/flora/indigo_flora_027.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_027.png",
+      "card": [
+        7.809388,
+        10.593723
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.81,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0181,
+        "biomes": [
+          "fen"
+        ],
+        "spacing": 4.78,
+        "cluster": 1,
+        "kelvin": [
+          223.8,
+          342.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_028",
+      "category": "flora",
+      "name": "Trench screw tree",
+      "height": 6.6991,
+      "model": "assets/planets/indigo/flora/indigo_flora_028.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_028.png",
+      "card": [
+        6.08672,
+        7.126702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.48,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0269,
+        "biomes": [
+          "upland",
+          "meadow"
+        ],
+        "spacing": 3.216,
+        "cluster": 1,
+        "kelvin": [
+          211.8,
+          330.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_029",
+      "category": "flora",
+      "name": "Trench buttress elder",
+      "height": 28.9691,
+      "model": "assets/planets/indigo/flora/indigo_flora_029.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_029.png",
+      "card": [
+        28.539137,
+        30.818193
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.74,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.0062,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          223.8,
+          342.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_flora_030",
+      "category": "flora",
+      "name": "Trench nursery clump",
+      "height": 3.8022,
+      "model": "assets/planets/indigo/flora/indigo_flora_030.glb",
+      "sprite": "assets/planets/indigo/flora/indigo_flora_030.png",
+      "card": [
+        2.184816,
+        4.044894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.61,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0473,
+        "biomes": [
+          "meadow",
+          "fen"
+        ],
+        "spacing": 1.825,
+        "cluster": 3,
+        "kelvin": [
+          223.8,
+          342.2
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. Methanotrophic consortia can draw chemical energy from seafloor seeps. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "indigo_rocks_001",
+      "category": "rocks",
+      "name": "Trench basalt pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_001.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_001.png",
+      "card": [
+        0.375592,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated contact during transport rounds loose fragments and sorts them into low clusters. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_002",
+      "category": "rocks",
+      "name": "Trench shale joint block",
+      "height": 1.45,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_002.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_002.png",
+      "card": [
+        2.444636,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.3878,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_003",
+      "category": "rocks",
+      "name": "Trench calcite prism group",
+      "height": 0.67,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_003.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_003.png",
+      "card": [
+        0.991285,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Growth from a supersaturated fluid exposes crystal faces on crowded parallel prisms. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_004",
+      "category": "rocks",
+      "name": "Trench schist rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_004.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_004.png",
+      "card": [
+        1.531731,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_005",
+      "category": "rocks",
+      "name": "Trench shale tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_005.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_005.png",
+      "card": [
+        3.622892,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_006",
+      "category": "rocks",
+      "name": "Trench pyrite split nodule",
+      "height": 0.81,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_006.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_006.png",
+      "card": [
+        1.652253,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_007",
+      "category": "rocks",
+      "name": "Trench calcite geode window",
+      "height": 1.1,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_007.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_007.png",
+      "card": [
+        1.533807,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystals grow inwards from the walls of a fluid or vapour filled cavity. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_008",
+      "category": "rocks",
+      "name": "Trench gypsum blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_008.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_008.png",
+      "card": [
+        0.611736,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_009",
+      "category": "rocks",
+      "name": "Trench basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_009.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_009.png",
+      "card": [
+        4.641013,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.3235,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_010",
+      "category": "rocks",
+      "name": "Trench pyrite vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_010.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_010.png",
+      "card": [
+        4.77667,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4069,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A contrasting infill traces tensile cracks across a fractured exposure. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_011",
+      "category": "rocks",
+      "name": "Trench carbonate concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_011.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_011.png",
+      "card": [
+        0.996361,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Cement or frost accretion around separate nuclei builds rounded nodules. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_012",
+      "category": "rocks",
+      "name": "Trench shale laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_012.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_012.png",
+      "card": [
+        7.776433,
+        1.914894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_013",
+      "category": "rocks",
+      "name": "Trench breccia breccia",
+      "height": 1.03,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_013.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_013.png",
+      "card": [
+        2.004618,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_014",
+      "category": "rocks",
+      "name": "Trench hoarfrost spray",
+      "height": 0.33,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_014.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_014.png",
+      "card": [
+        0.276544,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "indigo_rocks_015",
+      "category": "rocks",
+      "name": "Trench basalt block train",
+      "height": 2.23,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_015.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_015.png",
+      "card": [
+        7.103785,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_016",
+      "category": "rocks",
+      "name": "Trench mica flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_016.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_016.png",
+      "card": [
+        2.862999,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_017",
+      "category": "rocks",
+      "name": "Trench scoria porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_017.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_017.png",
+      "card": [
+        1.114494,
+        0.765957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 295,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_018",
+      "category": "rocks",
+      "name": "Trench barite radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_018.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_018.png",
+      "card": [
+        0.365783,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Competing plates nucleate at a shared centre and diverge as they grow. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_019",
+      "category": "rocks",
+      "name": "Trench slate fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_019.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_019.png",
+      "card": [
+        2.125556,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.2876,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_020",
+      "category": "rocks",
+      "name": "Trench chert banded lens",
+      "height": 0.89,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_020.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_020.png",
+      "card": [
+        2.143712,
+        0.946809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_021",
+      "category": "rocks",
+      "name": "Trench basalt rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_021.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_021.png",
+      "card": [
+        4.149041,
+        2.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.3927,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_022",
+      "category": "rocks",
+      "name": "Trench stepped ice",
+      "height": 0.48,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_022.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_022.png",
+      "card": [
+        0.98899,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "indigo_rocks_023",
+      "category": "rocks",
+      "name": "Trench mud mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_023.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_023.png",
+      "card": [
+        3.398106,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_024",
+      "category": "rocks",
+      "name": "Trench silica sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_024.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_024.png",
+      "card": [
+        1.148483,
+        0.734043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 295,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Material condensing near an outlet accumulates in successive bulbous coats. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_025",
+      "category": "rocks",
+      "name": "Trench ice twins",
+      "height": 0.91,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_025.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_025.png",
+      "card": [
+        0.617984,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "indigo_rocks_026",
+      "category": "rocks",
+      "name": "Trench schist striated boss",
+      "height": 1.28,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_026.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_026.png",
+      "card": [
+        2.347776,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_027",
+      "category": "rocks",
+      "name": "Trench basalt scree cone",
+      "height": 1.36,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_027.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_027.png",
+      "card": [
+        5.155018,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_028",
+      "category": "rocks",
+      "name": "Trench sulfide intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_028.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_028.png",
+      "card": [
+        13.103724,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_rocks_029",
+      "category": "rocks",
+      "name": "Trench rime aggregate",
+      "height": 0.23,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_029.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_029.png",
+      "card": [
+        0.431612,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "indigo_rocks_030",
+      "category": "rocks",
+      "name": "Trench quartzite shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/indigo/rocks/indigo_rocks_030.glb",
+      "sprite": "assets/planets/indigo/rocks/indigo_rocks_030.png",
+      "card": [
+        1.033144,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_001",
+      "category": "formations",
+      "name": "Trench arch",
+      "height": 11.186,
+      "model": "assets/planets/indigo/formations/indigo_formations_001.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_001.png",
+      "card": [
+        24.184326,
+        11.9
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_002",
+      "category": "formations",
+      "name": "Trench rim crater",
+      "height": 2.2372,
+      "model": "assets/planets/indigo/formations/indigo_formations_002.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_002.png",
+      "card": [
+        15.479248,
+        2.38
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.528,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_003",
+      "category": "formations",
+      "name": "Trench needle",
+      "height": 21.4399,
+      "model": "assets/planets/indigo/formations/indigo_formations_003.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_003.png",
+      "card": [
+        20.929855,
+        22.808403
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2245,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_004",
+      "category": "formations",
+      "name": "Trench tiered basin",
+      "height": 3.8219,
+      "model": "assets/planets/indigo/formations/indigo_formations_004.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_004.png",
+      "card": [
+        22.519669,
+        4.065851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 4.319,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Successive episodes of filling and retreat mark nested levels on a basin wall. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_005",
+      "category": "formations",
+      "name": "Trench slot canyon",
+      "height": 9.1353,
+      "model": "assets/planets/indigo/formations/indigo_formations_005.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_005.png",
+      "card": [
+        35.472786,
+        9.718404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 10.323,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_006",
+      "category": "formations",
+      "name": "Trench rim vent",
+      "height": 1.9576,
+      "model": "assets/planets/indigo/formations/indigo_formations_006.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_006.png",
+      "card": [
+        3.265049,
+        2.082553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 295,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.212,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_007",
+      "category": "formations",
+      "name": "Trench joint cave",
+      "height": 6.1523,
+      "model": "assets/planets/indigo/formations/indigo_formations_007.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_007.png",
+      "card": [
+        14.625861,
+        6.545
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 6.952,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_008",
+      "category": "formations",
+      "name": "Trench pressure ridge",
+      "height": 2.9829,
+      "model": "assets/planets/indigo/formations/indigo_formations_008.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_008.png",
+      "card": [
+        8.128569,
+        3.173298
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.14,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 3.371,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "indigo_formations_009",
+      "category": "formations",
+      "name": "Trench collapse sinkhole",
+      "height": 4.4744,
+      "model": "assets/planets/indigo/formations/indigo_formations_009.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_009.png",
+      "card": [
+        17.041231,
+        4.76
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.056,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_010",
+      "category": "formations",
+      "name": "Trench fracture swarm",
+      "height": 1.1559,
+      "model": "assets/planets/indigo/formations/indigo_formations_010.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_010.png",
+      "card": [
+        4.699297,
+        1.229681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.306,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_011",
+      "category": "formations",
+      "name": "Trench hoodoo",
+      "height": 7.8302,
+      "model": "assets/planets/indigo/formations/indigo_formations_011.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_011.png",
+      "card": [
+        9.083134,
+        8.33
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2668,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 8.848,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_012",
+      "category": "formations",
+      "name": "Trench lobate tongue",
+      "height": 1.7152,
+      "model": "assets/planets/indigo/formations/indigo_formations_012.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_012.png",
+      "card": [
+        6.62603,
+        1.824681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.938,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_013",
+      "category": "formations",
+      "name": "Trench fan apron",
+      "height": 0.7644,
+      "model": "assets/planets/indigo/formations/indigo_formations_013.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_013.png",
+      "card": [
+        5.851836,
+        0.813191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.864,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_014",
+      "category": "formations",
+      "name": "Trench nested caldera",
+      "height": 16.779,
+      "model": "assets/planets/indigo/formations/indigo_formations_014.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_014.png",
+      "card": [
+        84.436615,
+        17.849998
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 295,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_015",
+      "category": "formations",
+      "name": "Trench mesa",
+      "height": 13.0504,
+      "model": "assets/planets/indigo/formations/indigo_formations_015.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_015.png",
+      "card": [
+        44.048874,
+        13.883404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_016",
+      "category": "formations",
+      "name": "Trench sawtooth divide",
+      "height": 19.5756,
+      "model": "assets/planets/indigo/formations/indigo_formations_016.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_016.png",
+      "card": [
+        59.855007,
+        20.825106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Offset joint sets leave pointed summits along a narrow drainage divide. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_017",
+      "category": "formations",
+      "name": "Trench sastrugi",
+      "height": 0.2144,
+      "model": "assets/planets/indigo/formations/indigo_formations_017.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_017.png",
+      "card": [
+        5.678646,
+        0.228085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 3.1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.242,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "indigo_formations_018",
+      "category": "formations",
+      "name": "Trench terrace flight",
+      "height": 3.3558,
+      "model": "assets/planets/indigo/formations/indigo_formations_018.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_018.png",
+      "card": [
+        14.509144,
+        3.57
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 3.792,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated changes of base level cut a staircase of exposed benches. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_019",
+      "category": "formations",
+      "name": "Trench hollow cone",
+      "height": 7.2709,
+      "model": "assets/planets/indigo/formations/indigo_formations_019.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_019.png",
+      "card": [
+        22.908606,
+        7.735
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 295,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 8.216,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_020",
+      "category": "formations",
+      "name": "Trench sinuous channel",
+      "height": 2.7033,
+      "model": "assets/planets/indigo/formations/indigo_formations_020.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_020.png",
+      "card": [
+        24.467489,
+        2.875851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 3.055,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Flow focused into a shallow trough leaves two curving lateral levees. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_021",
+      "category": "formations",
+      "name": "Trench slump blocks",
+      "height": 5.4998,
+      "model": "assets/planets/indigo/formations/indigo_formations_021.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_021.png",
+      "card": [
+        23.281734,
+        5.850852
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 6.215,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_022",
+      "category": "formations",
+      "name": "Trench buttress wall",
+      "height": 10.8132,
+      "model": "assets/planets/indigo/formations/indigo_formations_022.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_022.png",
+      "card": [
+        38.224686,
+        11.503405
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_023",
+      "category": "formations",
+      "name": "Trench dome field",
+      "height": 4.8473,
+      "model": "assets/planets/indigo/formations/indigo_formations_023.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_023.png",
+      "card": [
+        20.911268,
+        5.156702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.477,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_024",
+      "category": "formations",
+      "name": "Trench radial ejecta",
+      "height": 1.0254,
+      "model": "assets/planets/indigo/formations/indigo_formations_024.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_024.png",
+      "card": [
+        7.190605,
+        1.090851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.159,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_025",
+      "category": "formations",
+      "name": "Trench cleft tower",
+      "height": 15.3808,
+      "model": "assets/planets/indigo/formations/indigo_formations_025.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_025.png",
+      "card": [
+        15.271066,
+        16.362553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2284,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_026",
+      "category": "formations",
+      "name": "Trench scalloped scarp",
+      "height": 6.0591,
+      "model": "assets/planets/indigo/formations/indigo_formations_026.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_026.png",
+      "card": [
+        30.772116,
+        6.445851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 283,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 6.847,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_027",
+      "category": "formations",
+      "name": "Trench frost polygons",
+      "height": 0.4474,
+      "model": "assets/planets/indigo/formations/indigo_formations_027.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_027.png",
+      "card": [
+        14.843215,
+        0.475957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.506,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "indigo_formations_028",
+      "category": "formations",
+      "name": "Trench talus chute",
+      "height": 2.8897,
+      "model": "assets/planets/indigo/formations/indigo_formations_028.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_028.png",
+      "card": [
+        10.075614,
+        3.074149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.265,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_029",
+      "category": "formations",
+      "name": "Trench pierced fin",
+      "height": 9.3217,
+      "model": "assets/planets/indigo/formations/indigo_formations_029.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_029.png",
+      "card": [
+        33.816673,
+        9.916702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 10.534,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    },
+    {
+      "id": "indigo_formations_030",
+      "category": "formations",
+      "name": "Trench summit complex",
+      "height": 34.4903,
+      "model": "assets/planets/indigo/formations/indigo_formations_030.glb",
+      "sprite": "assets/planets/indigo/formations/indigo_formations_030.png",
+      "card": [
+        62.913731,
+        36.691807
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 271,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.4195,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. Faults channel methane and microbial alkalinity encourages carbonate cementation."
+    }
+  ],
+  "normal": "assets/planets/indigo/textures/normal.png",
+  "roughness": "assets/planets/indigo/textures/roughness.png",
+  "albedo": "assets/planets/indigo/textures/albedo.png"
+}

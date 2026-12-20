@@ -1,0 +1,5351 @@
+{
+  "id": "oceanic",
+  "profile": {
+    "referenceGravity": 1.26,
+    "bar": 1.3,
+    "kelvin": 292,
+    "solvent": "seawater",
+    "environment": "sea",
+    "context": "Buoyant chambers support floating colonies above nutrient-poor deep water. Isolated volcanic summits expose pillow basalt and carbonate caps."
+  },
+  "rules": {
+    "cover": [
+      0.72,
+      1.35,
+      1.12
+    ],
+    "stone": 0.51,
+    "relief": 0.89,
+    "patch": 73,
+    "dominant": "Drift stilt tree",
+    "landmark": "Drift needle",
+    "gravity": 1.26,
+    "air": 1.3,
+    "mode": "sea",
+    "growth": "cup",
+    "fracture": "reef",
+    "dip": 0.23,
+    "roughness": 0.47,
+    "transmission": 0.74,
+    "aquatic": true
+  },
+  "atlas": "assets/planets/oceanic/textures/impostors.png",
+  "assets": [
+    {
+      "id": "oceanic_flora_001",
+      "category": "flora",
+      "name": "Drift starwort",
+      "height": 0.21,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_001.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_001.png",
+      "card": [
+        0.258067,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.55,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.07000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_002",
+      "category": "flora",
+      "name": "Drift cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_002.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_002.png",
+      "card": [
+        0.261435,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.77,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "forest",
+          "fen"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.29000000000000004,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_003",
+      "category": "flora",
+      "name": "Drift vault tree",
+      "height": 15.7153,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_003.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_003.png",
+      "card": [
+        13.045761,
+        16.718405
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0115,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 7.543,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.16000000000000003,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_004",
+      "category": "flora",
+      "name": "Drift ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_004.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_004.png",
+      "card": [
+        0.766937,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.88
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_005",
+      "category": "flora",
+      "name": "Drift brush reed",
+      "height": 1.5161,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_005.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_005.png",
+      "card": [
+        1.438043,
+        1.612872
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.89,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "specialist",
+        "collision": 0.052,
+        "flex": 0.1187,
+        "biomes": [
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.728,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.41000000000000003,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_006",
+      "category": "flora",
+      "name": "Drift scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_006.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_006.png",
+      "card": [
+        0.782151,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.32,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "upland",
+          "tundra"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          252,
+          332
+        ],
+        "wet": [
+          0,
+          0.8
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_007",
+      "category": "flora",
+      "name": "Drift fork scrub",
+      "height": 1.9413,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_007.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_007.png",
+      "card": [
+        2.647477,
+        2.065213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 304,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0927,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.932,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.71
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_008",
+      "category": "flora",
+      "name": "Drift twining runner",
+      "height": 2.4497,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_008.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_008.png",
+      "card": [
+        2.393701,
+        2.606064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.72,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0735,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 1.176,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.24,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_009",
+      "category": "flora",
+      "name": "Drift gill hood",
+      "height": 0.42,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_009.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_009.png",
+      "card": [
+        0.867318,
+        0.446808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.87,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "forest",
+          "fen"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.39,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_010",
+      "category": "flora",
+      "name": "Drift shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_010.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_010.png",
+      "card": [
+        1.597967,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.65,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.17000000000000004,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_011",
+      "category": "flora",
+      "name": "Drift antler reef",
+      "height": 1.248,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_011.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_011.png",
+      "card": [
+        1.661383,
+        1.32766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "reef",
+        "humidity": 0.92,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": true,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.1442,
+        "biomes": [
+          "shelf"
+        ],
+        "spacing": 2.4,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.44000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0,
+        "depth": [
+          0.12,
+          1.5
+        ],
+        "exposure": 0.55
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_012",
+      "category": "flora",
+      "name": "Drift bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_012.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_012.png",
+      "card": [
+        1.046345,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.98,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": true,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "shelf"
+        ],
+        "spacing": 2.4,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.5,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0,
+        "depth": [
+          0.12,
+          3.8
+        ],
+        "exposure": 0.55
+      },
+      "rationale": "Gas chambers keep the radial colony at the illuminated fluid interface. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_013",
+      "category": "flora",
+      "name": "Drift barrel store",
+      "height": 0.93,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_013.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_013.png",
+      "card": [
+        1.623238,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.12,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 304,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.6
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_014",
+      "category": "flora",
+      "name": "Drift sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_014.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_014.png",
+      "card": [
+        1.387195,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.27,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 304,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.75
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_015",
+      "category": "flora",
+      "name": "Drift lace fern",
+      "height": 0.84,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_015.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_015.png",
+      "card": [
+        1.798578,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.83,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "fen",
+          "forest"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.35,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_016",
+      "category": "flora",
+      "name": "Drift fan shrub",
+      "height": 2.1447,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_016.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_016.png",
+      "card": [
+        4.634601,
+        2.281596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "drift",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.0839,
+        "biomes": [
+          "meadow"
+        ],
+        "spacing": 1.029,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.94
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_017",
+      "category": "flora",
+      "name": "Drift spore mace",
+      "height": 0.52,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_017.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_017.png",
+      "card": [
+        0.687551,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.52,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.040000000000000036,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_018",
+      "category": "flora",
+      "name": "Drift creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_018.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_018.png",
+      "card": [
+        1.560981,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.67,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.19000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_019",
+      "category": "flora",
+      "name": "Drift cup trap",
+      "height": 0.79,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_019.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_019.png",
+      "card": [
+        1.443296,
+        0.840426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 304,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.16000000000000003,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_020",
+      "category": "flora",
+      "name": "Drift needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_020.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_020.png",
+      "card": [
+        0.241107,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.28,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          252,
+          332
+        ],
+        "wet": [
+          0,
+          0.76
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_021",
+      "category": "flora",
+      "name": "Drift pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_021.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_021.png",
+      "card": [
+        0.927273,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "meadow"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.010000000000000009,
+          0.97
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_022",
+      "category": "flora",
+      "name": "Drift bead vine",
+      "height": 1.0354,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_022.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_022.png",
+      "card": [
+        1.038017,
+        1.101489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shade",
+        "humidity": 0.76,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1738,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 0.497,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.28,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_023",
+      "category": "flora",
+      "name": "Drift plate reef",
+      "height": 0.64,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_023.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_023.png",
+      "card": [
+        2.842775,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.96,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": true,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "shore",
+          "shelf"
+        ],
+        "spacing": 2.4,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.48,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0,
+        "depth": [
+          0.12,
+          1.5
+        ],
+        "exposure": 0.55
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_024",
+      "category": "flora",
+      "name": "Drift stilt tree",
+      "height": 5.7315,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_024.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_024.png",
+      "card": [
+        4.222518,
+        6.097341
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "drift",
+        "humidity": 0.8,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [],
+        "afloat": false,
+        "role": "specialist",
+        "collision": 0,
+        "flex": 0.0314,
+        "biomes": [
+          "shore",
+          "fen"
+        ],
+        "spacing": 2.751,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.32000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_025",
+      "category": "flora",
+      "name": "Drift spire conifer",
+      "height": 12.0176,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_025.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_025.png",
+      "card": [
+        5.470346,
+        12.784681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.45,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.015,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 5.768,
+        "cluster": 1,
+        "kelvin": [
+          252,
+          332
+        ],
+        "wet": [
+          0,
+          0.9299999999999999
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_026",
+      "category": "flora",
+      "name": "Drift parasol tree",
+      "height": 8.3199,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_026.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_026.png",
+      "card": [
+        9.227703,
+        8.850957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "arid",
+        "humidity": 0.3,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 304,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0216,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 3.994,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.78
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_027",
+      "category": "flora",
+      "name": "Drift pendant tree",
+      "height": 10.1687,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_027.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_027.png",
+      "card": [
+        8.018208,
+        10.817766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.81,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0177,
+        "biomes": [
+          "fen"
+        ],
+        "spacing": 4.881,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.33000000000000007,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_028",
+      "category": "flora",
+      "name": "Drift screw tree",
+      "height": 6.8408,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_028.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_028.png",
+      "card": [
+        4.971518,
+        7.277447
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "drift",
+        "humidity": 0.48,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.0263,
+        "biomes": [
+          "upland",
+          "meadow"
+        ],
+        "spacing": 3.284,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.96
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_029",
+      "category": "flora",
+      "name": "Drift buttress elder",
+      "height": 29.5818,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_029.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_029.png",
+      "card": [
+        30.319532,
+        31.470001
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.74,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.0061,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.26,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_flora_030",
+      "category": "flora",
+      "name": "Drift nursery clump",
+      "height": 3.8826,
+      "model": "assets/planets/oceanic/flora/oceanic_flora_030.glb",
+      "sprite": "assets/planets/oceanic/flora/oceanic_flora_030.png",
+      "card": [
+        2.062485,
+        4.130425
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.61,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0464,
+        "biomes": [
+          "meadow",
+          "fen"
+        ],
+        "spacing": 1.864,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.13,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. Buoyant chambers support floating colonies above nutrient-poor deep water. Cupped growth channels suspended material toward the colony."
+    },
+    {
+      "id": "oceanic_rocks_001",
+      "category": "rocks",
+      "name": "Drift coralline pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_001.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_001.png",
+      "card": [
+        0.486299,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated contact during transport rounds loose fragments and sorts them into low clusters. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_002",
+      "category": "rocks",
+      "name": "Drift basalt joint block",
+      "height": 1.45,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_002.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_002.png",
+      "card": [
+        2.617067,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4151,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_003",
+      "category": "rocks",
+      "name": "Drift calcite prism group",
+      "height": 0.67,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_003.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_003.png",
+      "card": [
+        0.957011,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Growth from a supersaturated fluid exposes crystal faces on crowded parallel prisms. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_004",
+      "category": "rocks",
+      "name": "Drift tuff rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_004.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_004.png",
+      "card": [
+        1.774299,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_005",
+      "category": "rocks",
+      "name": "Drift chalk tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_005.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_005.png",
+      "card": [
+        4.516889,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_006",
+      "category": "rocks",
+      "name": "Drift flint split nodule",
+      "height": 0.81,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_006.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_006.png",
+      "card": [
+        2.308608,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_007",
+      "category": "rocks",
+      "name": "Drift calcite geode window",
+      "height": 1.1,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_007.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_007.png",
+      "card": [
+        1.693671,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystals grow inwards from the walls of a fluid or vapour filled cavity. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_008",
+      "category": "rocks",
+      "name": "Drift gypsum blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_008.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_008.png",
+      "card": [
+        0.69302,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_009",
+      "category": "rocks",
+      "name": "Drift basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_009.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_009.png",
+      "card": [
+        5.830744,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4064,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_010",
+      "category": "rocks",
+      "name": "Drift silica vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_010.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_010.png",
+      "card": [
+        4.863964,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4143,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A contrasting infill traces tensile cracks across a fractured exposure. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_011",
+      "category": "rocks",
+      "name": "Drift limestone concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_011.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_011.png",
+      "card": [
+        1.516749,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Cement or frost accretion around separate nuclei builds rounded nodules. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_012",
+      "category": "rocks",
+      "name": "Drift chalk laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_012.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_012.png",
+      "card": [
+        6.020782,
+        1.914894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_013",
+      "category": "rocks",
+      "name": "Drift breccia breccia",
+      "height": 1.03,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_013.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_013.png",
+      "card": [
+        1.85503,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_014",
+      "category": "rocks",
+      "name": "Drift hoarfrost spray",
+      "height": 0.33,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_014.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_014.png",
+      "card": [
+        0.402562,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "oceanic_rocks_015",
+      "category": "rocks",
+      "name": "Drift tuff block train",
+      "height": 2.23,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_015.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_015.png",
+      "card": [
+        8.929396,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_016",
+      "category": "rocks",
+      "name": "Drift shell flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_016.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_016.png",
+      "card": [
+        2.498739,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_017",
+      "category": "rocks",
+      "name": "Drift scoria porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_017.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_017.png",
+      "card": [
+        1.175927,
+        0.765958
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 304,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_018",
+      "category": "rocks",
+      "name": "Drift calcite radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_018.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_018.png",
+      "card": [
+        0.417446,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Competing plates nucleate at a shared centre and diverge as they grow. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_019",
+      "category": "rocks",
+      "name": "Drift basalt fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_019.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_019.png",
+      "card": [
+        2.693262,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.3644,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_020",
+      "category": "rocks",
+      "name": "Drift chert banded lens",
+      "height": 0.89,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_020.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_020.png",
+      "card": [
+        1.996181,
+        0.946809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_021",
+      "category": "rocks",
+      "name": "Drift limestone rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_021.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_021.png",
+      "card": [
+        4.057197,
+        2.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.384,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_022",
+      "category": "rocks",
+      "name": "Drift stepped ice",
+      "height": 0.48,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_022.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_022.png",
+      "card": [
+        0.960934,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "oceanic_rocks_023",
+      "category": "rocks",
+      "name": "Drift carbonate mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_023.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_023.png",
+      "card": [
+        4.290712,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_024",
+      "category": "rocks",
+      "name": "Drift silica sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_024.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_024.png",
+      "card": [
+        1.197593,
+        0.734043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 304,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Material condensing near an outlet accumulates in successive bulbous coats. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_025",
+      "category": "rocks",
+      "name": "Drift ice twins",
+      "height": 0.91,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_025.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_025.png",
+      "card": [
+        0.649376,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "oceanic_rocks_026",
+      "category": "rocks",
+      "name": "Drift chalk striated boss",
+      "height": 1.28,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_026.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_026.png",
+      "card": [
+        2.250182,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_027",
+      "category": "rocks",
+      "name": "Drift limestone scree cone",
+      "height": 1.36,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_027.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_027.png",
+      "card": [
+        5.721534,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_028",
+      "category": "rocks",
+      "name": "Drift basalt intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_028.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_028.png",
+      "card": [
+        13.351334,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_rocks_029",
+      "category": "rocks",
+      "name": "Drift rime aggregate",
+      "height": 0.23,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_029.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_029.png",
+      "card": [
+        0.453349,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "oceanic_rocks_030",
+      "category": "rocks",
+      "name": "Drift basalt shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/oceanic/rocks/oceanic_rocks_030.glb",
+      "sprite": "assets/planets/oceanic/rocks/oceanic_rocks_030.png",
+      "card": [
+        1.099252,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_001",
+      "category": "formations",
+      "name": "Drift arch",
+      "height": 11.3525,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_001.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_001.png",
+      "card": [
+        27.092867,
+        12.077127
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_002",
+      "category": "formations",
+      "name": "Drift rim crater",
+      "height": 2.2705,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_002.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_002.png",
+      "card": [
+        15.550888,
+        2.415426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.566,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_003",
+      "category": "formations",
+      "name": "Drift needle",
+      "height": 21.759,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_003.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_003.png",
+      "card": [
+        25.051073,
+        23.147873
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.21700000000000003,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2648,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_004",
+      "category": "formations",
+      "name": "Drift tiered basin",
+      "height": 3.8788,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_004.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_004.png",
+      "card": [
+        25.450222,
+        4.126383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 4.383,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Successive episodes of filling and retreat mark nested levels on a basin wall. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_005",
+      "category": "formations",
+      "name": "Drift slot canyon",
+      "height": 9.2712,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_005.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_005.png",
+      "card": [
+        40.038406,
+        9.862979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 10.476,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_006",
+      "category": "formations",
+      "name": "Drift rim vent",
+      "height": 1.9867,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_006.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_006.png",
+      "card": [
+        3.801991,
+        2.113511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 304,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.245,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_007",
+      "category": "formations",
+      "name": "Drift joint cave",
+      "height": 6.2439,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_007.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_007.png",
+      "card": [
+        16.521297,
+        6.642447
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 7.056,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_008",
+      "category": "formations",
+      "name": "Drift pressure ridge",
+      "height": 3.0273,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_008.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_008.png",
+      "card": [
+        8.610274,
+        3.220532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.14,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 3.421,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "oceanic_formations_009",
+      "category": "formations",
+      "name": "Drift collapse sinkhole",
+      "height": 4.541,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_009.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_009.png",
+      "card": [
+        20.283489,
+        4.830851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.131,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_010",
+      "category": "formations",
+      "name": "Drift fracture swarm",
+      "height": 1.1731,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_010.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_010.png",
+      "card": [
+        5.058577,
+        1.247979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.326,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_011",
+      "category": "formations",
+      "name": "Drift hoodoo",
+      "height": 7.9468,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_011.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_011.png",
+      "card": [
+        11.966125,
+        8.454042
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3463,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 8.98,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_012",
+      "category": "formations",
+      "name": "Drift lobate tongue",
+      "height": 1.7407,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_012.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_012.png",
+      "card": [
+        7.496845,
+        1.851809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.967,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_013",
+      "category": "formations",
+      "name": "Drift fan apron",
+      "height": 0.7758,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_013.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_013.png",
+      "card": [
+        7.6416,
+        0.825319
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.877,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_014",
+      "category": "formations",
+      "name": "Drift nested caldera",
+      "height": 17.0288,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_014.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_014.png",
+      "card": [
+        95.604385,
+        18.115744
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 304,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_015",
+      "category": "formations",
+      "name": "Drift mesa",
+      "height": 13.2446,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_015.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_015.png",
+      "card": [
+        47.696865,
+        14.09
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_016",
+      "category": "formations",
+      "name": "Drift sawtooth divide",
+      "height": 19.8669,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_016.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_016.png",
+      "card": [
+        65.123032,
+        21.135
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Offset joint sets leave pointed summits along a narrow drainage divide. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_017",
+      "category": "formations",
+      "name": "Drift sastrugi",
+      "height": 0.2176,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_017.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_017.png",
+      "card": [
+        6.441708,
+        0.231489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.246,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "oceanic_formations_018",
+      "category": "formations",
+      "name": "Drift terrace flight",
+      "height": 3.4058,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_018.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_018.png",
+      "card": [
+        16.781532,
+        3.623192
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 3.849,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated changes of base level cut a staircase of exposed benches. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_019",
+      "category": "formations",
+      "name": "Drift hollow cone",
+      "height": 7.3791,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_019.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_019.png",
+      "card": [
+        25.036865,
+        7.850106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 304,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 8.338,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_020",
+      "category": "formations",
+      "name": "Drift sinuous channel",
+      "height": 2.7435,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_020.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_020.png",
+      "card": [
+        24.576838,
+        2.918617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 3.1,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Flow focused into a shallow trough leaves two curving lateral levees. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_021",
+      "category": "formations",
+      "name": "Drift slump blocks",
+      "height": 5.5817,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_021.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_021.png",
+      "card": [
+        24.53021,
+        5.937979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 6.307,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_022",
+      "category": "formations",
+      "name": "Drift buttress wall",
+      "height": 10.9741,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_022.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_022.png",
+      "card": [
+        43.114765,
+        11.674575
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_023",
+      "category": "formations",
+      "name": "Drift dome field",
+      "height": 4.9194,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_023.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_023.png",
+      "card": [
+        21.063042,
+        5.233405
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.559,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_024",
+      "category": "formations",
+      "name": "Drift radial ejecta",
+      "height": 1.0406,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_024.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_024.png",
+      "card": [
+        7.897811,
+        1.107021
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.176,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_025",
+      "category": "formations",
+      "name": "Drift cleft tower",
+      "height": 15.6097,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_025.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_025.png",
+      "card": [
+        18.271881,
+        16.606066
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2692,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_026",
+      "category": "formations",
+      "name": "Drift scalloped scarp",
+      "height": 6.1493,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_026.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_026.png",
+      "card": [
+        30.097197,
+        6.541809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 292,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 6.949,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_027",
+      "category": "formations",
+      "name": "Drift frost polygons",
+      "height": 0.4541,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_027.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_027.png",
+      "card": [
+        15.5972,
+        0.483085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.513,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "oceanic_formations_028",
+      "category": "formations",
+      "name": "Drift talus chute",
+      "height": 2.9327,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_028.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_028.png",
+      "card": [
+        11.239371,
+        3.119894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.314,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_029",
+      "category": "formations",
+      "name": "Drift pierced fin",
+      "height": 9.4604,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_029.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_029.png",
+      "card": [
+        38.896851,
+        10.064255
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 10.69,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    },
+    {
+      "id": "oceanic_formations_030",
+      "category": "formations",
+      "name": "Drift summit complex",
+      "height": 35.0036,
+      "model": "assets/planets/oceanic/formations/oceanic_formations_030.glb",
+      "sprite": "assets/planets/oceanic/formations/oceanic_formations_030.png",
+      "card": [
+        72.790359,
+        37.237873
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 280,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. Isolated volcanic summits expose pillow basalt and carbonate caps."
+    }
+  ],
+  "normal": "assets/planets/oceanic/textures/normal.png",
+  "roughness": "assets/planets/oceanic/textures/roughness.png",
+  "albedo": "assets/planets/oceanic/textures/albedo.png"
+}

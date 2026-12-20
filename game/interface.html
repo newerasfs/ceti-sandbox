@@ -1,0 +1,390 @@
+<section id="launch" aria-label="Главное меню">
+ <div id="observatory" aria-hidden="true"><canvas id="skyPlate"></canvas><canvas id="worldPlate"></canvas><canvas id="nearPlate"></canvas></div>
+ <div class="deck">
+  <div class="identity">
+   <svg class="symbol" viewBox="0 0 62 46" aria-hidden="true">
+    <g transform="rotate(-32 31 23)">
+     <path fill="currentColor" stroke="none" d="M14 22a17 17 0 0 1 32  -7L42 17a13 13 0 0 0-24 5zM48 24A17 17 0 0 1 16 31L20 29a13 13 0 0 0 24-5z"/>
+     <path stroke-width="1.7" d="M12 17C-9 20-1 30 31 30S71 20 50 17"/>
+     <circle cx="47" cy="21" r="4.3" stroke="none" fill="var(--sun)"/>
+    </g>
+   </svg>
+   <span class="tele">Главное меню</span>
+  </div>
+  <div class="headKeys">
+   <button id="themeSwitch" aria-label="Музыка" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-8v6"/></svg></button>
+   <button id="menuFull" aria-label="На весь экран"><svg viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+  </div>
+  <div hidden id="fsNote" role="status"></div>
+ </div>
+ <div class="stage">
+  <div id="homeOrbit">
+   <h1 lang="en"><span class="titleText">Ceti Sandbox</span>
+    <svg viewBox="0 0 334 84" aria-hidden="true" class="ceti" fill="currentColor">
+     <path d="M91 18H39Q20 18 20 37V47Q20 66 39 66H91V83H37Q0 83 0 48V36Q0 1 37 1H91Z"/>
+     <path d="M110 1H195V18H110ZM110 34H187V50H110ZM110 66H195V83H110Z"/>
+     <path d="M212 1H299V18H265V83H245V18H212ZM314 1H334V83H314Z"/>
+    </svg>
+    <svg viewBox="0 0 334 26" class="sandbox" fill="currentColor" aria-hidden="true">
+     <path d="M26 1v3.7H8c-5.7 0-5.7 6.4 0 6.4h11c11.1 0 11.1 13.9 0 13.9H1v-3.7h18c5.7 0 5.7-6.5 0-6.5H8C-2.6 14.8-2.6 1 8 1z"/>
+     <path fill-rule="evenodd" d="M49 25 62 1h5l13 24h-4.9l-3-6H57l-3.2 6zm10-9.5h11.2L64.5 4.7z"/>
+     <path d="M103 25V1h4.2L126 19.5V1h4v24h-4.2L107 6.4V25z"/>
+     <path fill-rule="evenodd" d="M156 1h15q13 0 13 12t-13 12h-15zm4.2 3.7v16.6H171q8.6 0 8.6-8.3T171 4.7zM209 1h18q8 0 8 6.4 0 4-3.3 5.3 4.1 1.5 4.1 5.8 0 6.5-8.3 6.5H209zm4.2 3.6v6.5H227c5 0 5-6.5 0-6.5zm0 10v6.8h14c5.7 0 5.7-6.8 0-6.8zM258 13q0-12.5 12-12.5h6q12 0 12 12.5t-12 12.5h-6q-12 0-12-12.5zm4.3 0q0 8.8 8 8.8h5.4q8 0 8-8.8t-8-8.8h-5.4q-8 0-8 8.8z"/>
+     <path d="M305 1h5.5l9 9 9-9h5.3L322 12.8 334 25h-5.5l-9.2-9.4-9.3 9.4h-5.3l12-12.1z"/>
+    </svg>
+   </h1>
+   <div class="edition" lang="en">Astra 6.3</div>
+   <nav class="actions" aria-label="Действия">
+    <button id="startOrbit">
+     <svg viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3a1 1 0 0 1 1.55-.84l14 9a1 1 0 0 1 0 1.68l-14 9A1 1 0 0 1 5 21Z"/></svg>
+     <span id="startLabel">Начать игру</span>
+     <svg class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></svg>
+    </button>
+    <button data-panel="soundOrbit"><svg viewBox="0 0 24 24"><path d="M3 6h4m4 0h10M3 12h10m4 0h4M3 18h3m4 0h11"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg>Настройки</button>
+    <button data-panel="authors"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21v-1a7 5 0 0 1 14 0v1M16 4.5a3.75 3.75 0 0 1 0 7.2M18 15.5q4 1 4 5"/></svg>Авторы</button>
+    <button data-panel="communities"><svg viewBox="0 0 24 24"><path d="M19 11a8.4 7.5 0 0 1-10.7 6.7L3 20l1.3-5.2A8.4 7.5 0 1 1 19 11Z"/><path d="M21 13q1 2 0 4.5l.8 4-4.3-1.6q-2 .5-4-.4M7 10.7h.1m3.45 0h.1m3.45 0h.1" stroke-linecap="round"/></svg>Сообщества</button>
+   </nav>
+  </div>
+  <div id="subView" hidden>
+   <button id="backHome"><svg viewBox="0 0 24 24"><path d="M22 12H3m7-7-7 7 7 7"/></svg>Назад</button>
+   <h2 tabindex="-1" id="subTitle"></h2>
+   <div hidden id="soundOrbit">
+    <div id="mix">
+     <label>Музыка <output for="ambVol"></output><input id="ambVol" type="range" min="0" max="100" value="40"></label>
+     <label>Звуки интерфейса <output for="uiVol"></output><input id="uiVol" type="range" min="0" max="100" value="55"></label>
+    </div>
+    <label class="driftLabel">Движение камеры<input type="checkbox" id="drift"></label>
+   </div>
+   <ol hidden id="authors"><li>Francium</li><li>Claude</li><li>ChatGPT</li><li>Gemini</li></ol>
+   <div hidden id="communities"><a href="https://t.me/franfo" rel="noopener noreferrer" target="_blank">
+    <svg viewBox="0 0 24 24"><path d="M2 11 22 3l-4 18-7-5-4 3v-5zM7 14l9-6-5 8"/></svg>
+    <span>Telegram<small>@franfo</small></span><svg class="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+   </div>
+  </div>
+ </div>
+ <div class="foot">
+  <div class="clock tele"><i></i><time id="utc"></time> UTC</div>
+  <div class="caption">
+   <svg viewBox="0 0 38 38" aria-hidden="true"><path d="M1 12V4h8m20 0h8v8M1 26v8h8m20 0h8v-8"/><circle cx="19" cy="19" r="8"/><path d="M19 7v5m0 14v5M7 19h5m14 0h5"/><circle fill="var(--sun)" stroke="none" cx="19" cy="19" r="2.4"/></svg>
+   <div><strong id="objectName"></strong><small id="objectKind"></small></div>
+  </div>
+ </div>
+</section>
+<section id="departure" aria-label="Загрузка симуляции" hidden>
+ <div>
+  <svg viewBox="0 0 200 200" class="ephemeris" aria-hidden="true">
+   <circle cx="100" cy="100" r="96" stroke-dasharray="1 5.28"/>
+   <circle cx="100" cy="100" r="80"/><circle cx="100" cy="100" r="53"/><circle cx="100" cy="100" r="31"/>
+   <circle class="solar" cx="100" cy="100" r="12"/>
+   <g><circle cx="100" cy="20" r="4"/><circle cx="47" cy="100" r="6"/></g><g><circle cx="100" cy="131" r="3"/></g>
+  </svg>
+  <h2 tabindex="-1">Солнечная система</h2>
+  <div class="track"><div id="loadFill"></div></div>
+  <div class="steps"><span id="loadStep" role="status"></span><output id="loadPct"></output></div>
+  <button id="reloadApp" hidden>Вернуться в меню</button>
+ </div>
+</section>
+<canvas id="c"></canvas>
+<nav id="sr" class="hud gl bar" aria-label="Навигация">
+ <button class="b square" id="burger" data-ic="mn" data-a="browse" aria-controls="drawer" aria-expanded="false" aria-label="Обзор тел"></button>
+ <button class="b" id="mbt" data-a="menu" aria-label="Выбор системы">Солнечная система</button>
+</nav>
+<div class="hud bar gl" id="utilities">
+ <button class="b" id="maps" data-a="smap" aria-label="Карты">Карты</button>
+ <button class="b square" data-ic="se" data-a="search" aria-label="Поиск"></button>
+ <button id="hdt" class="b square" data-a="hide" aria-label="Скрыть интерфейс"></button>
+ <button id="stb" class="b square" data-a="settings" aria-label="Настройки"></button>
+</div>
+
+<div id="menu" class="hud gl" hidden>
+<button class="b" data-a="def">Солнечная система</button>
+<button class="b" data-a="emp">Пустая система</button>
+<button class="b" data-a="ran">Случайная система</button>
+</div>
+
+<div id="tools" class="hud gl" hidden data-snap="1">
+ <div id="th">
+  <button id="grip" class="b" data-a="snap" aria-label="Высота панели" title="Высота панели"><span></span><span></span></button>
+  <div class="tabs" aria-label="Инструменты">
+   <button class="b on" data-a="tabe" aria-pressed="true">Планета</button>
+   <button class="b" data-a="tabc" aria-pressed="false">Создание</button>
+  </div>
+ </div>
+ <div id="tsc" class="sc">
+  <div id="planet-tools">
+   <div id="planet-hint" class="notice" hidden><span></span><button class="b" data-a="smap">Открыть карту</button></div>
+   <section id="climate">
+    <button class="b section-toggle" data-a="climate" aria-expanded="true" aria-controls="climate-controls">Климат</button>
+    <div id="climate-controls">
+     <div class="r c2"><button class="b" data-a="heat">Нагреть</button><button class="b" data-a="cool">Охладить</button><button class="b" data-a="flood">Потоп</button><button class="b" data-a="noatm">Убрать атмосферу</button></div>
+     <p id="flood-hint" class="hint" hidden>У гиганта нет твёрдой поверхности для потопа.</p>
+     <label>Плотность атмосферы<input id="ad" type="range" min="0" max="3" step=".05" value="1"></label>
+     <label>Аэрозоли<input id="ah" type="range" min="0" max="3" step=".025" value="1"></label>
+     <div class="r c2"><label for="cloud-preset">Облачность</label>
+      <select class="b" id="cloud-preset">
+       <option value="auto">По климату</option>
+       <option value="cirrus">Перистые</option>
+       <option value="puffs">Кучевые</option>
+       <option value="fronts">Фронты</option>
+       <option value="storms">Циклоны</option>
+       <option value="cover">Сплошной покров</option>
+       <option value="clear">Без облаков</option>
+      </select>
+     </div>
+    </div>
+   </section>
+   <details>
+    <summary>Тело</summary>
+    <div>
+     <label>Размер<input id="zs" type="range" min=".5" max="2" step=".05" value="1"></label>
+     <div class="r c2"><button class="b" data-a="m5">Масса ×½</button><button class="b" data-a="m2">Масса ×2</button></div>
+     <label>Вращение<input id="rt" type="range" min="-3" max="3" step=".05" value=".35"></label>
+     <div class="r c3"><button class="b" data-a="ringt">Кольца</button><button class="b" data-a="moon">Спутник</button><button class="b" data-a="moons">3 спутника</button></div>
+     <div class="r c2" id="ring-controls">
+      <select class="b" id="ring-preset" aria-label="Профиль колец">
+       <option value="auto">Автоматический профиль</option>
+       <option value="ice">Ледяные полосы</option>
+       <option value="rock">Каменистый пояс</option>
+       <option value="narrow">Узкое кольцо</option>
+       <option value="tilted">Наклонное кольцо</option>
+      </select>
+      <button class="b" data-a="ringclose" disabled>Осмотреть кольца</button>
+      <button class="b" data-a="ringpass" style="grid-column:1/-1" hidden>Направить астероид в кольца</button>
+     </div>
+    </div>
+   </details>
+   <details>
+    <summary>Орбита</summary>
+    <div>
+     <p id="orbit-hint" class="hint" hidden>У планеты нет тела, вокруг которого можно менять орбиту.</p>
+     <div class="r c2"><button class="b" data-a="near">Ближе</button><button class="b" data-a="far">Дальше</button><button class="b" data-a="kick">Толчок</button><button class="b" data-a="stop">Остановить</button></div>
+    </div>
+   </details>
+   <section id="brushes" class="tool-section">
+    <div class="section-head"><h4>Кисти</h4><button class="b" data-a="clean">Очистить</button></div>
+    <div id="pal" class="r" aria-label="Кисти элементов"></div>
+    <div class="instrument">
+     <label>Радиус кисти <input id="brush-size" type="range" min="5" max="90" value="23"></label>
+     <label>Поток <input id="brush-flow" type="range" min="1" max="16" value="6"></label>
+     <label>Скорость <select class="b" id="brush-speed"><option value="inherit">С вращением</option><option value="zero">Покой в системе центра</option><option value="jet">Выброс по нормали</option></select></label>
+     <label>Выброс, м/с <input id="brush-jet" type="range" min="0" max="5000" value="300" step="10" oninput="this.nextElementSibling.value=this.value"><output>300</output></label>
+     <div class="r c2"><button class="b" id="brush-undo">Отменить</button><button class="b" id="brush-redo">Повторить</button></div>
+     <small>Частицы <output id="brush-count"></output> · Повторное нажатие отключает кисть</small>
+    </div>
+   </section>
+   <details>
+    <summary>Песочница</summary>
+    <div>
+     <label>Порог дробления<input id="fr" type="range" min=".2" max="3" step=".1" value="1"></label>
+     <button class="b" data-a="pgMode" aria-label="Режим сетки">Сетка</button>
+    </div>
+   </details>
+   <div class="danger-zone"><button class="b" data-a="smash">Разрушить</button></div>
+  </div>
+  <div id="create-tools" hidden>
+   <div id="segments" class="tabs" aria-label="Создание">
+    <button class="b on" data-a="segment" data-segment="planet" aria-pressed="true">Планета</button>
+    <button class="b" data-a="segment" data-segment="star" aria-pressed="false">Звезда</button>
+    <button class="b" data-a="segment" data-segment="launch" aria-pressed="false">Запуск</button>
+   </div>
+   <section id="create-planet" class="create-segment">
+    <label>Класс<select id="kd" class="b"><option value="rock">Каменная</option><option value="ocean">Океаническая</option><option value="gas">Газовый гигант</option><option value="ice">Ледяной гигант</option><option value="airless">Безатмосферная</option><option value="cryo">Титаноподобная</option></select></label>
+    <label id="titan-style" hidden>Дымка<select id="titan-profile" class="b"><option value="">Случайная</option></select></label>
+    <details>
+     <summary>Орбита и тело</summary>
+     <div>
+      <label>Расстояние (а. е.)<input id="ds" type="range" min=".1" max="40" step=".05" value="1"></label>
+      <label>Эксцентриситет<input id="ec" type="range" min="0" max=".7" step=".01" value=".02"></label>
+      <label>Наклонение (°)<input id="ic" type="range" min="0" max="60" step="1" value="2"></label>
+      <label>Радиус (R⊕)<input id="rs" type="range" min=".3" max="14" step=".1" value="1"></label>
+      <label>Вода (%)<input id="wt" type="range" min="0" max="100" step="1" value="50"></label>
+      <label><span>Заменить планету<small>Орбита сохранится</small></span><input id="rep" type="checkbox"></label>
+      <div id="replace-hint" class="notice" hidden><span>Для замены выберите планету.</span><button class="b" data-a="smap">Открыть карту</button></div>
+     </div>
+    </details>
+    <button class="b p primary" data-a="spawn">Создать планету</button>
+    <button class="b secondary" data-a="rnd">Случайная планета</button>
+   </section>
+   <section id="create-star" class="create-segment" hidden>
+    <label>Тип<select id="st" class="b"></select></label>
+    <label>Радиус звезды<input id="new-radius" type="range"><output id="new-radius-out"></output></label>
+    <p class="hint" id="new-range"></p>
+    <button class="b p primary" data-a="addstar">Создать звезду</button>
+    <button class="b secondary" data-a="swapStar">Заменить выбранное тело</button>
+    <p class="hint" id="companion-hint" hidden>При замене планеты новая звезда и её спутники перейдут на безопасную внешнюю орбиту.</p>
+   </section>
+   <section id="create-launch" class="create-segment" hidden>
+    <div id="launch-hint" class="notice" hidden><span>Выберите цель для запуска.</span><button class="b" data-a="smap">Открыть карту</button></div>
+    <label>Класс снаряда<select id="lkd" class="b"></select></label>
+    <details id="pgxLaunch">
+     <summary>Параметры удара</summary>
+     <div>
+      <label>Радиус (R⊕)<input id="pgxRadius" type="range" min=".01" max="3" step=".01" value=".075"></label>
+      <label>Скорость (v / vₑ)<input id="pgxSpeed" type="range" min="1" max="6" step=".05" value="1.25"></label>
+      <label>Угол удара (°)<input id="pgxAngle" type="range" min="0" max="80" step="1" value="35"></label>
+      <label>Замедлить удар<input id="pgxSlow" type="checkbox"></label>
+     </div>
+    </details>
+    <button class="b p primary" data-a="hurl">Запустить планету</button>
+    <details>
+     <summary>Сценарии столкновений</summary>
+     <div>
+      <p class="hint">Для каменистой цели. Каждая кнопка запускает новое тело. Для Земли начните с 5–10 минут за секунду.</p>
+      <div class="r c2"><button class="b" data-a="impactJoin">Слияние</button><button class="b" data-a="impactGraze">По касательной</button></div>
+      <div class="r c2"><button class="b" data-a="impactEject">Сильный удар</button><button class="b" data-a="impactStream">Приливный поток</button></div>
+     </div>
+    </details>
+    <details>
+     <summary>Другие запуски</summary>
+     <div>
+      <div class="r c2"><button class="b" data-a="comet">Комета</button><button class="b" data-a="shower">Астероиды</button><button class="b" data-a="rogue">Бродячая планета</button><button class="b" data-a="thr" aria-pressed="false">Ручной бросок</button></div>
+      <p class="hint">Для ручного броска проведите по космосу. Снаряд каменный.</p>
+      <div class="r c2"><button class="b" data-a="pgxMoon">Приливный разрыв</button><button class="b" data-a="pgxMars">Удар Марса</button></div>
+      <div id="impact-hint" class="notice" hidden><span>Для этих ударов выберите каменистую планету.</span><button class="b" data-a="smap">Открыть карту</button></div>
+     </div>
+    </details>
+   </section>
+  </div>
+ </div>
+</div>
+<div id="info" class="hud gl" hidden aria-label="Сведения об объекте">
+ <header id="ih">
+  <div id="identity"><div class="nm"></div><div class="cl"></div></div>
+  <button id="ia" class="b" data-a="imin" data-ic="cd" aria-label="Свернуть карточку"></button>
+  <button id="ix" class="b" data-a="cl" data-ic="x" aria-label="Закрыть карточку"></button>
+ </header>
+ <div id="isc" class="sc">
+  <div class="r va"><button class="b" data-a="vfree">Свободно</button><button class="b" data-a="vorb">Орбита</button><button class="b" data-a="vsurf" data-ic="vs" title="Посадка в точке под камерой">Посадка</button></div>
+  <div class="r vb"><button id="lk" class="b" data-a="lock">Открепить</button><button class="b" data-a="repl">Заменить</button><button class="b" data-a="rem">Удалить</button></div>
+  <div class="box prw"><div id="pr" class="r sc" hidden></div></div>
+  <div id="it"></div>
+  <div id="pp" hidden></div><div id="ss" hidden><p id="star-hint" class="hint" hidden></p></div>
+ </div>
+</div>
+<button id="info-chip" class="hud gl b" data-a="imin" hidden aria-label="Развернуть карточку" aria-controls="info">
+ <canvas width="112" height="112" aria-hidden="true"></canvas>
+ <span><span class="nm"></span><span class="cl"></span></span><i data-ic="up"></i>
+</button>
+<section id="mp" class="hud" hidden role="dialog" aria-modal="true" aria-labelledby="map-title">
+ <canvas id="mc" aria-label="Карта орбит. Перетаскивайте для перемещения, прокручивайте для масштаба." tabindex="0"></canvas>
+ <header class="gl bar" id="map-bar">
+  <button class="b square" id="map-burger" data-ic="mn" data-a="browse" aria-label="Обзор тел" aria-controls="drawer" aria-expanded="false"></button>
+  <h2 id="map-title">Карты</h2>
+  <button class="b square" data-ic="se" data-a="search" aria-label="Поиск на карте"></button>
+  <button class="b" data-ic="layers" data-a="layers" aria-label="Слои карты">Слои</button>
+  <button class="b square" data-a="closeMap" data-ic="x" aria-label="Закрыть карту"></button>
+ </header>
+ <div id="layers" class="gl sc" hidden></div>
+ <div class="gl bar" id="map-zoom">
+  <button class="b square" data-ic="plus" id="map-in" aria-label="Приблизить"></button>
+  <button class="b square" data-ic="minus" id="map-out" aria-label="Отдалить"></button>
+  <button class="b square" data-ic="target" id="map-fit" aria-label="Вся система"></button>
+  <button class="b square" data-ic="tilt" id="map-tilt" aria-label="Изменить наклон карты"></button>
+ </div>
+ <aside class="gl" id="map-info" hidden>
+  <header><div><h2 id="map-name"></h2><small id="map-type"></small></div>
+   <button class="b square" id="expand-details" data-ic="up" aria-label="Параметры тела"></button>
+   <button class="b square" id="deselect" data-ic="x" aria-label="Снять выделение"></button>
+  </header>
+  <div id="map-data" class="sc"><div id="parameters"></div>
+   <div class="r"><button class="b" id="map-moons">К спутникам</button><button class="b" id="map-rings">К кольцам</button></div>
+  </div>
+  <div class="r"><button class="b" id="map-center" data-ic="target">В центр</button><button class="b primary" id="travel" data-ic="go">Перелететь</button></div>
+ </aside>
+ <div id="scale"><span></span></div>
+ <div id="map-empty" hidden>В системе нет объектов</div>
+</section>
+<section class="hud" id="drawer" aria-label="Обзор тел" inert>
+ <button id="toHome" class="b gl" data-ic="al">В главное меню</button>
+ <div class="gl rail" id="primaries" role="group" aria-label="Основные тела"></div>
+ <div class="gl" id="satellites" hidden>
+  <button class="b" id="ancestor" data-ic="al"></button>
+  <div class="rail" id="moons" role="group" aria-label="Спутники"></div>
+ </div>
+</section>
+<div class="hud gl" id="finder" role="search" hidden>
+ <div class="bar"><input id="query" type="search" autocomplete="off" placeholder="Поиск по названию" aria-label="Название тела"><button class="b square" data-ic="x" data-a="search" aria-label="Закрыть поиск"></button></div>
+ <div class="sc" id="results"></div>
+</div>
+
+<div id="tb" class="hud gl" aria-label="Управление временем">
+ <button id="pb" class="b" data-a="pause" aria-label="Пауза"></button>
+ <button class="b square" data-a="slower" data-ic="minus" aria-label="Замедлить время"></button><div class="time-rate">
+  <label for="time-rate">Скорость времени</label>
+  <output id="time-value" for="time-rate" aria-live="off"></output>
+  <input id="time-rate" type="range" min="0" max="1" step=".0001" value=".43">
+ </div>
+ <button class="b square" data-a="faster" data-ic="plus" aria-label="Ускорить время"></button>
+</div>
+<div class="gl hud bar" id="actions">
+<button id="tbt" class="b" data-a="tools" aria-label="Инструменты" aria-controls="tools" aria-expanded="false">Инструменты</button>
+<button class="b" data-a="create" data-ic="plus" aria-label="Создание">Создать</button>
+</div>
+<div id="surface-hud" class="hud" hidden>
+ <button class="b gl" data-a="exitSurface">На орбиту</button>
+ <details id="ring-observer" hidden>
+  <summary class="b gl">Точка наблюдения</summary>
+  <form class="gl" id="ring-coordinates">
+   <label>Широта кольца, °<input id="ring-lat" type="number" step="any" min="-90" max="90" required></label>
+   <label>Долгота кольца, °<input id="ring-lon" type="number" step="any" min="-180" max="180" required></label>
+   <label>Высота, км<input id="ring-alt" type="number" step="any" min="0" required></label>
+   <button class="b" type="submit">Перейти к точке</button>
+  </form>
+ </details>
+</div>
+
+<dialog id="atlas-about"><form method="dialog"><button class="b" style="float:right">Закрыть</button></form>
+<h3>Об игре / Источники</h3>
+<p>Мозаики Европы и Каллисто · NASA/JPL/USGS, Voyager и Galileo. Церера и Веста · Dawn, NASA/JPL-Caltech/UCLA/MPS/DLR/IDA. Спутники Сатурна · Cassini, NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute. Реконструкции спутников Урана · ItzImcool, Paul Schenk, Ted Stryk и соавторы, CC BY-SA 4.0.</p>
+<p><a href="maps.html" target="_blank" rel="noopener">Таблица карт, разрешений и лицензий</a></p>
+<p>Карты используют равнопромежуточную цилиндрическую проекцию. Мозаики уменьшены и освещаются в реальном времени. Точные отметки высот не гарантируются. Пропуски и микрорельеф моделируются. Статус загрузки указан в карточке планеты.</p>
+<p>Земля, Луна, Марс, Венера и Меркурий · Solar System Scope и NASA. Спутники и гиганты · Celestia, NASA, JPL, USGS и авторы мозаик. На малых спутниках часть деталей дорисована.</p>
+<p>Для карт Урана, Плутона и Харона действуют некоммерческие лицензии. <a href="assets/CREDITS.txt">Все файлы, авторы и условия использования</a></p></dialog><dialog id="geo-site"><form id="geo-form">
+<h3>Координаты посадки</h3>
+<label>Широта, ° (север +)<input id="geo-lat" type="number" step="any" min="-90" max="90" required></label>
+<label>Долгота, ° (восток +)<input id="geo-lon" type="number" step="any" min="-180" max="180" required></label>
+<label>Высота над поверхностью, м<input id="geo-alt" type="number" step="any" min="0" max="9000000" required value="1.78"></label>
+<div id="geo-report"></div>
+<button class="b">К точке</button><button type="button" class="b" id="geo-auto">Найти площадку</button>
+<button type="button" class="b" id="geo-close">Закрыть</button>
+</form></dialog>
+<div id="field-status" class="gl hud" role="status" hidden></div>
+<div id="landing-status" class="gl hud" role="status" hidden>Подготовка посадки…</div>
+<div id="camera-grid" hidden></div><div id="stick-zone" aria-hidden="true" hidden><div id="stick"><i></i></div></div>
+<div id="cruise" class="hud gl" hidden role="group" aria-label="Управление полётом">
+ <div class="readouts">
+  <small id="nav-state">Полёт</small>
+  <output id="nav-alt" aria-label="Высота"></output>
+  <output id="nav-speed" aria-label="Предел скорости"></output>
+ </div>
+ <input id="nav-rate" aria-label="Предел скорости, м/с" type="range" min="0" max="1200" value="200" step="1">
+ <button class="b" id="geo-open" title="Координаты посадки"><span></span></button>
+</div>
+<canvas id="entry-fx" hidden aria-hidden="true"></canvas>
+
+<div id="sf" hidden></div><div id="ts" class="hud gl" role="status" hidden></div><div id="delete-toast" class="hud gl" hidden><span id="delete-message" role="status"></span><button class="b" data-a="undo">Отменить</button></div><div id="settings" class="hud gl" hidden role="dialog" aria-label="Настройки"><div id="sh"><b>Настройки</b><button class="b" id="sources-open">Источники</button><button class="b" data-a="settings" data-ic="x" aria-label="Закрыть"></button></div><div class="grp sc">
+ <label class="srow"><span class="ic" data-ic="ey"></span><span class="tx">Режим камеры</span><select id="render-mode" class="b" aria-label="Режим камеры" title="Переключить режим клавишей P"><option value="hdr">HDR</option><option value="photo">Фоторежим</option></select></label>
+ <label class="srow"><span class="ic" data-ic="layers"></span><span class="tx">Графика</span><select id="render-tier" class="b" aria-label="Качество графики"><option value="auto">Авто</option><option value="economy">Низкое</option><option value="balanced">Среднее</option><option value="high">Высокое</option><option value="ultra">Ультра</option></select></label>
+ <label class="srow"><span class="ic" data-ic="layers"></span><span class="tx">Сглаживание</span><select id="render-aa" class="b" aria-label="Сглаживание"><option value="auto">По качеству</option><option value="none">Без пост-AA</option><option value="fxaa">FXAA</option><option value="smaa">SMAA</option><option value="taa">TAA</option></select></label>
+ <label class="srow"><span class="ic" data-ic="layers"></span><span class="tx">MSAA</span><select id="render-msaa" class="b" aria-label="Мультисэмплинг"><option value="auto">По качеству</option><option value="0">Выкл.</option><option value="2">2×</option><option value="4">4×</option></select></label>
+ <label class="srow"><span class="ic" data-ic="layers"></span><span class="tx">Плотность объектов</span><select id="field-density" class="b"><option value="0">Выкл.</option><option value="0.45">Редко</option><option value="1" selected>Обычно</option><option value="1.45">Густо</option></select></label>
+ <label class="srow"><span class="ic" data-ic="ey"></span><span class="tx">Гипотезы о жизни<small>Реконструкции для экстремальных сред</small></span><input id="field-hypotheses" type="checkbox" checked></label>
+ <label id="photo-controls" for="photo-ev" hidden><span>Экспозиция</span><output id="photo-value" for="photo-ev"></output><input id="photo-ev" type="range" min="-6" max="6" step=".1" value="0"></label>
+<section class="instrument" id="camera-optics" hidden>
+<label>Автоэкспозиция по объекту <input type="checkbox" id="camera-auto" checked></label>
+<label>Поле зрения, ° <input id="camera-fov" type="range" min="10" max="110" step="1" value="50"><output>50</output></label>
+<label>Размытие вне фокуса <input id="camera-dof" type="range" min="0" max="14" step="0.5" value="0"><output>0</output></label>
+<label>Свечение <input id="camera-bloom" type="range" min="0" max="3" step="0.1" value="1"><output>1</output></label>
+<label>Блики <input id="camera-flare" type="range" min="0" max="3" step="0.1" value="1"><output>1</output></label>
+<label>Детали <input id="camera-detail" type="range" min="0" max="1" step="0.05" value="0.3"><output>0.3</output></label>
+<label>Виньетка <input id="camera-vignette" type="range" min="0" max="1" step="0.05" value="0.15"><output>0.15</output></label>
+<label>Зерно <input id="camera-grain" type="range" min="0" max="0.1" step="0.005" value="0"><output>0</output></label>
+<label>Холоднее / теплее <input id="camera-grade" type="range" min="-1" max="1" step="0.05" value="0"><output>0</output></label>
+<button id="camera-pick" class="b">Выбрать точку фокуса</button>
+<label>Размытие при движении <input id="camera-motion" type="checkbox"></label>
+<label>Сетка третей <input id="camera-thirds" type="checkbox"></label>
+<button id="camera-hide" class="b">Скрыть интерфейс</button>
+<label>Длинная сторона <select id="camera-resolution" class="b"><option>1920</option><option>2560</option><option>3840</option></select></label>
+<button id="camera-save" class="b">Сохранить PNG</button></section>
+
+ <label class="srow"><span class="ic" data-ic="tj"></span><span class="tx">Траектории<small>Следы планет и обломков</small></span><input id="tr" type="checkbox" checked></label><label class="srow"><span class="ic" data-ic="bl"></span><span class="tx">Эффекты стекла<small>Преломление и размытие фона</small></span><input id="fxb" type="checkbox" checked></label><label class="srow"><span class="ic" data-ic="fa"></span><span class="tx">На весь экран<small>Скрывает адресную строку браузера</small></span><input id="fsw" type="checkbox"></label></div></div><div id="ag" style="position:fixed;inset:0;pointer-events:none;opacity:0;z-index:1;mix-blend-mode:screen"></div>

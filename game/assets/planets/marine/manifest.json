@@ -1,0 +1,5351 @@
+{
+  "id": "marine",
+  "profile": {
+    "referenceGravity": 1.05,
+    "bar": 1,
+    "kelvin": 289,
+    "solvent": "seawater",
+    "environment": "temperate",
+    "context": "A humid maritime climate rewards broad branching collectors sheltered from wind. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+  },
+  "rules": {
+    "cover": [
+      1.29,
+      0.94,
+      1.14
+    ],
+    "stone": 0.77,
+    "relief": 0.71,
+    "patch": 57,
+    "dominant": "Littoral vault tree",
+    "landmark": "Littoral radial ejecta",
+    "gravity": 1.05,
+    "air": 1,
+    "mode": "temperate",
+    "growth": "weeping",
+    "fracture": "granite",
+    "dip": 0.29,
+    "roughness": 0.61,
+    "transmission": 0.52,
+    "aquatic": true
+  },
+  "atlas": "assets/planets/marine/textures/impostors.png",
+  "assets": [
+    {
+      "id": "marine_flora_001",
+      "category": "flora",
+      "name": "Littoral starwort",
+      "height": 0.21,
+      "model": "assets/planets/marine/flora/marine_flora_001.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_001.png",
+      "card": [
+        0.304003,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.55,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.07000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_002",
+      "category": "flora",
+      "name": "Littoral cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/marine/flora/marine_flora_002.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_002.png",
+      "card": [
+        0.301466,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.77,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "forest",
+          "fen"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.29000000000000004,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_003",
+      "category": "flora",
+      "name": "Littoral vault tree",
+      "height": 16.7203,
+      "model": "assets/planets/marine/flora/marine_flora_003.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_003.png",
+      "card": [
+        15.051731,
+        17.787554
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0108,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 8.026,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.16000000000000003,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_004",
+      "category": "flora",
+      "name": "Littoral ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/marine/flora/marine_flora_004.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_004.png",
+      "card": [
+        0.843527,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.88
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_005",
+      "category": "flora",
+      "name": "Littoral brush reed",
+      "height": 1.613,
+      "model": "assets/planets/marine/flora/marine_flora_005.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_005.png",
+      "card": [
+        2.516634,
+        1.715958
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.89,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "specialist",
+        "collision": 0.052,
+        "flex": 0.1116,
+        "biomes": [
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.774,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.41000000000000003,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_006",
+      "category": "flora",
+      "name": "Littoral scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/marine/flora/marine_flora_006.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_006.png",
+      "card": [
+        0.743051,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.32,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "upland",
+          "tundra"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          252,
+          332
+        ],
+        "wet": [
+          0,
+          0.8
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_007",
+      "category": "flora",
+      "name": "Littoral fork scrub",
+      "height": 2.0655,
+      "model": "assets/planets/marine/flora/marine_flora_007.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_007.png",
+      "card": [
+        2.617128,
+        2.19734
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 301,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0871,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.991,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.71
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_008",
+      "category": "flora",
+      "name": "Littoral twining runner",
+      "height": 2.6064,
+      "model": "assets/planets/marine/flora/marine_flora_008.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_008.png",
+      "card": [
+        2.800003,
+        2.772766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.72,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0691,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 1.251,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.24,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_009",
+      "category": "flora",
+      "name": "Littoral gill hood",
+      "height": 0.42,
+      "model": "assets/planets/marine/flora/marine_flora_009.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_009.png",
+      "card": [
+        1.054992,
+        0.446808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.87,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "forest",
+          "fen"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.39,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0.095
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. A hypothetical luciferin reaction in damp gills could attract dispersers in low light. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_010",
+      "category": "flora",
+      "name": "Littoral shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/marine/flora/marine_flora_010.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_010.png",
+      "card": [
+        2.13316,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.65,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.17000000000000004,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0.095
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. A hypothetical luciferin reaction in damp gills could attract dispersers in low light. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_011",
+      "category": "flora",
+      "name": "Littoral antler reef",
+      "height": 1.3278,
+      "model": "assets/planets/marine/flora/marine_flora_011.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_011.png",
+      "card": [
+        1.682123,
+        1.412553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "reef",
+        "humidity": 0.92,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": true,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.1356,
+        "biomes": [
+          "shelf"
+        ],
+        "spacing": 2.4,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.44000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0,
+        "depth": [
+          0.12,
+          1.5
+        ],
+        "exposure": 0.55
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_012",
+      "category": "flora",
+      "name": "Littoral bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/marine/flora/marine_flora_012.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_012.png",
+      "card": [
+        1.537145,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.98,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": true,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "shelf"
+        ],
+        "spacing": 2.4,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.5,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0,
+        "depth": [
+          0.12,
+          3.8
+        ],
+        "exposure": 0.55
+      },
+      "rationale": "Gas chambers keep the radial colony at the illuminated fluid interface. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_013",
+      "category": "flora",
+      "name": "Littoral barrel store",
+      "height": 0.93,
+      "model": "assets/planets/marine/flora/marine_flora_013.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_013.png",
+      "card": [
+        1.448025,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.12,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 301,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.6
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_014",
+      "category": "flora",
+      "name": "Littoral sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/marine/flora/marine_flora_014.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_014.png",
+      "card": [
+        2.464747,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.27,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 301,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.75
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_015",
+      "category": "flora",
+      "name": "Littoral lace fern",
+      "height": 0.84,
+      "model": "assets/planets/marine/flora/marine_flora_015.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_015.png",
+      "card": [
+        2.140044,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.83,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "fen",
+          "forest"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.35,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_016",
+      "category": "flora",
+      "name": "Littoral fan shrub",
+      "height": 2.2818,
+      "model": "assets/planets/marine/flora/marine_flora_016.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_016.png",
+      "card": [
+        6.090705,
+        2.427447
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0789,
+        "biomes": [
+          "meadow"
+        ],
+        "spacing": 1.095,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.94
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_017",
+      "category": "flora",
+      "name": "Littoral spore mace",
+      "height": 0.52,
+      "model": "assets/planets/marine/flora/marine_flora_017.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_017.png",
+      "card": [
+        0.551483,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.52,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.040000000000000036,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_018",
+      "category": "flora",
+      "name": "Littoral creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/marine/flora/marine_flora_018.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_018.png",
+      "card": [
+        2.376648,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.67,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.19000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_019",
+      "category": "flora",
+      "name": "Littoral cup trap",
+      "height": 0.79,
+      "model": "assets/planets/marine/flora/marine_flora_019.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_019.png",
+      "card": [
+        1.592373,
+        0.840426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 301,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.16000000000000003,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_020",
+      "category": "flora",
+      "name": "Littoral needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/marine/flora/marine_flora_020.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_020.png",
+      "card": [
+        0.251002,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.28,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          252,
+          332
+        ],
+        "wet": [
+          0,
+          0.76
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_021",
+      "category": "flora",
+      "name": "Littoral pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/marine/flora/marine_flora_021.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_021.png",
+      "card": [
+        1.387318,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "meadow"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.010000000000000009,
+          0.97
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_022",
+      "category": "flora",
+      "name": "Littoral bead vine",
+      "height": 1.1016,
+      "model": "assets/planets/marine/flora/marine_flora_022.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_022.png",
+      "card": [
+        1.20193,
+        1.171915
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shade",
+        "humidity": 0.76,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1634,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 0.529,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.28,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_023",
+      "category": "flora",
+      "name": "Littoral plate reef",
+      "height": 0.64,
+      "model": "assets/planets/marine/flora/marine_flora_023.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_023.png",
+      "card": [
+        2.958294,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shore",
+        "humidity": 0.96,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": true,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "shore",
+          "shelf"
+        ],
+        "spacing": 2.4,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.48,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0,
+        "depth": [
+          0.12,
+          1.5
+        ],
+        "exposure": 0.55
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_024",
+      "category": "flora",
+      "name": "Littoral stilt tree",
+      "height": 6.098,
+      "model": "assets/planets/marine/flora/marine_flora_024.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_024.png",
+      "card": [
+        4.270732,
+        6.487234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "shore",
+        "humidity": 0.8,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "specialist",
+        "collision": 0.052,
+        "flex": 0.0295,
+        "biomes": [
+          "shore",
+          "fen"
+        ],
+        "spacing": 2.927,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.32000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_025",
+      "category": "flora",
+      "name": "Littoral spire conifer",
+      "height": 12.7861,
+      "model": "assets/planets/marine/flora/marine_flora_025.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_025.png",
+      "card": [
+        5.495609,
+        13.602235
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.45,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0141,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 6.137,
+        "cluster": 1,
+        "kelvin": [
+          252,
+          332
+        ],
+        "wet": [
+          0,
+          0.9299999999999999
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_026",
+      "category": "flora",
+      "name": "Littoral parasol tree",
+      "height": 8.8519,
+      "model": "assets/planets/marine/flora/marine_flora_026.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_026.png",
+      "card": [
+        10.81655,
+        9.416915
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "arid",
+        "humidity": 0.3,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 301,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0203,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 4.249,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.78
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_027",
+      "category": "flora",
+      "name": "Littoral pendant tree",
+      "height": 10.819,
+      "model": "assets/planets/marine/flora/marine_flora_027.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_027.png",
+      "card": [
+        9.132179,
+        11.509575
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.81,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0166,
+        "biomes": [
+          "fen"
+        ],
+        "spacing": 5.193,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.33000000000000007,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_028",
+      "category": "flora",
+      "name": "Littoral screw tree",
+      "height": 7.2783,
+      "model": "assets/planets/marine/flora/marine_flora_028.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_028.png",
+      "card": [
+        5.27185,
+        7.742872
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.48,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0247,
+        "biomes": [
+          "upland",
+          "meadow"
+        ],
+        "spacing": 3.494,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.96
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_029",
+      "category": "flora",
+      "name": "Littoral buttress elder",
+      "height": 31.4735,
+      "model": "assets/planets/marine/flora/marine_flora_029.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_029.png",
+      "card": [
+        33.788883,
+        33.482445
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.74,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.0057,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.26,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_flora_030",
+      "category": "flora",
+      "name": "Littoral nursery clump",
+      "height": 4.1309,
+      "model": "assets/planets/marine/flora/marine_flora_030.glb",
+      "sprite": "assets/planets/marine/flora/marine_flora_030.png",
+      "card": [
+        2.64987,
+        4.394574
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.61,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0436,
+        "biomes": [
+          "meadow",
+          "fen"
+        ],
+        "spacing": 1.983,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.13,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. A humid maritime climate rewards broad branching collectors sheltered from wind. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "marine_rocks_001",
+      "category": "rocks",
+      "name": "Littoral quartz pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/marine/rocks/marine_rocks_001.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_001.png",
+      "card": [
+        0.622892,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated contact during transport rounds loose fragments and sorts them into low clusters. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_002",
+      "category": "rocks",
+      "name": "Littoral granite joint block",
+      "height": 1.45,
+      "model": "assets/planets/marine/rocks/marine_rocks_002.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_002.png",
+      "card": [
+        3.323103,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_003",
+      "category": "rocks",
+      "name": "Littoral quartz prism group",
+      "height": 0.67,
+      "model": "assets/planets/marine/rocks/marine_rocks_003.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_003.png",
+      "card": [
+        1.035826,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Growth from a supersaturated fluid exposes crystal faces on crowded parallel prisms. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_004",
+      "category": "rocks",
+      "name": "Littoral gneiss rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/marine/rocks/marine_rocks_004.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_004.png",
+      "card": [
+        1.566894,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_005",
+      "category": "rocks",
+      "name": "Littoral mudstone tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/marine/rocks/marine_rocks_005.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_005.png",
+      "card": [
+        3.792763,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_006",
+      "category": "rocks",
+      "name": "Littoral chert split nodule",
+      "height": 0.81,
+      "model": "assets/planets/marine/rocks/marine_rocks_006.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_006.png",
+      "card": [
+        1.900284,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_007",
+      "category": "rocks",
+      "name": "Littoral calcite geode window",
+      "height": 1.1,
+      "model": "assets/planets/marine/rocks/marine_rocks_007.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_007.png",
+      "card": [
+        1.837688,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystals grow inwards from the walls of a fluid or vapour filled cavity. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_008",
+      "category": "rocks",
+      "name": "Littoral gypsum blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/marine/rocks/marine_rocks_008.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_008.png",
+      "card": [
+        0.573743,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_009",
+      "category": "rocks",
+      "name": "Littoral basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/marine/rocks/marine_rocks_009.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_009.png",
+      "card": [
+        7.166065,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_010",
+      "category": "rocks",
+      "name": "Littoral quartz vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/marine/rocks/marine_rocks_010.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_010.png",
+      "card": [
+        6.034073,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A contrasting infill traces tensile cracks across a fractured exposure. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_011",
+      "category": "rocks",
+      "name": "Littoral calcite concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/marine/rocks/marine_rocks_011.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_011.png",
+      "card": [
+        1.985189,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Cement or frost accretion around separate nuclei builds rounded nodules. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_012",
+      "category": "rocks",
+      "name": "Littoral sandstone laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/marine/rocks/marine_rocks_012.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_012.png",
+      "card": [
+        6.643617,
+        1.914894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_013",
+      "category": "rocks",
+      "name": "Littoral tuff breccia",
+      "height": 1.03,
+      "model": "assets/planets/marine/rocks/marine_rocks_013.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_013.png",
+      "card": [
+        2.360549,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_014",
+      "category": "rocks",
+      "name": "Littoral hoarfrost spray",
+      "height": 0.33,
+      "model": "assets/planets/marine/rocks/marine_rocks_014.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_014.png",
+      "card": [
+        0.345783,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "marine_rocks_015",
+      "category": "rocks",
+      "name": "Littoral dolomite block train",
+      "height": 2.23,
+      "model": "assets/planets/marine/rocks/marine_rocks_015.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_015.png",
+      "card": [
+        11.981811,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_016",
+      "category": "rocks",
+      "name": "Littoral mica flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/marine/rocks/marine_rocks_016.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_016.png",
+      "card": [
+        2.827345,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_017",
+      "category": "rocks",
+      "name": "Littoral scoria porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/marine/rocks/marine_rocks_017.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_017.png",
+      "card": [
+        1.242467,
+        0.765957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 301,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_018",
+      "category": "rocks",
+      "name": "Littoral baryte radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/marine/rocks/marine_rocks_018.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_018.png",
+      "card": [
+        0.499855,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Competing plates nucleate at a shared centre and diverge as they grow. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_019",
+      "category": "rocks",
+      "name": "Littoral slate fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/marine/rocks/marine_rocks_019.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_019.png",
+      "card": [
+        3.566725,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_020",
+      "category": "rocks",
+      "name": "Littoral chert banded lens",
+      "height": 0.89,
+      "model": "assets/planets/marine/rocks/marine_rocks_020.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_020.png",
+      "card": [
+        2.040354,
+        0.946809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_021",
+      "category": "rocks",
+      "name": "Littoral limestone rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/marine/rocks/marine_rocks_021.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_021.png",
+      "card": [
+        5.082739,
+        2.585107
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_022",
+      "category": "rocks",
+      "name": "Littoral stepped ice",
+      "height": 0.48,
+      "model": "assets/planets/marine/rocks/marine_rocks_022.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_022.png",
+      "card": [
+        1.2874,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "marine_rocks_023",
+      "category": "rocks",
+      "name": "Littoral clay mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/marine/rocks/marine_rocks_023.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_023.png",
+      "card": [
+        4.714465,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_024",
+      "category": "rocks",
+      "name": "Littoral silica sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/marine/rocks/marine_rocks_024.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_024.png",
+      "card": [
+        1.245153,
+        0.734043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 301,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Material condensing near an outlet accumulates in successive bulbous coats. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_025",
+      "category": "rocks",
+      "name": "Littoral ice twins",
+      "height": 0.91,
+      "model": "assets/planets/marine/rocks/marine_rocks_025.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_025.png",
+      "card": [
+        1.054914,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "marine_rocks_026",
+      "category": "rocks",
+      "name": "Littoral schist striated boss",
+      "height": 1.28,
+      "model": "assets/planets/marine/rocks/marine_rocks_026.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_026.png",
+      "card": [
+        2.628433,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_027",
+      "category": "rocks",
+      "name": "Littoral rhyolite scree cone",
+      "height": 1.36,
+      "model": "assets/planets/marine/rocks/marine_rocks_027.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_027.png",
+      "card": [
+        6.160202,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_028",
+      "category": "rocks",
+      "name": "Littoral magnetite intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/marine/rocks/marine_rocks_028.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_028.png",
+      "card": [
+        11.042794,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_rocks_029",
+      "category": "rocks",
+      "name": "Littoral rime aggregate",
+      "height": 0.23,
+      "model": "assets/planets/marine/rocks/marine_rocks_029.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_029.png",
+      "card": [
+        0.52738,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "marine_rocks_030",
+      "category": "rocks",
+      "name": "Littoral quartzite shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/marine/rocks/marine_rocks_030.glb",
+      "sprite": "assets/planets/marine/rocks/marine_rocks_030.png",
+      "card": [
+        1.185606,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_001",
+      "category": "formations",
+      "name": "Littoral arch",
+      "height": 11.8603,
+      "model": "assets/planets/marine/formations/marine_formations_001.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_001.png",
+      "card": [
+        31.630409,
+        12.61734
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_002",
+      "category": "formations",
+      "name": "Littoral rim crater",
+      "height": 2.3721,
+      "model": "assets/planets/marine/formations/marine_formations_002.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_002.png",
+      "card": [
+        18.984119,
+        2.523511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.68,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_003",
+      "category": "formations",
+      "name": "Littoral needle",
+      "height": 22.7322,
+      "model": "assets/planets/marine/formations/marine_formations_003.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_003.png",
+      "card": [
+        30.295025,
+        24.183191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3065,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_004",
+      "category": "formations",
+      "name": "Littoral tiered basin",
+      "height": 4.0523,
+      "model": "assets/planets/marine/formations/marine_formations_004.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_004.png",
+      "card": [
+        28.337826,
+        4.310957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 4.579,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Successive episodes of filling and retreat mark nested levels on a basin wall. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_005",
+      "category": "formations",
+      "name": "Littoral slot canyon",
+      "height": 9.6859,
+      "model": "assets/planets/marine/formations/marine_formations_005.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_005.png",
+      "card": [
+        43.578667,
+        10.304149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 10.945,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_006",
+      "category": "formations",
+      "name": "Littoral rim vent",
+      "height": 2.0756,
+      "model": "assets/planets/marine/formations/marine_formations_006.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_006.png",
+      "card": [
+        4.658385,
+        2.208085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 301,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.345,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_007",
+      "category": "formations",
+      "name": "Littoral joint cave",
+      "height": 6.5232,
+      "model": "assets/planets/marine/formations/marine_formations_007.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_007.png",
+      "card": [
+        17.333282,
+        6.939575
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 7.371,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_008",
+      "category": "formations",
+      "name": "Littoral pressure ridge",
+      "height": 3.1627,
+      "model": "assets/planets/marine/formations/marine_formations_008.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_008.png",
+      "card": [
+        10.281526,
+        3.364574
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.14,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 3.574,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "marine_formations_009",
+      "category": "formations",
+      "name": "Littoral collapse sinkhole",
+      "height": 4.7441,
+      "model": "assets/planets/marine/formations/marine_formations_009.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_009.png",
+      "card": [
+        22.498791,
+        5.046915
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.361,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_010",
+      "category": "formations",
+      "name": "Littoral fracture swarm",
+      "height": 1.2256,
+      "model": "assets/planets/marine/formations/marine_formations_010.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_010.png",
+      "card": [
+        5.822387,
+        1.30383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.385,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_011",
+      "category": "formations",
+      "name": "Littoral hoodoo",
+      "height": 8.3022,
+      "model": "assets/planets/marine/formations/marine_formations_011.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_011.png",
+      "card": [
+        11.776685,
+        8.832128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3263,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 9.381,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_012",
+      "category": "formations",
+      "name": "Littoral lobate tongue",
+      "height": 1.8186,
+      "model": "assets/planets/marine/formations/marine_formations_012.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_012.png",
+      "card": [
+        8.556486,
+        1.934681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 2.055,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_013",
+      "category": "formations",
+      "name": "Littoral fan apron",
+      "height": 0.8105,
+      "model": "assets/planets/marine/formations/marine_formations_013.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_013.png",
+      "card": [
+        7.809147,
+        0.862234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.916,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_014",
+      "category": "formations",
+      "name": "Littoral nested caldera",
+      "height": 17.7905,
+      "model": "assets/planets/marine/formations/marine_formations_014.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_014.png",
+      "card": [
+        110.477913,
+        18.926065
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 301,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_015",
+      "category": "formations",
+      "name": "Littoral mesa",
+      "height": 13.837,
+      "model": "assets/planets/marine/formations/marine_formations_015.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_015.png",
+      "card": [
+        55.96801,
+        14.720213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_016",
+      "category": "formations",
+      "name": "Littoral sawtooth divide",
+      "height": 20.7555,
+      "model": "assets/planets/marine/formations/marine_formations_016.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_016.png",
+      "card": [
+        77.086777,
+        22.08032
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Offset joint sets leave pointed summits along a narrow drainage divide. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_017",
+      "category": "formations",
+      "name": "Littoral sastrugi",
+      "height": 0.2273,
+      "model": "assets/planets/marine/formations/marine_formations_017.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_017.png",
+      "card": [
+        7.942281,
+        0.241809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.257,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "marine_formations_018",
+      "category": "formations",
+      "name": "Littoral terrace flight",
+      "height": 3.5581,
+      "model": "assets/planets/marine/formations/marine_formations_018.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_018.png",
+      "card": [
+        22.091215,
+        3.785213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 4.021,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated changes of base level cut a staircase of exposed benches. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_019",
+      "category": "formations",
+      "name": "Littoral hollow cone",
+      "height": 7.7092,
+      "model": "assets/planets/marine/formations/marine_formations_019.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_019.png",
+      "card": [
+        30.194492,
+        8.201277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 301,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 8.711,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_020",
+      "category": "formations",
+      "name": "Littoral sinuous channel",
+      "height": 2.8662,
+      "model": "assets/planets/marine/formations/marine_formations_020.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_020.png",
+      "card": [
+        30.421131,
+        3.049149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 3.239,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Flow focused into a shallow trough leaves two curving lateral levees. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_021",
+      "category": "formations",
+      "name": "Littoral slump blocks",
+      "height": 5.8313,
+      "model": "assets/planets/marine/formations/marine_formations_021.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_021.png",
+      "card": [
+        27.081816,
+        6.20351
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 6.589,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_022",
+      "category": "formations",
+      "name": "Littoral buttress wall",
+      "height": 11.465,
+      "model": "assets/planets/marine/formations/marine_formations_022.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_022.png",
+      "card": [
+        50.071255,
+        12.196809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_023",
+      "category": "formations",
+      "name": "Littoral dome field",
+      "height": 5.1395,
+      "model": "assets/planets/marine/formations/marine_formations_023.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_023.png",
+      "card": [
+        30.260759,
+        5.467553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.808,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_024",
+      "category": "formations",
+      "name": "Littoral radial ejecta",
+      "height": 1.0872,
+      "model": "assets/planets/marine/formations/marine_formations_024.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_024.png",
+      "card": [
+        8.002271,
+        1.156596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 3.1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.229,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_025",
+      "category": "formations",
+      "name": "Littoral cleft tower",
+      "height": 16.3079,
+      "model": "assets/planets/marine/formations/marine_formations_025.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_025.png",
+      "card": [
+        21.961435,
+        17.348829
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3097,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_026",
+      "category": "formations",
+      "name": "Littoral scalloped scarp",
+      "height": 6.4243,
+      "model": "assets/planets/marine/formations/marine_formations_026.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_026.png",
+      "card": [
+        36.875961,
+        6.834362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 289,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 7.259,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_027",
+      "category": "formations",
+      "name": "Littoral frost polygons",
+      "height": 0.4744,
+      "model": "assets/planets/marine/formations/marine_formations_027.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_027.png",
+      "card": [
+        21.072655,
+        0.504681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.536,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "marine_formations_028",
+      "category": "formations",
+      "name": "Littoral talus chute",
+      "height": 3.0639,
+      "model": "assets/planets/marine/formations/marine_formations_028.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_028.png",
+      "card": [
+        13.609811,
+        3.259468
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.462,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_029",
+      "category": "formations",
+      "name": "Littoral pierced fin",
+      "height": 9.8836,
+      "model": "assets/planets/marine/formations/marine_formations_029.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_029.png",
+      "card": [
+        45.857498,
+        10.514468
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 11.168,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    },
+    {
+      "id": "marine_formations_030",
+      "category": "formations",
+      "name": "Littoral summit complex",
+      "height": 36.5693,
+      "model": "assets/planets/marine/formations/marine_formations_030.glb",
+      "sprite": "assets/planets/marine/formations/marine_formations_030.png",
+      "card": [
+        86.809578,
+        38.903511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 277,
+        "tolerance": 38,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. Wave erosion exposes bedded sandstone and resistant igneous headlands."
+    }
+  ],
+  "normal": "assets/planets/marine/textures/normal.png",
+  "roughness": "assets/planets/marine/textures/roughness.png",
+  "albedo": "assets/planets/marine/textures/albedo.png"
+}

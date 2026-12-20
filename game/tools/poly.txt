@@ -1,0 +1,10 @@
+moon_rock_01.json https://api.polyhaven.com/files/moon_rock_01
+rock_07.json https://api.polyhaven.com/files/rock_07
+fern_02.json https://api.polyhaven.com/files/fern_02
+grass_medium_01.json https://api.polyhaven.com/files/grass_medium_01
+nettle_plant.json https://api.polyhaven.com/files/nettle_plant
+tree_small_02.json https://api.polyhaven.com/files/tree_small_02
+coast_sand_01.json https://api.polyhaven.com/files/coast_sand_01
+rocky_terrain_02.json https://api.polyhaven.com/files/rocky_terrain_02
+forest_ground_04.json https://api.polyhaven.com/files/forest_ground_04
+snow_02.json https://api.polyhaven.com/files/snow_02

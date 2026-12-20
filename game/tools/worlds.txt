@@ -1,0 +1,8 @@
+earth_day.jpg https://www.solarsystemscope.com/textures/download/8k_earth_daymap.jpg
+mars.jpg https://www.solarsystemscope.com/textures/download/8k_mars.jpg
+earth_cloud.jpg https://www.solarsystemscope.com/textures/download/8k_earth_clouds.jpg
+earth_night.jpg https://www.solarsystemscope.com/textures/download/8k_earth_nightmap.jpg
+earth_spec.tif https://www.solarsystemscope.com/textures/download/8k_earth_specular_map.tif
+elev.jpg https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/topography/gebco_08_rev_elev_5400x2700.jpg
+# megt90n000eb.img https://pds-geosciences.wustl.edu/mgs/mgs-m-mola-5-megdr-l3-v1/mgsl_300x/meg016/megt90n000eb.img
+# megt90n000eb.lbl https://pds-geosciences.wustl.edu/mgs/mgs-m-mola-5-megdr-l3-v1/mgsl_300x/meg016/megt90n000eb.lbl

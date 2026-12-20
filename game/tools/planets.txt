@@ -1,0 +1,9 @@
+jupiter.jpg https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/jupiter.jpg
+mercury.jpg https://www.solarsystemscope.com/textures/download/8k_mercury.jpg
+moon.jpg https://www.solarsystemscope.com/textures/download/8k_moon.jpg
+neptune.jpg https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/neptune.jpg
+saturn.jpg https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/saturn.jpg
+titan.png https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/titan.png
+venus.jpg https://www.solarsystemscope.com/textures/download/8k_venus_surface.jpg
+venus_clouds.jpg https://www.solarsystemscope.com/textures/download/4k_venus_atmosphere.jpg
+uranus.jpg https://www.solarsystemscope.com/textures/download/2k_uranus.jpg

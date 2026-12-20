@@ -1,0 +1,5411 @@
+{
+  "id": "frozen",
+  "profile": {
+    "referenceGravity": 0.62,
+    "bar": 0.21,
+    "kelvin": 198,
+    "solvent": "subglacial water",
+    "environment": "ice",
+    "context": "Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Ice sublimation and thermal contraction sculpt the frozen shell."
+  },
+  "rules": {
+    "cover": [
+      0.21,
+      0.32,
+      0.18
+    ],
+    "stone": 1.32,
+    "relief": 1.48,
+    "patch": 62,
+    "dominant": "Rime vault tree",
+    "landmark": "Rime radial ejecta",
+    "gravity": 0.62,
+    "air": 0.21,
+    "mode": "ice",
+    "growth": "blade",
+    "fracture": "cleavage",
+    "dip": 0.61,
+    "roughness": 0.26,
+    "transmission": 0.31,
+    "aquatic": false
+  },
+  "atlas": "assets/planets/frozen/textures/impostors.png",
+  "assets": [
+    {
+      "id": "frozen_flora_001",
+      "category": "flora",
+      "name": "Rime starwort",
+      "height": 0.21,
+      "model": "assets/planets/frozen/flora/frozen_flora_001.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_001.png",
+      "card": [
+        0.199372,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.55,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          156.4,
+          239.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_002",
+      "category": "flora",
+      "name": "Rime cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/frozen/flora/frozen_flora_002.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_002.png",
+      "card": [
+        0.191147,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.77,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "snow",
+          "tundra"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          156.4,
+          239.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_003",
+      "category": "flora",
+      "name": "Rime vault tree",
+      "height": 11.0001,
+      "model": "assets/planets/frozen/flora/frozen_flora_003.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_003.png",
+      "card": [
+        4.083659,
+        11.702234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0164,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 5.28,
+        "cluster": 1,
+        "kelvin": [
+          156.4,
+          239.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_004",
+      "category": "flora",
+      "name": "Rime ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/frozen/flora/frozen_flora_004.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_004.png",
+      "card": [
+        0.559955,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          156.4,
+          239.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_005",
+      "category": "flora",
+      "name": "Rime brush reed",
+      "height": 1.0612,
+      "model": "assets/planets/frozen/flora/frozen_flora_005.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_005.png",
+      "card": [
+        0.854592,
+        1.128936
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.89,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1696,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.509,
+        "cluster": 3,
+        "kelvin": [
+          156.4,
+          239.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_006",
+      "category": "flora",
+      "name": "Rime scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/frozen/flora/frozen_flora_006.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_006.png",
+      "card": [
+        0.53005,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.32,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "snow",
+          "tundra"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          144.4,
+          227.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_007",
+      "category": "flora",
+      "name": "Rime fork scrub",
+      "height": 1.3588,
+      "model": "assets/planets/frozen/flora/frozen_flora_007.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_007.png",
+      "card": [
+        1.31556,
+        1.445532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 210,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.1325,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.652,
+        "cluster": 3,
+        "kelvin": [
+          168.4,
+          251.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_008",
+      "category": "flora",
+      "name": "Rime twining runner",
+      "height": 1.7147,
+      "model": "assets/planets/frozen/flora/frozen_flora_008.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_008.png",
+      "card": [
+        1.287832,
+        1.824149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.72,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.105,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.823,
+        "cluster": 3,
+        "kelvin": [
+          156.4,
+          239.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_009",
+      "category": "flora",
+      "name": "Rime gill hood",
+      "height": 0.42,
+      "model": "assets/planets/frozen/flora/frozen_flora_009.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_009.png",
+      "card": [
+        0.666645,
+        0.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.87,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          156.4,
+          239.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_010",
+      "category": "flora",
+      "name": "Rime shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/frozen/flora/frozen_flora_010.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_010.png",
+      "card": [
+        1.236873,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.65,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          156.4,
+          239.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_011",
+      "category": "flora",
+      "name": "Rime antler reef",
+      "height": 0.8735,
+      "model": "assets/planets/frozen/flora/frozen_flora_011.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_011.png",
+      "card": [
+        0.867051,
+        0.929255
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "reef",
+        "humidity": 0.92,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.2061,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.419,
+        "cluster": 7,
+        "kelvin": [
+          156.4,
+          239.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_012",
+      "category": "flora",
+      "name": "Rime bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/frozen/flora/frozen_flora_012.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_012.png",
+      "card": [
+        0.878577,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.98,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.235,
+        "cluster": 7,
+        "kelvin": [
+          156.4,
+          239.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Gas chambers keep the radial colony at the illuminated fluid interface. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_013",
+      "category": "flora",
+      "name": "Rime barrel store",
+      "height": 0.93,
+      "model": "assets/planets/frozen/flora/frozen_flora_013.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_013.png",
+      "card": [
+        1.417111,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.12,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 210,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          168.4,
+          251.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_014",
+      "category": "flora",
+      "name": "Rime sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/frozen/flora/frozen_flora_014.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_014.png",
+      "card": [
+        1.093364,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.27,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 210,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          168.4,
+          251.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_015",
+      "category": "flora",
+      "name": "Rime lace fern",
+      "height": 0.84,
+      "model": "assets/planets/frozen/flora/frozen_flora_015.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_015.png",
+      "card": [
+        1.300469,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.83,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          156.4,
+          239.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_016",
+      "category": "flora",
+      "name": "Rime fan shrub",
+      "height": 1.5012,
+      "model": "assets/planets/frozen/flora/frozen_flora_016.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_016.png",
+      "card": [
+        2.48446,
+        1.597021
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.1199,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.721,
+        "cluster": 3,
+        "kelvin": [
+          156.4,
+          239.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_017",
+      "category": "flora",
+      "name": "Rime spore mace",
+      "height": 0.52,
+      "model": "assets/planets/frozen/flora/frozen_flora_017.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_017.png",
+      "card": [
+        0.396204,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.52,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          156.4,
+          239.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_018",
+      "category": "flora",
+      "name": "Rime creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/frozen/flora/frozen_flora_018.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_018.png",
+      "card": [
+        1.345609,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.67,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          156.4,
+          239.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_019",
+      "category": "flora",
+      "name": "Rime cup trap",
+      "height": 0.79,
+      "model": "assets/planets/frozen/flora/frozen_flora_019.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_019.png",
+      "card": [
+        1.236926,
+        0.840426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 210,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          168.4,
+          251.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_020",
+      "category": "flora",
+      "name": "Rime needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/frozen/flora/frozen_flora_020.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_020.png",
+      "card": [
+        0.204349,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.28,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "snow",
+          "tundra"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          144.4,
+          227.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_021",
+      "category": "flora",
+      "name": "Rime pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/frozen/flora/frozen_flora_021.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_021.png",
+      "card": [
+        0.848132,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          156.4,
+          239.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_022",
+      "category": "flora",
+      "name": "Rime bead vine",
+      "height": 0.7247,
+      "model": "assets/planets/frozen/flora/frozen_flora_022.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_022.png",
+      "card": [
+        0.619045,
+        0.770957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.76,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2484,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.348,
+        "cluster": 7,
+        "kelvin": [
+          156.4,
+          239.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_023",
+      "category": "flora",
+      "name": "Rime plate reef",
+      "height": 0.64,
+      "model": "assets/planets/frozen/flora/frozen_flora_023.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_023.png",
+      "card": [
+        2.1776,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shore",
+        "humidity": 0.96,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 1.28,
+        "cluster": 7,
+        "kelvin": [
+          156.4,
+          239.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_024",
+      "category": "flora",
+      "name": "Rime stilt tree",
+      "height": 4.0118,
+      "model": "assets/planets/frozen/flora/frozen_flora_024.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_024.png",
+      "card": [
+        2.562879,
+        4.267872
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.8,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0449,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 1.926,
+        "cluster": 3,
+        "kelvin": [
+          156.4,
+          239.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_025",
+      "category": "flora",
+      "name": "Rime spire conifer",
+      "height": 8.4119,
+      "model": "assets/planets/frozen/flora/frozen_flora_025.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_025.png",
+      "card": [
+        3.734737,
+        8.94883
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.45,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0214,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 4.038,
+        "cluster": 1,
+        "kelvin": [
+          144.4,
+          227.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_026",
+      "category": "flora",
+      "name": "Rime parasol tree",
+      "height": 5.8236,
+      "model": "assets/planets/frozen/flora/frozen_flora_026.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_026.png",
+      "card": [
+        2.568946,
+        6.195319
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "arid",
+        "humidity": 0.3,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 210,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0309,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 2.795,
+        "cluster": 3,
+        "kelvin": [
+          168.4,
+          251.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_027",
+      "category": "flora",
+      "name": "Rime pendant tree",
+      "height": 7.1177,
+      "model": "assets/planets/frozen/flora/frozen_flora_027.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_027.png",
+      "card": [
+        2.692542,
+        7.572021
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.81,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0253,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 3.416,
+        "cluster": 1,
+        "kelvin": [
+          156.4,
+          239.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_028",
+      "category": "flora",
+      "name": "Rime screw tree",
+      "height": 4.7883,
+      "model": "assets/planets/frozen/flora/frozen_flora_028.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_028.png",
+      "card": [
+        1.768197,
+        5.093936
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.48,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0376,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 2.298,
+        "cluster": 3,
+        "kelvin": [
+          144.4,
+          227.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_029",
+      "category": "flora",
+      "name": "Rime buttress elder",
+      "height": 20.7062,
+      "model": "assets/planets/frozen/flora/frozen_flora_029.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_029.png",
+      "card": [
+        9.333549,
+        22.027872
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.74,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.0087,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 9.939,
+        "cluster": 1,
+        "kelvin": [
+          156.4,
+          239.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_flora_030",
+      "category": "flora",
+      "name": "Rime nursery clump",
+      "height": 2.7177,
+      "model": "assets/planets/frozen/flora/frozen_flora_030.glb",
+      "sprite": "assets/planets/frozen/flora/frozen_flora_030.png",
+      "card": [
+        1.577657,
+        2.89117
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.61,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0662,
+        "biomes": [
+          "steppe",
+          "vent"
+        ],
+        "spacing": 1.304,
+        "cluster": 3,
+        "kelvin": [
+          156.4,
+          239.6
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. Reconstructions represent shielded subglacial colonies near basal heat rather than exposed photosynthesis. Flexible margins bend under transient drag."
+    },
+    {
+      "id": "frozen_rocks_001",
+      "category": "rocks",
+      "name": "Rime ice pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_001.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_001.png",
+      "card": [
+        0.381782,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated fragmentation and local settling collect worn grains in low pockets. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_002",
+      "category": "rocks",
+      "name": "Rime gneiss joint block",
+      "height": 1.45,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_002.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_002.png",
+      "card": [
+        2.939977,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_003",
+      "category": "rocks",
+      "name": "Rime ice prism group",
+      "height": 0.67,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_003.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_003.png",
+      "card": [
+        1.94946,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_004",
+      "category": "rocks",
+      "name": "Rime granite rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_004.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_004.png",
+      "card": [
+        1.992752,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_005",
+      "category": "rocks",
+      "name": "Rime ice tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_005.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_005.png",
+      "card": [
+        4.706607,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_006",
+      "category": "rocks",
+      "name": "Rime till split nodule",
+      "height": 0.81,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_006.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_006.png",
+      "card": [
+        2.414524,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_007",
+      "category": "rocks",
+      "name": "Rime ice geode window",
+      "height": 1.1,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_007.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_007.png",
+      "card": [
+        1.995775,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_008",
+      "category": "rocks",
+      "name": "Rime ice blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_008.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_008.png",
+      "card": [
+        0.70838,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_009",
+      "category": "rocks",
+      "name": "Rime basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_009.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_009.png",
+      "card": [
+        7.754476,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_010",
+      "category": "rocks",
+      "name": "Rime ice vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_010.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_010.png",
+      "card": [
+        5.517623,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_011",
+      "category": "rocks",
+      "name": "Rime calcite concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_011.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_011.png",
+      "card": [
+        1.099031,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_012",
+      "category": "rocks",
+      "name": "Rime ice laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_012.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_012.png",
+      "card": [
+        8.244912,
+        1.914894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_013",
+      "category": "rocks",
+      "name": "Rime tillite breccia",
+      "height": 1.03,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_013.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_013.png",
+      "card": [
+        2.138947,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_014",
+      "category": "rocks",
+      "name": "Rime ice needle spray",
+      "height": 0.33,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_014.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_014.png",
+      "card": [
+        0.45147,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "tundra",
+          "upland",
+          "snow"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fast growth along a preferred axis outpaces thickening of narrow crystals. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_015",
+      "category": "rocks",
+      "name": "Rime ice block train",
+      "height": 2.23,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_015.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_015.png",
+      "card": [
+        7.634741,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_016",
+      "category": "rocks",
+      "name": "Rime mica flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_016.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_016.png",
+      "card": [
+        2.654572,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland",
+          "snow"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_017",
+      "category": "rocks",
+      "name": "Rime ice porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_017.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_017.png",
+      "card": [
+        1.573764,
+        0.765957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 210,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent",
+          "snow"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_018",
+      "category": "rocks",
+      "name": "Rime frost radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_018.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_018.png",
+      "card": [
+        0.513883,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_019",
+      "category": "rocks",
+      "name": "Rime slate fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_019.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_019.png",
+      "card": [
+        3.242829,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4387,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_020",
+      "category": "rocks",
+      "name": "Rime ice banded lens",
+      "height": 0.89,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_020.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_020.png",
+      "card": [
+        1.7961,
+        0.946809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_021",
+      "category": "rocks",
+      "name": "Rime granite rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_021.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_021.png",
+      "card": [
+        4.718493,
+        2.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4466,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland",
+          "snow"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_022",
+      "category": "rocks",
+      "name": "Rime ice step crystal",
+      "height": 0.48,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_022.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_022.png",
+      "card": [
+        1.590492,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_023",
+      "category": "rocks",
+      "name": "Rime permafrost mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_023.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_023.png",
+      "card": [
+        3.752535,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_024",
+      "category": "rocks",
+      "name": "Rime frost sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_024.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_024.png",
+      "card": [
+        1.185676,
+        0.734043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 210,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent",
+          "snow"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_025",
+      "category": "rocks",
+      "name": "Rime ice twin prism",
+      "height": 0.91,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_025.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_025.png",
+      "card": [
+        0.744567,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "tundra",
+          "upland",
+          "snow"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystallization along voids or old fractures concentrates a second phase against the host material. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_026",
+      "category": "rocks",
+      "name": "Rime ice striated boss",
+      "height": 1.28,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_026.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_026.png",
+      "card": [
+        2.788157,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_027",
+      "category": "rocks",
+      "name": "Rime till scree cone",
+      "height": 1.36,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_027.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_027.png",
+      "card": [
+        6.320107,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_028",
+      "category": "rocks",
+      "name": "Rime ice intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_028.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_028.png",
+      "card": [
+        10.73325,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_029",
+      "category": "rocks",
+      "name": "Rime snow accretion ball",
+      "height": 0.23,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_029.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_029.png",
+      "card": [
+        0.474648,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fine particles agglomerate around a nucleus and acquire a knobbly rind. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_rocks_030",
+      "category": "rocks",
+      "name": "Rime quartzite shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/frozen/rocks/frozen_rocks_030.glb",
+      "sprite": "assets/planets/frozen/rocks/frozen_rocks_030.png",
+      "card": [
+        1.275344,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_001",
+      "category": "formations",
+      "name": "Rime arch",
+      "height": 13.4588,
+      "model": "assets/planets/frozen/formations/frozen_formations_001.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_001.png",
+      "card": [
+        34.153675,
+        14.317872
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_002",
+      "category": "formations",
+      "name": "Rime rim crater",
+      "height": 2.6918,
+      "model": "assets/planets/frozen/formations/frozen_formations_002.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_002.png",
+      "card": [
+        23.66748,
+        2.863617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 3.042,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_003",
+      "category": "formations",
+      "name": "Rime needle",
+      "height": 25.7961,
+      "model": "assets/planets/frozen/formations/frozen_formations_003.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_003.png",
+      "card": [
+        37.864712,
+        27.442659
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3376,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_004",
+      "category": "formations",
+      "name": "Rime nested scarps",
+      "height": 4.5984,
+      "model": "assets/planets/frozen/formations/frozen_formations_004.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_004.png",
+      "card": [
+        32.337978,
+        4.891915
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 5.196,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_005",
+      "category": "formations",
+      "name": "Rime slot canyon",
+      "height": 10.9914,
+      "model": "assets/planets/frozen/formations/frozen_formations_005.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_005.png",
+      "card": [
+        50.684895,
+        11.692979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_006",
+      "category": "formations",
+      "name": "Rime cryogeyser throat",
+      "height": 2.3553,
+      "model": "assets/planets/frozen/formations/frozen_formations_006.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_006.png",
+      "card": [
+        5.20696,
+        2.505638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 210,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent",
+          "snow"
+        ],
+        "spacing": 2.661,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_007",
+      "category": "formations",
+      "name": "Rime ice cave",
+      "height": 7.4024,
+      "model": "assets/planets/frozen/formations/frozen_formations_007.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_007.png",
+      "card": [
+        19.965822,
+        7.874894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 8.365,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_008",
+      "category": "formations",
+      "name": "Rime pressure ridge",
+      "height": 3.589,
+      "model": "assets/planets/frozen/formations/frozen_formations_008.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_008.png",
+      "card": [
+        10.346673,
+        3.818085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 4.056,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Compression shortens a brittle sheet by thrusting overlapping slabs upwards. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_009",
+      "category": "formations",
+      "name": "Rime collapse sinkhole",
+      "height": 5.3835,
+      "model": "assets/planets/frozen/formations/frozen_formations_009.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_009.png",
+      "card": [
+        24.687126,
+        5.727128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 6.083,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_010",
+      "category": "formations",
+      "name": "Rime fracture swarm",
+      "height": 1.3907,
+      "model": "assets/planets/frozen/formations/frozen_formations_010.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_010.png",
+      "card": [
+        6.849346,
+        1.479468
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 1.571,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_011",
+      "category": "formations",
+      "name": "Rime hoodoo",
+      "height": 9.4212,
+      "model": "assets/planets/frozen/formations/frozen_formations_011.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_011.png",
+      "card": [
+        15.943166,
+        10.022553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3892,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 10.646,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_012",
+      "category": "formations",
+      "name": "Rime lobate tongue",
+      "height": 2.0637,
+      "model": "assets/planets/frozen/formations/frozen_formations_012.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_012.png",
+      "card": [
+        9.032701,
+        2.195426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 2.332,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_013",
+      "category": "formations",
+      "name": "Rime fan apron",
+      "height": 0.9197,
+      "model": "assets/planets/frozen/formations/frozen_formations_013.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_013.png",
+      "card": [
+        5.528781,
+        0.978404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 1.039,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_014",
+      "category": "formations",
+      "name": "Rime nested caldera",
+      "height": 20.1882,
+      "model": "assets/planets/frozen/formations/frozen_formations_014.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_014.png",
+      "card": [
+        125.827393,
+        21.476807
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 210,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent",
+          "snow"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_015",
+      "category": "formations",
+      "name": "Rime mesa",
+      "height": 15.702,
+      "model": "assets/planets/frozen/formations/frozen_formations_015.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_015.png",
+      "card": [
+        64.698631,
+        16.704254
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_016",
+      "category": "formations",
+      "name": "Rime fault divide",
+      "height": 23.5529,
+      "model": "assets/planets/frozen/formations/frozen_formations_016.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_016.png",
+      "card": [
+        75.544502,
+        25.056278
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_017",
+      "category": "formations",
+      "name": "Rime pressure folds",
+      "height": 0.258,
+      "model": "assets/planets/frozen/formations/frozen_formations_017.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_017.png",
+      "card": [
+        7.868598,
+        0.274468
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 0.292,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_018",
+      "category": "formations",
+      "name": "Rime fault steps",
+      "height": 4.0376,
+      "model": "assets/planets/frozen/formations/frozen_formations_018.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_018.png",
+      "card": [
+        21.026129,
+        4.295319
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin",
+          "snow"
+        ],
+        "spacing": 4.562,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_019",
+      "category": "formations",
+      "name": "Rime hollow cone",
+      "height": 8.7482,
+      "model": "assets/planets/frozen/formations/frozen_formations_019.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_019.png",
+      "card": [
+        32.578995,
+        9.306596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 210,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent",
+          "snow"
+        ],
+        "spacing": 9.885,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_020",
+      "category": "formations",
+      "name": "Rime collapsed conduit",
+      "height": 3.2526,
+      "model": "assets/planets/frozen/formations/frozen_formations_020.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_020.png",
+      "card": [
+        34.066853,
+        3.460213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 3.675,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fracture and local displacement along a brittle layer leave parallel ridges at different elevations. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_021",
+      "category": "formations",
+      "name": "Rime slump blocks",
+      "height": 6.6173,
+      "model": "assets/planets/frozen/formations/frozen_formations_021.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_021.png",
+      "card": [
+        31.340925,
+        7.039681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 7.478,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_022",
+      "category": "formations",
+      "name": "Rime buttress wall",
+      "height": 13.0102,
+      "model": "assets/planets/frozen/formations/frozen_formations_022.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_022.png",
+      "card": [
+        54.67437,
+        13.840638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_023",
+      "category": "formations",
+      "name": "Rime dome field",
+      "height": 5.8322,
+      "model": "assets/planets/frozen/formations/frozen_formations_023.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_023.png",
+      "card": [
+        34.776329,
+        6.204468
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore",
+          "snow"
+        ],
+        "spacing": 6.59,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_024",
+      "category": "formations",
+      "name": "Rime radial ejecta",
+      "height": 1.2337,
+      "model": "assets/planets/frozen/formations/frozen_formations_024.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_024.png",
+      "card": [
+        10.372584,
+        1.312447
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 3.1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 1.394,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_025",
+      "category": "formations",
+      "name": "Rime cleft tower",
+      "height": 18.5059,
+      "model": "assets/planets/frozen/formations/frozen_formations_025.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_025.png",
+      "card": [
+        25.863041,
+        19.687126
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3214,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_026",
+      "category": "formations",
+      "name": "Rime scalloped scarp",
+      "height": 7.2902,
+      "model": "assets/planets/frozen/formations/frozen_formations_026.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_026.png",
+      "card": [
+        42.596375,
+        7.755532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 198,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent",
+          "snow"
+        ],
+        "spacing": 8.238,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_027",
+      "category": "formations",
+      "name": "Rime polygon field",
+      "height": 0.5384,
+      "model": "assets/planets/frozen/formations/frozen_formations_027.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_027.png",
+      "card": [
+        20.741371,
+        0.572766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "tundra",
+          "upland",
+          "snow"
+        ],
+        "spacing": 0.608,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction of a coherent layer concentrates cracks at the edges of polygonal cells. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_028",
+      "category": "formations",
+      "name": "Rime talus chute",
+      "height": 3.4769,
+      "model": "assets/planets/frozen/formations/frozen_formations_028.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_028.png",
+      "card": [
+        13.59569,
+        3.69883
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 3.929,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_029",
+      "category": "formations",
+      "name": "Rime pierced fin",
+      "height": 11.2157,
+      "model": "assets/planets/frozen/formations/frozen_formations_029.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_029.png",
+      "card": [
+        51.298645,
+        11.931596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. Ice sublimation and thermal contraction sculpt the frozen shell."
+    },
+    {
+      "id": "frozen_formations_030",
+      "category": "formations",
+      "name": "Rime summit complex",
+      "height": 41.4981,
+      "model": "assets/planets/frozen/formations/frozen_formations_030.glb",
+      "sprite": "assets/planets/frozen/formations/frozen_formations_030.png",
+      "card": [
+        112.03595,
+        44.146915
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 186,
+        "tolerance": 26,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra",
+          "snow"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. Ice sublimation and thermal contraction sculpt the frozen shell."
+    }
+  ],
+  "normal": "assets/planets/frozen/textures/normal.png",
+  "roughness": "assets/planets/frozen/textures/roughness.png",
+  "albedo": "assets/planets/frozen/textures/albedo.png"
+}

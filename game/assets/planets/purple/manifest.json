@@ -1,0 +1,5337 @@
+{
+  "id": "purple",
+  "profile": {
+    "referenceGravity": 1.04,
+    "bar": 1.07,
+    "kelvin": 297,
+    "solvent": "anoxic sulfide water",
+    "environment": "rift",
+    "context": "Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Extension fractures volcanic beds cut by sulfide-bearing veins."
+  },
+  "rules": {
+    "cover": [
+      0.87,
+      0.75,
+      1.13
+    ],
+    "stone": 1.14,
+    "relief": 1.44,
+    "patch": 51,
+    "dominant": "Sulfide parasol tree",
+    "landmark": "Sulfide radial ejecta",
+    "gravity": 1.04,
+    "air": 1.07,
+    "mode": "rift",
+    "growth": "shelf",
+    "fracture": "cleavage",
+    "dip": 0.8,
+    "roughness": 0.42,
+    "transmission": 0.53,
+    "aquatic": false
+  },
+  "atlas": "assets/planets/purple/textures/impostors.png",
+  "assets": [
+    {
+      "id": "purple_flora_001",
+      "category": "flora",
+      "name": "Sulfide starwort",
+      "height": 0.21,
+      "model": "assets/planets/purple/flora/purple_flora_001.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_001.png",
+      "card": [
+        0.295694,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.55,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          234.6,
+          359.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_002",
+      "category": "flora",
+      "name": "Sulfide cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/purple/flora/purple_flora_002.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_002.png",
+      "card": [
+        0.3971,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.77,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "forest",
+          "fen"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          234.6,
+          359.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_003",
+      "category": "flora",
+      "name": "Sulfide vault tree",
+      "height": 16.7748,
+      "model": "assets/planets/purple/flora/purple_flora_003.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_003.png",
+      "card": [
+        12.37689,
+        17.845531
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0107,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 8.052,
+        "cluster": 1,
+        "kelvin": [
+          234.6,
+          359.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_004",
+      "category": "flora",
+      "name": "Sulfide ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/purple/flora/purple_flora_004.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_004.png",
+      "card": [
+        0.701402,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          234.6,
+          359.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_005",
+      "category": "flora",
+      "name": "Sulfide brush reed",
+      "height": 1.6183,
+      "model": "assets/planets/purple/flora/purple_flora_005.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_005.png",
+      "card": [
+        1.649507,
+        1.721596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.89,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.1112,
+        "biomes": [
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.777,
+        "cluster": 3,
+        "kelvin": [
+          234.6,
+          359.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_006",
+      "category": "flora",
+      "name": "Sulfide scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/purple/flora/purple_flora_006.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_006.png",
+      "card": [
+        1.145258,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.32,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "upland",
+          "tundra"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          222.6,
+          347.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_007",
+      "category": "flora",
+      "name": "Sulfide fork scrub",
+      "height": 2.0722,
+      "model": "assets/planets/purple/flora/purple_flora_007.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_007.png",
+      "card": [
+        2.499001,
+        2.204468
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 309,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0869,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.995,
+        "cluster": 3,
+        "kelvin": [
+          246.6,
+          371.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_008",
+      "category": "flora",
+      "name": "Sulfide twining runner",
+      "height": 2.6149,
+      "model": "assets/planets/purple/flora/purple_flora_008.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_008.png",
+      "card": [
+        2.237054,
+        2.781809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.72,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0688,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 1.255,
+        "cluster": 3,
+        "kelvin": [
+          234.6,
+          359.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_009",
+      "category": "flora",
+      "name": "Sulfide gill hood",
+      "height": 0.42,
+      "model": "assets/planets/purple/flora/purple_flora_009.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_009.png",
+      "card": [
+        0.869749,
+        0.446808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.87,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "forest",
+          "fen"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          234.6,
+          359.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0.095
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. A hypothetical luciferin reaction in damp gills could attract dispersers in low light. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_010",
+      "category": "flora",
+      "name": "Sulfide shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/purple/flora/purple_flora_010.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_010.png",
+      "card": [
+        1.633887,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.65,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          234.6,
+          359.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0.095
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. A hypothetical luciferin reaction in damp gills could attract dispersers in low light. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_011",
+      "category": "flora",
+      "name": "Sulfide antler reef",
+      "height": 1.3321,
+      "model": "assets/planets/purple/flora/purple_flora_011.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_011.png",
+      "card": [
+        1.715884,
+        1.417128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "reef",
+        "humidity": 0.92,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.1351,
+        "biomes": [
+          "basin",
+          "fen"
+        ],
+        "spacing": 0.639,
+        "cluster": 3,
+        "kelvin": [
+          234.6,
+          359.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_012",
+      "category": "flora",
+      "name": "Sulfide bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/purple/flora/purple_flora_012.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_012.png",
+      "card": [
+        1.144452,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.98,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.235,
+        "cluster": 7,
+        "kelvin": [
+          234.6,
+          359.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Gas chambers keep the radial colony at the illuminated fluid interface. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_013",
+      "category": "flora",
+      "name": "Sulfide barrel store",
+      "height": 0.93,
+      "model": "assets/planets/purple/flora/purple_flora_013.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_013.png",
+      "card": [
+        1.604252,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.12,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 309,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          246.6,
+          371.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_014",
+      "category": "flora",
+      "name": "Sulfide sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/purple/flora/purple_flora_014.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_014.png",
+      "card": [
+        2.840871,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.27,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 309,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          246.6,
+          371.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_015",
+      "category": "flora",
+      "name": "Sulfide lace fern",
+      "height": 0.84,
+      "model": "assets/planets/purple/flora/purple_flora_015.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_015.png",
+      "card": [
+        1.72988,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.83,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "fen",
+          "forest"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          234.6,
+          359.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_016",
+      "category": "flora",
+      "name": "Sulfide fan shrub",
+      "height": 2.2893,
+      "model": "assets/planets/purple/flora/purple_flora_016.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_016.png",
+      "card": [
+        5.149776,
+        2.435426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0786,
+        "biomes": [
+          "meadow"
+        ],
+        "spacing": 1.099,
+        "cluster": 3,
+        "kelvin": [
+          234.6,
+          359.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_017",
+      "category": "flora",
+      "name": "Sulfide spore mace",
+      "height": 0.52,
+      "model": "assets/planets/purple/flora/purple_flora_017.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_017.png",
+      "card": [
+        0.676346,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.52,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          234.6,
+          359.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_018",
+      "category": "flora",
+      "name": "Sulfide creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/purple/flora/purple_flora_018.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_018.png",
+      "card": [
+        2.670948,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.67,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          234.6,
+          359.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_019",
+      "category": "flora",
+      "name": "Sulfide cup trap",
+      "height": 0.79,
+      "model": "assets/planets/purple/flora/purple_flora_019.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_019.png",
+      "card": [
+        1.205741,
+        0.840426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 309,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "specialist",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          246.6,
+          371.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_020",
+      "category": "flora",
+      "name": "Sulfide needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/purple/flora/purple_flora_020.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_020.png",
+      "card": [
+        0.200175,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.28,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          222.6,
+          347.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_021",
+      "category": "flora",
+      "name": "Sulfide pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/purple/flora/purple_flora_021.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_021.png",
+      "card": [
+        1.030365,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "meadow"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          234.6,
+          359.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_022",
+      "category": "flora",
+      "name": "Sulfide bead vine",
+      "height": 1.1052,
+      "model": "assets/planets/purple/flora/purple_flora_022.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_022.png",
+      "card": [
+        1.045192,
+        1.175745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shade",
+        "humidity": 0.76,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1629,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 0.53,
+        "cluster": 3,
+        "kelvin": [
+          234.6,
+          359.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_023",
+      "category": "flora",
+      "name": "Sulfide plate reef",
+      "height": 0.64,
+      "model": "assets/planets/purple/flora/purple_flora_023.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_023.png",
+      "card": [
+        3.691918,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.96,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 1.28,
+        "cluster": 7,
+        "kelvin": [
+          234.6,
+          359.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_024",
+      "category": "flora",
+      "name": "Sulfide stilt tree",
+      "height": 6.1179,
+      "model": "assets/planets/purple/flora/purple_flora_024.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_024.png",
+      "card": [
+        3.905789,
+        6.508405
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "shore",
+        "humidity": 0.8,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0294,
+        "biomes": [
+          "shore",
+          "fen"
+        ],
+        "spacing": 2.937,
+        "cluster": 1,
+        "kelvin": [
+          234.6,
+          359.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_025",
+      "category": "flora",
+      "name": "Sulfide spire conifer",
+      "height": 12.8278,
+      "model": "assets/planets/purple/flora/purple_flora_025.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_025.png",
+      "card": [
+        5.931018,
+        13.646596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.45,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.014,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 6.157,
+        "cluster": 1,
+        "kelvin": [
+          222.6,
+          347.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_026",
+      "category": "flora",
+      "name": "Sulfide parasol tree",
+      "height": 8.8808,
+      "model": "assets/planets/purple/flora/purple_flora_026.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_026.png",
+      "card": [
+        8.21031,
+        9.447659
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "arid",
+        "humidity": 0.3,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 309,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0203,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 4.263,
+        "cluster": 1,
+        "kelvin": [
+          246.6,
+          371.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_027",
+      "category": "flora",
+      "name": "Sulfide pendant tree",
+      "height": 10.8543,
+      "model": "assets/planets/purple/flora/purple_flora_027.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_027.png",
+      "card": [
+        7.53402,
+        11.547127
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.81,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0166,
+        "biomes": [
+          "fen"
+        ],
+        "spacing": 5.21,
+        "cluster": 1,
+        "kelvin": [
+          234.6,
+          359.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_028",
+      "category": "flora",
+      "name": "Sulfide screw tree",
+      "height": 7.302,
+      "model": "assets/planets/purple/flora/purple_flora_028.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_028.png",
+      "card": [
+        5.129366,
+        7.768085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.48,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0247,
+        "biomes": [
+          "upland",
+          "meadow"
+        ],
+        "spacing": 3.505,
+        "cluster": 1,
+        "kelvin": [
+          222.6,
+          347.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_029",
+      "category": "flora",
+      "name": "Sulfide buttress elder",
+      "height": 31.5761,
+      "model": "assets/planets/purple/flora/purple_flora_029.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_029.png",
+      "card": [
+        28.263905,
+        33.591595
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.74,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.0057,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          234.6,
+          359.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_flora_030",
+      "category": "flora",
+      "name": "Sulfide nursery clump",
+      "height": 4.1444,
+      "model": "assets/planets/purple/flora/purple_flora_030.glb",
+      "sprite": "assets/planets/purple/flora/purple_flora_030.png",
+      "card": [
+        1.946142,
+        4.408937
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.61,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0434,
+        "biomes": [
+          "meadow",
+          "fen"
+        ],
+        "spacing": 1.989,
+        "cluster": 3,
+        "kelvin": [
+          234.6,
+          359.4
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. Anoxygenic phototrophs exploit sulfide where sunlight reaches the redox boundary. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "purple_rocks_001",
+      "category": "rocks",
+      "name": "Sulfide basalt pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/purple/rocks/purple_rocks_001.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_001.png",
+      "card": [
+        0.540064,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated contact during transport rounds loose fragments and sorts them into low clusters. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_002",
+      "category": "rocks",
+      "name": "Sulfide shale joint block",
+      "height": 1.45,
+      "model": "assets/planets/purple/rocks/purple_rocks_002.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_002.png",
+      "card": [
+        2.702286,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4286,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_003",
+      "category": "rocks",
+      "name": "Sulfide calcite prism group",
+      "height": 0.67,
+      "model": "assets/planets/purple/rocks/purple_rocks_003.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_003.png",
+      "card": [
+        1.369778,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Growth from a supersaturated fluid exposes crystal faces on crowded parallel prisms. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_004",
+      "category": "rocks",
+      "name": "Sulfide schist rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/purple/rocks/purple_rocks_004.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_004.png",
+      "card": [
+        1.656402,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_005",
+      "category": "rocks",
+      "name": "Sulfide shale tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/purple/rocks/purple_rocks_005.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_005.png",
+      "card": [
+        4.562744,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_006",
+      "category": "rocks",
+      "name": "Sulfide pyrite split nodule",
+      "height": 0.81,
+      "model": "assets/planets/purple/rocks/purple_rocks_006.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_006.png",
+      "card": [
+        2.090721,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_007",
+      "category": "rocks",
+      "name": "Sulfide calcite geode window",
+      "height": 1.1,
+      "model": "assets/planets/purple/rocks/purple_rocks_007.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_007.png",
+      "card": [
+        2.01681,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystals grow inwards from the walls of a fluid or vapour filled cavity. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_008",
+      "category": "rocks",
+      "name": "Sulfide gypsum blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/purple/rocks/purple_rocks_008.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_008.png",
+      "card": [
+        0.748311,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_009",
+      "category": "rocks",
+      "name": "Sulfide basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/purple/rocks/purple_rocks_009.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_009.png",
+      "card": [
+        7.048033,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_010",
+      "category": "rocks",
+      "name": "Sulfide pyrite vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/purple/rocks/purple_rocks_010.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_010.png",
+      "card": [
+        6.253913,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A contrasting infill traces tensile cracks across a fractured exposure. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_011",
+      "category": "rocks",
+      "name": "Sulfide carbonate concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/purple/rocks/purple_rocks_011.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_011.png",
+      "card": [
+        1.979977,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Cement or frost accretion around separate nuclei builds rounded nodules. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_012",
+      "category": "rocks",
+      "name": "Sulfide shale laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/purple/rocks/purple_rocks_012.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_012.png",
+      "card": [
+        4.858114,
+        1.914894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_013",
+      "category": "rocks",
+      "name": "Sulfide breccia breccia",
+      "height": 1.03,
+      "model": "assets/planets/purple/rocks/purple_rocks_013.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_013.png",
+      "card": [
+        1.958762,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_014",
+      "category": "rocks",
+      "name": "Sulfide hoarfrost spray",
+      "height": 0.33,
+      "model": "assets/planets/purple/rocks/purple_rocks_014.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_014.png",
+      "card": [
+        0.48248,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "purple_rocks_015",
+      "category": "rocks",
+      "name": "Sulfide basalt block train",
+      "height": 2.23,
+      "model": "assets/planets/purple/rocks/purple_rocks_015.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_015.png",
+      "card": [
+        13.599545,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_016",
+      "category": "rocks",
+      "name": "Sulfide mica flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/purple/rocks/purple_rocks_016.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_016.png",
+      "card": [
+        2.983275,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_017",
+      "category": "rocks",
+      "name": "Sulfide scoria porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/purple/rocks/purple_rocks_017.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_017.png",
+      "card": [
+        1.442233,
+        0.765957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 309,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_018",
+      "category": "rocks",
+      "name": "Sulfide barite radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/purple/rocks/purple_rocks_018.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_018.png",
+      "card": [
+        0.507329,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Competing plates nucleate at a shared centre and diverge as they grow. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_019",
+      "category": "rocks",
+      "name": "Sulfide slate fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/purple/rocks/purple_rocks_019.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_019.png",
+      "card": [
+        4.414516,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_020",
+      "category": "rocks",
+      "name": "Sulfide chert banded lens",
+      "height": 0.89,
+      "model": "assets/planets/purple/rocks/purple_rocks_020.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_020.png",
+      "card": [
+        2.184942,
+        0.946809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_021",
+      "category": "rocks",
+      "name": "Sulfide basalt rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/purple/rocks/purple_rocks_021.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_021.png",
+      "card": [
+        4.534057,
+        2.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4291,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_022",
+      "category": "rocks",
+      "name": "Sulfide stepped ice",
+      "height": 0.48,
+      "model": "assets/planets/purple/rocks/purple_rocks_022.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_022.png",
+      "card": [
+        0.609656,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "purple_rocks_023",
+      "category": "rocks",
+      "name": "Sulfide mud mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/purple/rocks/purple_rocks_023.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_023.png",
+      "card": [
+        5.274653,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_024",
+      "category": "rocks",
+      "name": "Sulfide silica sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/purple/rocks/purple_rocks_024.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_024.png",
+      "card": [
+        1.293907,
+        0.734043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 309,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Material condensing near an outlet accumulates in successive bulbous coats. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_025",
+      "category": "rocks",
+      "name": "Sulfide ice twins",
+      "height": 0.91,
+      "model": "assets/planets/purple/rocks/purple_rocks_025.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_025.png",
+      "card": [
+        1.239756,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "purple_rocks_026",
+      "category": "rocks",
+      "name": "Sulfide schist striated boss",
+      "height": 1.28,
+      "model": "assets/planets/purple/rocks/purple_rocks_026.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_026.png",
+      "card": [
+        2.361444,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_027",
+      "category": "rocks",
+      "name": "Sulfide basalt scree cone",
+      "height": 1.36,
+      "model": "assets/planets/purple/rocks/purple_rocks_027.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_027.png",
+      "card": [
+        6.148076,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_028",
+      "category": "rocks",
+      "name": "Sulfide sulfide intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/purple/rocks/purple_rocks_028.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_028.png",
+      "card": [
+        14.63945,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_rocks_029",
+      "category": "rocks",
+      "name": "Sulfide rime aggregate",
+      "height": 0.23,
+      "model": "assets/planets/purple/rocks/purple_rocks_029.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_029.png",
+      "card": [
+        0.465642,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "purple_rocks_030",
+      "category": "rocks",
+      "name": "Sulfide quartzite shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/purple/rocks/purple_rocks_030.glb",
+      "sprite": "assets/planets/purple/rocks/purple_rocks_030.png",
+      "card": [
+        1.184849,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_001",
+      "category": "formations",
+      "name": "Sulfide arch",
+      "height": 11.8876,
+      "model": "assets/planets/purple/formations/purple_formations_001.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_001.png",
+      "card": [
+        27.749062,
+        12.646384
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_002",
+      "category": "formations",
+      "name": "Sulfide rim crater",
+      "height": 2.3775,
+      "model": "assets/planets/purple/formations/purple_formations_002.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_002.png",
+      "card": [
+        19.170055,
+        2.529255
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.687,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_003",
+      "category": "formations",
+      "name": "Sulfide needle",
+      "height": 22.7845,
+      "model": "assets/planets/purple/formations/purple_formations_003.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_003.png",
+      "card": [
+        25.196411,
+        24.238831
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2543,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_004",
+      "category": "formations",
+      "name": "Sulfide tiered basin",
+      "height": 4.0616,
+      "model": "assets/planets/purple/formations/purple_formations_004.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_004.png",
+      "card": [
+        29.040178,
+        4.320851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 4.59,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Successive episodes of filling and retreat mark nested levels on a basin wall. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_005",
+      "category": "formations",
+      "name": "Sulfide slot canyon",
+      "height": 9.7082,
+      "model": "assets/planets/purple/formations/purple_formations_005.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_005.png",
+      "card": [
+        44.510368,
+        10.327874
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 10.97,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_006",
+      "category": "formations",
+      "name": "Sulfide rim vent",
+      "height": 2.0803,
+      "model": "assets/planets/purple/formations/purple_formations_006.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_006.png",
+      "card": [
+        4.390699,
+        2.213085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 309,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.351,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_007",
+      "category": "formations",
+      "name": "Sulfide joint cave",
+      "height": 6.5382,
+      "model": "assets/planets/purple/formations/purple_formations_007.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_007.png",
+      "card": [
+        21.265327,
+        6.955532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 7.388,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_008",
+      "category": "formations",
+      "name": "Sulfide pressure ridge",
+      "height": 3.17,
+      "model": "assets/planets/purple/formations/purple_formations_008.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_008.png",
+      "card": [
+        10.581259,
+        3.372341
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.14,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 3.582,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "purple_formations_009",
+      "category": "formations",
+      "name": "Sulfide collapse sinkhole",
+      "height": 4.755,
+      "model": "assets/planets/purple/formations/purple_formations_009.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_009.png",
+      "card": [
+        22.220699,
+        5.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.373,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_010",
+      "category": "formations",
+      "name": "Sulfide fracture swarm",
+      "height": 1.2284,
+      "model": "assets/planets/purple/formations/purple_formations_010.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_010.png",
+      "card": [
+        6.028881,
+        1.306808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.388,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_011",
+      "category": "formations",
+      "name": "Sulfide hoodoo",
+      "height": 8.3213,
+      "model": "assets/planets/purple/formations/purple_formations_011.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_011.png",
+      "card": [
+        19.147947,
+        8.852447
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 9.403,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_012",
+      "category": "formations",
+      "name": "Sulfide lobate tongue",
+      "height": 1.8228,
+      "model": "assets/planets/purple/formations/purple_formations_012.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_012.png",
+      "card": [
+        9.854074,
+        1.939149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 2.06,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_013",
+      "category": "formations",
+      "name": "Sulfide fan apron",
+      "height": 0.8123,
+      "model": "assets/planets/purple/formations/purple_formations_013.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_013.png",
+      "card": [
+        10.3907,
+        0.864149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.918,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_014",
+      "category": "formations",
+      "name": "Sulfide nested caldera",
+      "height": 17.8314,
+      "model": "assets/planets/purple/formations/purple_formations_014.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_014.png",
+      "card": [
+        112.097359,
+        18.969574
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 309,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_015",
+      "category": "formations",
+      "name": "Sulfide mesa",
+      "height": 13.8688,
+      "model": "assets/planets/purple/formations/purple_formations_015.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_015.png",
+      "card": [
+        50.166111,
+        14.754043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_016",
+      "category": "formations",
+      "name": "Sulfide sawtooth divide",
+      "height": 20.8033,
+      "model": "assets/planets/purple/formations/purple_formations_016.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_016.png",
+      "card": [
+        75.424217,
+        22.13117
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Offset joint sets leave pointed summits along a narrow drainage divide. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_017",
+      "category": "formations",
+      "name": "Sulfide sastrugi",
+      "height": 0.2278,
+      "model": "assets/planets/purple/formations/purple_formations_017.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_017.png",
+      "card": [
+        8.266932,
+        0.24234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.257,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "purple_formations_018",
+      "category": "formations",
+      "name": "Sulfide terrace flight",
+      "height": 3.5663,
+      "model": "assets/planets/purple/formations/purple_formations_018.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_018.png",
+      "card": [
+        22.261299,
+        3.793936
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 4.03,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated changes of base level cut a staircase of exposed benches. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_019",
+      "category": "formations",
+      "name": "Sulfide hollow cone",
+      "height": 7.7269,
+      "model": "assets/planets/purple/formations/purple_formations_019.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_019.png",
+      "card": [
+        28.902134,
+        8.220106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 309,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 8.731,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_020",
+      "category": "formations",
+      "name": "Sulfide sinuous channel",
+      "height": 2.8728,
+      "model": "assets/planets/purple/formations/purple_formations_020.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_020.png",
+      "card": [
+        32.092747,
+        3.05617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 3.246,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Flow focused into a shallow trough leaves two curving lateral levees. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_021",
+      "category": "formations",
+      "name": "Sulfide slump blocks",
+      "height": 5.8447,
+      "model": "assets/planets/purple/formations/purple_formations_021.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_021.png",
+      "card": [
+        26.632725,
+        6.217766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 6.605,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_022",
+      "category": "formations",
+      "name": "Sulfide buttress wall",
+      "height": 11.4913,
+      "model": "assets/planets/purple/formations/purple_formations_022.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_022.png",
+      "card": [
+        50.719368,
+        12.224787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_023",
+      "category": "formations",
+      "name": "Sulfide dome field",
+      "height": 5.1513,
+      "model": "assets/planets/purple/formations/purple_formations_023.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_023.png",
+      "card": [
+        33.566242,
+        5.480106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.821,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_024",
+      "category": "formations",
+      "name": "Sulfide radial ejecta",
+      "height": 1.0897,
+      "model": "assets/planets/purple/formations/purple_formations_024.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_024.png",
+      "card": [
+        9.478312,
+        1.159255
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 3.1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.231,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_025",
+      "category": "formations",
+      "name": "Sulfide cleft tower",
+      "height": 16.3454,
+      "model": "assets/planets/purple/formations/purple_formations_025.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_025.png",
+      "card": [
+        27.92366,
+        17.388723
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3929,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_026",
+      "category": "formations",
+      "name": "Sulfide scalloped scarp",
+      "height": 6.4391,
+      "model": "assets/planets/purple/formations/purple_formations_026.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_026.png",
+      "card": [
+        36.768593,
+        6.850106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 297,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 7.276,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_027",
+      "category": "formations",
+      "name": "Sulfide frost polygons",
+      "height": 0.4755,
+      "model": "assets/planets/purple/formations/purple_formations_027.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_027.png",
+      "card": [
+        24.940392,
+        0.505851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.537,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "purple_formations_028",
+      "category": "formations",
+      "name": "Sulfide talus chute",
+      "height": 3.071,
+      "model": "assets/planets/purple/formations/purple_formations_028.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_028.png",
+      "card": [
+        13.948168,
+        3.267021
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.47,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_029",
+      "category": "formations",
+      "name": "Sulfide pierced fin",
+      "height": 9.9063,
+      "model": "assets/planets/purple/formations/purple_formations_029.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_029.png",
+      "card": [
+        42.689259,
+        10.538616
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 11.194,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    },
+    {
+      "id": "purple_formations_030",
+      "category": "formations",
+      "name": "Sulfide summit complex",
+      "height": 36.6534,
+      "model": "assets/planets/purple/formations/purple_formations_030.glb",
+      "sprite": "assets/planets/purple/formations/purple_formations_030.png",
+      "card": [
+        77.179291,
+        38.992973
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 285,
+        "tolerance": 39,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. Extension fractures volcanic beds cut by sulfide-bearing veins."
+    }
+  ],
+  "normal": "assets/planets/purple/textures/normal.png",
+  "roughness": "assets/planets/purple/textures/roughness.png",
+  "albedo": "assets/planets/purple/textures/albedo.png"
+}

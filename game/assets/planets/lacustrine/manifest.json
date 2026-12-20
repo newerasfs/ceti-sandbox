@@ -1,0 +1,5353 @@
+{
+  "id": "lacustrine",
+  "profile": {
+    "referenceGravity": 0.76,
+    "bar": 0.91,
+    "kelvin": 284,
+    "solvent": "fresh water",
+    "environment": "lake",
+    "context": "Fluctuating lake margins favour rhizomes and tall ventilated shoots. Lake sediments alternate with carbonate benches and glacial debris."
+  },
+  "rules": {
+    "cover": [
+      1.44,
+      1.37,
+      0.78
+    ],
+    "stone": 0.62,
+    "relief": 0.75,
+    "patch": 27,
+    "dominant": "Fen parasol tree",
+    "landmark": "Fen sastrugi",
+    "gravity": 0.76,
+    "air": 0.91,
+    "mode": "lake",
+    "growth": "plume",
+    "fracture": "bedded",
+    "dip": 0.06,
+    "roughness": 0.57,
+    "transmission": 0.67,
+    "aquatic": true
+  },
+  "atlas": "assets/planets/lacustrine/textures/impostors.png",
+  "assets": [
+    {
+      "id": "lacustrine_flora_001",
+      "category": "flora",
+      "name": "Fen starwort",
+      "height": 0.21,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_001.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_001.png",
+      "card": [
+        0.344603,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.55,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.07000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_002",
+      "category": "flora",
+      "name": "Fen cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_002.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_002.png",
+      "card": [
+        0.610902,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.77,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "forest",
+          "fen"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.29000000000000004,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_003",
+      "category": "flora",
+      "name": "Fen vault tree",
+      "height": 18.6626,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_003.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_003.png",
+      "card": [
+        16.997997,
+        19.853828
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0096,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 8.958,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.16000000000000003,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_004",
+      "category": "flora",
+      "name": "Fen ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_004.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_004.png",
+      "card": [
+        0.609396,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.88
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_005",
+      "category": "flora",
+      "name": "Fen brush reed",
+      "height": 1.8004,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_005.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_005.png",
+      "card": [
+        3.464858,
+        1.915319
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.89,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "specialist",
+        "collision": 0.052,
+        "flex": 0.1,
+        "biomes": [
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.864,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.41000000000000003,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_006",
+      "category": "flora",
+      "name": "Fen scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_006.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_006.png",
+      "card": [
+        1.477039,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.32,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "upland",
+          "tundra"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          252,
+          332
+        ],
+        "wet": [
+          0,
+          0.8
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_007",
+      "category": "flora",
+      "name": "Fen fork scrub",
+      "height": 2.3054,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_007.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_007.png",
+      "card": [
+        2.703661,
+        2.452553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 296,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0781,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 1.107,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.71
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_008",
+      "category": "flora",
+      "name": "Fen twining runner",
+      "height": 2.9092,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_008.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_008.png",
+      "card": [
+        4.094269,
+        3.094894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.72,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0619,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 1.396,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.24,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_009",
+      "category": "flora",
+      "name": "Fen gill hood",
+      "height": 0.42,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_009.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_009.png",
+      "card": [
+        1.142773,
+        0.446808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.87,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "forest",
+          "fen"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.39,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_010",
+      "category": "flora",
+      "name": "Fen shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_010.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_010.png",
+      "card": [
+        2.176254,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.65,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.17000000000000004,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_011",
+      "category": "flora",
+      "name": "Fen antler reef",
+      "height": 1.482,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_011.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_011.png",
+      "card": [
+        2.154896,
+        1.576596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "reef",
+        "humidity": 0.92,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": true,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.1215,
+        "biomes": [
+          "shelf"
+        ],
+        "spacing": 2.4,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.44000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0,
+        "depth": [
+          0.12,
+          1.5
+        ],
+        "exposure": 0.55
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_012",
+      "category": "flora",
+      "name": "Fen bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_012.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_012.png",
+      "card": [
+        1.109675,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.98,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": true,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "shelf"
+        ],
+        "spacing": 2.4,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.5,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0,
+        "depth": [
+          0.12,
+          3.8
+        ],
+        "exposure": 0.55
+      },
+      "rationale": "Gas chambers keep the radial colony at the illuminated fluid interface. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_013",
+      "category": "flora",
+      "name": "Fen barrel store",
+      "height": 0.93,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_013.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_013.png",
+      "card": [
+        1.812206,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.12,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 296,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.6
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_014",
+      "category": "flora",
+      "name": "Fen sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_014.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_014.png",
+      "card": [
+        3.256314,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.27,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 296,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.75
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_015",
+      "category": "flora",
+      "name": "Fen lace fern",
+      "height": 0.84,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_015.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_015.png",
+      "card": [
+        2.548272,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.83,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "fen",
+          "forest"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.35,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_016",
+      "category": "flora",
+      "name": "Fen fan shrub",
+      "height": 2.5469,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_016.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_016.png",
+      "card": [
+        6.592517,
+        2.709468
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0707,
+        "biomes": [
+          "meadow"
+        ],
+        "spacing": 1.223,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.94
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_017",
+      "category": "flora",
+      "name": "Fen spore mace",
+      "height": 0.52,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_017.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_017.png",
+      "card": [
+        1.143448,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.52,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.040000000000000036,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_018",
+      "category": "flora",
+      "name": "Fen creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_018.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_018.png",
+      "card": [
+        3.197334,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.67,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.19000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_019",
+      "category": "flora",
+      "name": "Fen cup trap",
+      "height": 0.79,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_019.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_019.png",
+      "card": [
+        1.834214,
+        0.840426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.64,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 296,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.16000000000000003,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_020",
+      "category": "flora",
+      "name": "Fen needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_020.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_020.png",
+      "card": [
+        0.37369,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.28,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          252,
+          332
+        ],
+        "wet": [
+          0,
+          0.76
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_021",
+      "category": "flora",
+      "name": "Fen pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_021.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_021.png",
+      "card": [
+        1.214951,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "meadow"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.010000000000000009,
+          0.97
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_022",
+      "category": "flora",
+      "name": "Fen bead vine",
+      "height": 1.2295,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_022.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_022.png",
+      "card": [
+        1.729882,
+        1.307979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shade",
+        "humidity": 0.76,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1464,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 0.59,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.28,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_023",
+      "category": "flora",
+      "name": "Fen plate reef",
+      "height": 0.64,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_023.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_023.png",
+      "card": [
+        3.639208,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "drift",
+        "humidity": 0.96,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": true,
+        "role": "floating colony",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "shore",
+          "shelf"
+        ],
+        "spacing": 2.4,
+        "cluster": 7,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.48,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0,
+        "depth": [
+          0.12,
+          1.5
+        ],
+        "exposure": 0.55
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_024",
+      "category": "flora",
+      "name": "Fen stilt tree",
+      "height": 6.8064,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_024.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_024.png",
+      "card": [
+        5.050557,
+        7.240851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "shore",
+        "humidity": 0.8,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "specialist",
+        "collision": 0.052,
+        "flex": 0.0264,
+        "biomes": [
+          "shore",
+          "fen"
+        ],
+        "spacing": 3.267,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.32000000000000006,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_025",
+      "category": "flora",
+      "name": "Fen spire conifer",
+      "height": 14.2714,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_025.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_025.png",
+      "card": [
+        6.868773,
+        15.182341
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.45,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0126,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 6.85,
+        "cluster": 1,
+        "kelvin": [
+          252,
+          332
+        ],
+        "wet": [
+          0,
+          0.9299999999999999
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_026",
+      "category": "flora",
+      "name": "Fen parasol tree",
+      "height": 9.8802,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_026.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_026.png",
+      "card": [
+        11.114321,
+        10.510852
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "arid",
+        "humidity": 0.3,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 296,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0182,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 4.742,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.78
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_027",
+      "category": "flora",
+      "name": "Fen pendant tree",
+      "height": 12.0758,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_027.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_027.png",
+      "card": [
+        10.428864,
+        12.846597
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.81,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0149,
+        "biomes": [
+          "fen"
+        ],
+        "spacing": 5.796,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.33000000000000007,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_028",
+      "category": "flora",
+      "name": "Fen screw tree",
+      "height": 8.1237,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_028.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_028.png",
+      "card": [
+        6.491473,
+        8.642234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.48,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0222,
+        "biomes": [
+          "upland",
+          "meadow"
+        ],
+        "spacing": 3.899,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0,
+          0.96
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_029",
+      "category": "flora",
+      "name": "Fen buttress elder",
+      "height": 35.1296,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_029.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_029.png",
+      "card": [
+        39.044769,
+        37.371914
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.74,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.0051,
+        "biomes": [
+          "forest"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.26,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_flora_030",
+      "category": "flora",
+      "name": "Fen nursery clump",
+      "height": 4.6108,
+      "model": "assets/planets/lacustrine/flora/lacustrine_flora_030.glb",
+      "sprite": "assets/planets/lacustrine/flora/lacustrine_flora_030.png",
+      "card": [
+        2.892492,
+        4.905106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "basin",
+        "humidity": 0.61,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.039,
+        "biomes": [
+          "meadow",
+          "fen"
+        ],
+        "spacing": 2.213,
+        "cluster": 3,
+        "kelvin": [
+          263,
+          332
+        ],
+        "wet": [
+          0.13,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. Fluctuating lake margins favour rhizomes and tall ventilated shoots. Steep, narrow surfaces shed condensate or loose frost."
+    },
+    {
+      "id": "lacustrine_rocks_001",
+      "category": "rocks",
+      "name": "Fen quartz pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_001.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_001.png",
+      "card": [
+        0.510819,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated contact during transport rounds loose fragments and sorts them into low clusters. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_002",
+      "category": "rocks",
+      "name": "Fen granite joint block",
+      "height": 1.45,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_002.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_002.png",
+      "card": [
+        2.722751,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4319,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_003",
+      "category": "rocks",
+      "name": "Fen calcite prism group",
+      "height": 0.67,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_003.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_003.png",
+      "card": [
+        0.911535,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Growth from a supersaturated fluid exposes crystal faces on crowded parallel prisms. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_004",
+      "category": "rocks",
+      "name": "Fen gneiss rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_004.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_004.png",
+      "card": [
+        2.129376,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_005",
+      "category": "rocks",
+      "name": "Fen shale tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_005.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_005.png",
+      "card": [
+        4.123126,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_006",
+      "category": "rocks",
+      "name": "Fen chert split nodule",
+      "height": 0.81,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_006.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_006.png",
+      "card": [
+        2.000971,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_007",
+      "category": "rocks",
+      "name": "Fen quartz geode window",
+      "height": 1.1,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_007.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_007.png",
+      "card": [
+        1.714031,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystals grow inwards from the walls of a fluid or vapour filled cavity. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_008",
+      "category": "rocks",
+      "name": "Fen gypsum blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_008.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_008.png",
+      "card": [
+        0.510685,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_009",
+      "category": "rocks",
+      "name": "Fen basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_009.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_009.png",
+      "card": [
+        6.766321,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_010",
+      "category": "rocks",
+      "name": "Fen calcite vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_010.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_010.png",
+      "card": [
+        5.107445,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4351,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A contrasting infill traces tensile cracks across a fractured exposure. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_011",
+      "category": "rocks",
+      "name": "Fen marl concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_011.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_011.png",
+      "card": [
+        1.559653,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Cement or frost accretion around separate nuclei builds rounded nodules. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_012",
+      "category": "rocks",
+      "name": "Fen sandstone laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_012.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_012.png",
+      "card": [
+        6.423658,
+        1.914894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_013",
+      "category": "rocks",
+      "name": "Fen tillite breccia",
+      "height": 1.03,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_013.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_013.png",
+      "card": [
+        1.934803,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_014",
+      "category": "rocks",
+      "name": "Fen hoarfrost spray",
+      "height": 0.33,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_014.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_014.png",
+      "card": [
+        0.282179,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "lacustrine_rocks_015",
+      "category": "rocks",
+      "name": "Fen limestone block train",
+      "height": 2.23,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_015.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_015.png",
+      "card": [
+        9.368331,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_016",
+      "category": "rocks",
+      "name": "Fen mica flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_016.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_016.png",
+      "card": [
+        2.985058,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_017",
+      "category": "rocks",
+      "name": "Fen scoria porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_017.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_017.png",
+      "card": [
+        1.368137,
+        0.765957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 296,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_018",
+      "category": "rocks",
+      "name": "Fen calcite radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_018.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_018.png",
+      "card": [
+        0.522689,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Competing plates nucleate at a shared centre and diverge as they grow. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_019",
+      "category": "rocks",
+      "name": "Fen slate fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_019.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_019.png",
+      "card": [
+        3.074912,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.416,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_020",
+      "category": "rocks",
+      "name": "Fen flint banded lens",
+      "height": 0.89,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_020.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_020.png",
+      "card": [
+        1.857404,
+        0.946808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_021",
+      "category": "rocks",
+      "name": "Fen dolomite rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_021.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_021.png",
+      "card": [
+        4.318218,
+        2.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.4087,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_022",
+      "category": "rocks",
+      "name": "Fen stepped ice",
+      "height": 0.48,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_022.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_022.png",
+      "card": [
+        0.797687,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "lacustrine_rocks_023",
+      "category": "rocks",
+      "name": "Fen clay mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_023.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_023.png",
+      "card": [
+        4.114913,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_024",
+      "category": "rocks",
+      "name": "Fen travertine sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_024.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_024.png",
+      "card": [
+        1.221023,
+        0.734042
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 296,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Material condensing near an outlet accumulates in successive bulbous coats. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_025",
+      "category": "rocks",
+      "name": "Fen ice twins",
+      "height": 0.91,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_025.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_025.png",
+      "card": [
+        0.75023,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "lacustrine_rocks_026",
+      "category": "rocks",
+      "name": "Fen schist striated boss",
+      "height": 1.28,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_026.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_026.png",
+      "card": [
+        2.474046,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_027",
+      "category": "rocks",
+      "name": "Fen gravel scree cone",
+      "height": 1.36,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_027.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_027.png",
+      "card": [
+        6.597293,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_028",
+      "category": "rocks",
+      "name": "Fen ironstone intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_028.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_028.png",
+      "card": [
+        12.30842,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_rocks_029",
+      "category": "rocks",
+      "name": "Fen rime aggregate",
+      "height": 0.23,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_029.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_029.png",
+      "card": [
+        0.454798,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "lacustrine_rocks_030",
+      "category": "rocks",
+      "name": "Fen quartzite shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/lacustrine/rocks/lacustrine_rocks_030.glb",
+      "sprite": "assets/planets/lacustrine/rocks/lacustrine_rocks_030.png",
+      "card": [
+        1.148232,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_001",
+      "category": "formations",
+      "name": "Fen arch",
+      "height": 12.817,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_001.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_001.png",
+      "card": [
+        30.753626,
+        13.635107
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_002",
+      "category": "formations",
+      "name": "Fen rim crater",
+      "height": 2.5634,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_002.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_002.png",
+      "card": [
+        20.011702,
+        2.727021
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.897,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_003",
+      "category": "formations",
+      "name": "Fen needle",
+      "height": 24.5659,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_003.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_003.png",
+      "card": [
+        30.992943,
+        26.133938
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2902,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_004",
+      "category": "formations",
+      "name": "Fen tiered basin",
+      "height": 4.3791,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_004.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_004.png",
+      "card": [
+        29.632032,
+        4.658617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 4.948,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Successive episodes of filling and retreat mark nested levels on a basin wall. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_005",
+      "category": "formations",
+      "name": "Fen slot canyon",
+      "height": 10.4672,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_005.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_005.png",
+      "card": [
+        42.161888,
+        11.13532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 11.828,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_006",
+      "category": "formations",
+      "name": "Fen rim vent",
+      "height": 2.243,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_006.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_006.png",
+      "card": [
+        4.424999,
+        2.38617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 296,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.535,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_007",
+      "category": "formations",
+      "name": "Fen joint cave",
+      "height": 7.0493,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_007.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_007.png",
+      "card": [
+        17.479744,
+        7.499256
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 7.966,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_008",
+      "category": "formations",
+      "name": "Fen pressure ridge",
+      "height": 3.4179,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_008.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_008.png",
+      "card": [
+        9.736625,
+        3.636064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.14,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 3.862,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "lacustrine_formations_009",
+      "category": "formations",
+      "name": "Fen collapse sinkhole",
+      "height": 5.1268,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_009.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_009.png",
+      "card": [
+        22.924528,
+        5.454042
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.793,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_010",
+      "category": "formations",
+      "name": "Fen fracture swarm",
+      "height": 1.3244,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_010.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_010.png",
+      "card": [
+        5.880218,
+        1.408936
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.497,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_011",
+      "category": "formations",
+      "name": "Fen hoodoo",
+      "height": 8.9719,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_011.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_011.png",
+      "card": [
+        10.517778,
+        9.544575
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2696,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 10.138,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_012",
+      "category": "formations",
+      "name": "Fen lobate tongue",
+      "height": 1.9653,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_012.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_012.png",
+      "card": [
+        8.735313,
+        2.090745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 2.221,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_013",
+      "category": "formations",
+      "name": "Fen fan apron",
+      "height": 0.8758,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_013.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_013.png",
+      "card": [
+        7.737263,
+        0.931702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.99,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_014",
+      "category": "formations",
+      "name": "Fen nested caldera",
+      "height": 19.2255,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_014.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_014.png",
+      "card": [
+        109.336281,
+        20.45266
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 296,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_015",
+      "category": "formations",
+      "name": "Fen mesa",
+      "height": 14.9532,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_015.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_015.png",
+      "card": [
+        51.082703,
+        15.90766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_016",
+      "category": "formations",
+      "name": "Fen sawtooth divide",
+      "height": 22.4297,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_016.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_016.png",
+      "card": [
+        77.746956,
+        23.861383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Offset joint sets leave pointed summits along a narrow drainage divide. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_017",
+      "category": "formations",
+      "name": "Fen sastrugi",
+      "height": 0.2457,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_017.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_017.png",
+      "card": [
+        6.858425,
+        0.261383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 3.1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.278,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "lacustrine_formations_018",
+      "category": "formations",
+      "name": "Fen terrace flight",
+      "height": 3.8451,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_018.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_018.png",
+      "card": [
+        19.18667,
+        4.090532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 4.345,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated changes of base level cut a staircase of exposed benches. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_019",
+      "category": "formations",
+      "name": "Fen hollow cone",
+      "height": 8.331,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_019.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_019.png",
+      "card": [
+        29.364288,
+        8.862766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 296,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 9.414,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_020",
+      "category": "formations",
+      "name": "Fen sinuous channel",
+      "height": 3.0974,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_020.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_020.png",
+      "card": [
+        27.286331,
+        3.295106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 3.5,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Flow focused into a shallow trough leaves two curving lateral levees. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_021",
+      "category": "formations",
+      "name": "Fen slump blocks",
+      "height": 6.3017,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_021.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_021.png",
+      "card": [
+        28.245052,
+        6.703936
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 7.121,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_022",
+      "category": "formations",
+      "name": "Fen buttress wall",
+      "height": 12.3898,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_022.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_022.png",
+      "card": [
+        49.186924,
+        13.180638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_023",
+      "category": "formations",
+      "name": "Fen dome field",
+      "height": 5.554,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_023.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_023.png",
+      "card": [
+        29.262411,
+        5.908511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 6.276,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_024",
+      "category": "formations",
+      "name": "Fen radial ejecta",
+      "height": 1.1749,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_024.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_024.png",
+      "card": [
+        8.59304,
+        1.249894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.328,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_025",
+      "category": "formations",
+      "name": "Fen cleft tower",
+      "height": 17.6234,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_025.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_025.png",
+      "card": [
+        22.409649,
+        18.748297
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2925,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_026",
+      "category": "formations",
+      "name": "Fen scalloped scarp",
+      "height": 6.9425,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_026.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_026.png",
+      "card": [
+        36.782436,
+        7.385638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 284,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 7.845,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_027",
+      "category": "formations",
+      "name": "Fen frost polygons",
+      "height": 0.5127,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_027.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_027.png",
+      "card": [
+        17.562426,
+        0.545426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.579,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "lacustrine_formations_028",
+      "category": "formations",
+      "name": "Fen talus chute",
+      "height": 3.3111,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_028.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_028.png",
+      "card": [
+        13.097937,
+        3.522447
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.742,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_029",
+      "category": "formations",
+      "name": "Fen pierced fin",
+      "height": 10.6808,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_029.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_029.png",
+      "card": [
+        44.85746,
+        11.362554
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. Lake sediments alternate with carbonate benches and glacial debris."
+    },
+    {
+      "id": "lacustrine_formations_030",
+      "category": "formations",
+      "name": "Fen summit complex",
+      "height": 39.519,
+      "model": "assets/planets/lacustrine/formations/lacustrine_formations_030.glb",
+      "sprite": "assets/planets/lacustrine/formations/lacustrine_formations_030.png",
+      "card": [
+        80.775826,
+        42.041489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 272,
+        "tolerance": 37,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. Lake sediments alternate with carbonate benches and glacial debris."
+    }
+  ],
+  "normal": "assets/planets/lacustrine/textures/normal.png",
+  "roughness": "assets/planets/lacustrine/textures/roughness.png",
+  "albedo": "assets/planets/lacustrine/textures/albedo.png"
+}

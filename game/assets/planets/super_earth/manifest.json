@@ -1,0 +1,5327 @@
+{
+  "id": "super_earth",
+  "profile": {
+    "referenceGravity": 2.26,
+    "bar": 1.8,
+    "kelvin": 269,
+    "solvent": "pore water",
+    "environment": "dry",
+    "context": "Strong gravity favours compact collectors with broad supports wherever groundwater persists. High overburden and slope failure favour low fractured basalt scarps."
+  },
+  "rules": {
+    "cover": [
+      0.56,
+      0.46,
+      0.31
+    ],
+    "stone": 1.17,
+    "relief": 1.2,
+    "patch": 33,
+    "dominant": "Gravity shield pendant tree",
+    "landmark": "Gravity shield needle",
+    "gravity": 2.26,
+    "air": 1.8,
+    "mode": "dry",
+    "growth": "terrace",
+    "fracture": "slab",
+    "dip": 0.08,
+    "roughness": 0.82,
+    "transmission": 0.22,
+    "aquatic": false
+  },
+  "atlas": "assets/planets/super_earth/textures/impostors.png",
+  "assets": [
+    {
+      "id": "super_earth_flora_001",
+      "category": "flora",
+      "name": "Gravity shield starwort",
+      "height": 0.21,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_001.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_001.png",
+      "card": [
+        0.335035,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.275,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          213.0,
+          325.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_002",
+      "category": "flora",
+      "name": "Gravity shield cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_002.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_002.png",
+      "card": [
+        0.655696,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.385,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          213.0,
+          325.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_003",
+      "category": "flora",
+      "name": "Gravity shield vault tree",
+      "height": 7.0862,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_003.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_003.png",
+      "card": [
+        6.340362,
+        7.538511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.32,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0254,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 3.401,
+        "cluster": 1,
+        "kelvin": [
+          213.0,
+          325.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_004",
+      "category": "flora",
+      "name": "Gravity shield ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_004.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_004.png",
+      "card": [
+        1.088209,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.2,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          213.0,
+          325.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_005",
+      "category": "flora",
+      "name": "Gravity shield brush reed",
+      "height": 0.6836,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_005.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_005.png",
+      "card": [
+        0.950527,
+        0.727234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shore",
+        "humidity": 0.445,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          213.0,
+          325.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_006",
+      "category": "flora",
+      "name": "Gravity shield scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_006.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_006.png",
+      "card": [
+        1.898545,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.16,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          201.0,
+          313.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_007",
+      "category": "flora",
+      "name": "Gravity shield fork scrub",
+      "height": 0.8754,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_007.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_007.png",
+      "card": [
+        1.893831,
+        0.931277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.115,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.2056,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.42,
+        "cluster": 7,
+        "kelvin": [
+          225.0,
+          337.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_008",
+      "category": "flora",
+      "name": "Gravity shield twining runner",
+      "height": 1.1046,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_008.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_008.png",
+      "card": [
+        1.427909,
+        1.175106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.36,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.163,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.53,
+        "cluster": 3,
+        "kelvin": [
+          213.0,
+          325.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_009",
+      "category": "flora",
+      "name": "Gravity shield gill hood",
+      "height": 0.42,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_009.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_009.png",
+      "card": [
+        1.080756,
+        0.446808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.435,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          213.0,
+          325.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_010",
+      "category": "flora",
+      "name": "Gravity shield shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_010.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_010.png",
+      "card": [
+        2.258915,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.325,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          213.0,
+          325.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_011",
+      "category": "flora",
+      "name": "Gravity shield antler reef",
+      "height": 0.5627,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_011.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_011.png",
+      "card": [
+        1.04167,
+        0.598617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "reef",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.27,
+        "cluster": 7,
+        "kelvin": [
+          213.0,
+          325.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_012",
+      "category": "flora",
+      "name": "Gravity shield bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_012.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_012.png",
+      "card": [
+        2.981392,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.235,
+        "cluster": 7,
+        "kelvin": [
+          213.0,
+          325.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "This buoyant dispersal form is reconstructed at a former or hypothetical fluid interface. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_013",
+      "category": "flora",
+      "name": "Gravity shield barrel store",
+      "height": 0.93,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_013.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_013.png",
+      "card": [
+        2.005992,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.06,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          225.0,
+          337.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_014",
+      "category": "flora",
+      "name": "Gravity shield sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_014.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_014.png",
+      "card": [
+        3.037246,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.135,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          225.0,
+          337.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_015",
+      "category": "flora",
+      "name": "Gravity shield lace fern",
+      "height": 0.84,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_015.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_015.png",
+      "card": [
+        2.346639,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.415,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          213.0,
+          325.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_016",
+      "category": "flora",
+      "name": "Gravity shield fan shrub",
+      "height": 0.9671,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_016.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_016.png",
+      "card": [
+        2.713828,
+        1.02883
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1861,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.464,
+        "cluster": 7,
+        "kelvin": [
+          213.0,
+          325.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_017",
+      "category": "flora",
+      "name": "Gravity shield spore mace",
+      "height": 0.52,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_017.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_017.png",
+      "card": [
+        0.93897,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.26,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          213.0,
+          325.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_018",
+      "category": "flora",
+      "name": "Gravity shield creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_018.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_018.png",
+      "card": [
+        3.383742,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.335,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          213.0,
+          325.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_019",
+      "category": "flora",
+      "name": "Gravity shield cup trap",
+      "height": 0.79,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_019.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_019.png",
+      "card": [
+        1.552482,
+        0.840426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.32,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          225.0,
+          337.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_020",
+      "category": "flora",
+      "name": "Gravity shield needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_020.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_020.png",
+      "card": [
+        0.308461,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.14,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          201.0,
+          313.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_021",
+      "category": "flora",
+      "name": "Gravity shield pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_021.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_021.png",
+      "card": [
+        1.789798,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.245,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          213.0,
+          325.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_022",
+      "category": "flora",
+      "name": "Gravity shield bead vine",
+      "height": 0.4669,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_022.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_022.png",
+      "card": [
+        0.577053,
+        0.496702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.38,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.224,
+        "cluster": 7,
+        "kelvin": [
+          213.0,
+          325.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_023",
+      "category": "flora",
+      "name": "Gravity shield plate reef",
+      "height": 0.64,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_023.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_023.png",
+      "card": [
+        7.883243,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shore",
+        "humidity": 0.48,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 1.28,
+        "cluster": 7,
+        "kelvin": [
+          213.0,
+          325.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_024",
+      "category": "flora",
+      "name": "Gravity shield stilt tree",
+      "height": 2.5844,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_024.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_024.png",
+      "card": [
+        2.313612,
+        2.749362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0696,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 1.241,
+        "cluster": 3,
+        "kelvin": [
+          213.0,
+          325.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_025",
+      "category": "flora",
+      "name": "Gravity shield spire conifer",
+      "height": 5.4189,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_025.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_025.png",
+      "card": [
+        3.205481,
+        5.764787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.225,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0332,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 2.601,
+        "cluster": 3,
+        "kelvin": [
+          201.0,
+          313.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_026",
+      "category": "flora",
+      "name": "Gravity shield parasol tree",
+      "height": 3.7515,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_026.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_026.png",
+      "card": [
+        4.340577,
+        3.990957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.15,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.048,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 1.801,
+        "cluster": 3,
+        "kelvin": [
+          225.0,
+          337.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_027",
+      "category": "flora",
+      "name": "Gravity shield pendant tree",
+      "height": 4.5852,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_027.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_027.png",
+      "card": [
+        3.995152,
+        4.877872
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.405,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0393,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.201,
+        "cluster": 3,
+        "kelvin": [
+          213.0,
+          325.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_028",
+      "category": "flora",
+      "name": "Gravity shield screw tree",
+      "height": 3.0846,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_028.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_028.png",
+      "card": [
+        2.572705,
+        3.281489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0584,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 1.481,
+        "cluster": 3,
+        "kelvin": [
+          201.0,
+          313.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_029",
+      "category": "flora",
+      "name": "Gravity shield buttress elder",
+      "height": 13.3388,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_029.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_029.png",
+      "card": [
+        14.380589,
+        14.190213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.37,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.0135,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 6.403,
+        "cluster": 1,
+        "kelvin": [
+          213.0,
+          325.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_flora_030",
+      "category": "flora",
+      "name": "Gravity shield nursery clump",
+      "height": 1.7507,
+      "model": "assets/planets/super_earth/flora/super_earth_flora_030.glb",
+      "sprite": "assets/planets/super_earth/flora/super_earth_flora_030.png",
+      "card": [
+        1.140784,
+        1.862447
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.305,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.1028,
+        "biomes": [
+          "steppe",
+          "vent"
+        ],
+        "spacing": 0.84,
+        "cluster": 3,
+        "kelvin": [
+          213.0,
+          325.0
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. Strong gravity favours compact collectors with broad supports wherever groundwater persists. Low horizontal tiers limit bending moments at the base."
+    },
+    {
+      "id": "super_earth_rocks_001",
+      "category": "rocks",
+      "name": "Gravity shield basalt pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_001.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_001.png",
+      "card": [
+        0.452925,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated contact during transport rounds loose fragments and sorts them into low clusters. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_002",
+      "category": "rocks",
+      "name": "Gravity shield dolerite joint block",
+      "height": 1.45,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_002.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_002.png",
+      "card": [
+        3.721839,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_003",
+      "category": "rocks",
+      "name": "Gravity shield gypsum prism group",
+      "height": 0.67,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_003.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_003.png",
+      "card": [
+        1.652843,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Growth from a supersaturated fluid exposes crystal faces on crowded parallel prisms. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_004",
+      "category": "rocks",
+      "name": "Gravity shield breccia rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_004.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_004.png",
+      "card": [
+        1.994971,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_005",
+      "category": "rocks",
+      "name": "Gravity shield sandstone tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_005.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_005.png",
+      "card": [
+        5.815806,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_006",
+      "category": "rocks",
+      "name": "Gravity shield chert split nodule",
+      "height": 0.81,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_006.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_006.png",
+      "card": [
+        3.105518,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_007",
+      "category": "rocks",
+      "name": "Gravity shield quartz geode window",
+      "height": 1.1,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_007.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_007.png",
+      "card": [
+        2.6225,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystals grow inwards from the walls of a fluid or vapour filled cavity. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_008",
+      "category": "rocks",
+      "name": "Gravity shield gypsum blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_008.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_008.png",
+      "card": [
+        0.994771,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_009",
+      "category": "rocks",
+      "name": "Gravity shield basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_009.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_009.png",
+      "card": [
+        8.564458,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_010",
+      "category": "rocks",
+      "name": "Gravity shield silica vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_010.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_010.png",
+      "card": [
+        8.096429,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A contrasting infill traces tensile cracks across a fractured exposure. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_011",
+      "category": "rocks",
+      "name": "Gravity shield hematite concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_011.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_011.png",
+      "card": [
+        2.321392,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Cement or frost accretion around separate nuclei builds rounded nodules. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_012",
+      "category": "rocks",
+      "name": "Gravity shield sandstone laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_012.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_012.png",
+      "card": [
+        6.482653,
+        1.914894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_013",
+      "category": "rocks",
+      "name": "Gravity shield basalt breccia",
+      "height": 1.03,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_013.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_013.png",
+      "card": [
+        2.898321,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_014",
+      "category": "rocks",
+      "name": "Gravity shield hoarfrost spray",
+      "height": 0.33,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_014.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_014.png",
+      "card": [
+        0.471195,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "super_earth_rocks_015",
+      "category": "rocks",
+      "name": "Gravity shield basalt block train",
+      "height": 2.23,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_015.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_015.png",
+      "card": [
+        15.584169,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_016",
+      "category": "rocks",
+      "name": "Gravity shield mica flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_016.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_016.png",
+      "card": [
+        3.744661,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_017",
+      "category": "rocks",
+      "name": "Gravity shield scoria porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_017.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_017.png",
+      "card": [
+        1.881963,
+        0.765957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_018",
+      "category": "rocks",
+      "name": "Gravity shield gypsum radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_018.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_018.png",
+      "card": [
+        0.682492,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Competing plates nucleate at a shared centre and diverge as they grow. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_019",
+      "category": "rocks",
+      "name": "Gravity shield mudstone fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_019.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_019.png",
+      "card": [
+        5.51951,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_020",
+      "category": "rocks",
+      "name": "Gravity shield chert banded lens",
+      "height": 0.89,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_020.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_020.png",
+      "card": [
+        2.912945,
+        0.946809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_021",
+      "category": "rocks",
+      "name": "Gravity shield basalt rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_021.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_021.png",
+      "card": [
+        6.527275,
+        2.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_022",
+      "category": "rocks",
+      "name": "Gravity shield stepped ice",
+      "height": 0.48,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_022.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_022.png",
+      "card": [
+        1.014565,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "super_earth_rocks_023",
+      "category": "rocks",
+      "name": "Gravity shield clay mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_023.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_023.png",
+      "card": [
+        5.578789,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_024",
+      "category": "rocks",
+      "name": "Gravity shield silica sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_024.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_024.png",
+      "card": [
+        1.444327,
+        0.734043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Material condensing near an outlet accumulates in successive bulbous coats. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_025",
+      "category": "rocks",
+      "name": "Gravity shield ice twins",
+      "height": 0.91,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_025.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_025.png",
+      "card": [
+        1.434984,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "super_earth_rocks_026",
+      "category": "rocks",
+      "name": "Gravity shield basalt striated boss",
+      "height": 1.28,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_026.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_026.png",
+      "card": [
+        3.116204,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_027",
+      "category": "rocks",
+      "name": "Gravity shield sandstone scree cone",
+      "height": 1.36,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_027.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_027.png",
+      "card": [
+        7.0455,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_028",
+      "category": "rocks",
+      "name": "Gravity shield ironstone intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_028.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_028.png",
+      "card": [
+        21.486643,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_rocks_029",
+      "category": "rocks",
+      "name": "Gravity shield rime aggregate",
+      "height": 0.23,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_029.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_029.png",
+      "card": [
+        0.63407,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "super_earth_rocks_030",
+      "category": "rocks",
+      "name": "Gravity shield basalt shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/super_earth/rocks/super_earth_rocks_030.glb",
+      "sprite": "assets/planets/super_earth/rocks/super_earth_rocks_030.png",
+      "card": [
+        1.362839,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_001",
+      "category": "formations",
+      "name": "Gravity shield arch",
+      "height": 9.8672,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_001.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_001.png",
+      "card": [
+        29.038668,
+        10.497021
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 11.15,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_002",
+      "category": "formations",
+      "name": "Gravity shield rim crater",
+      "height": 1.9734,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_002.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_002.png",
+      "card": [
+        17.407015,
+        2.099362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.23,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_003",
+      "category": "formations",
+      "name": "Gravity shield needle",
+      "height": 18.9122,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_003.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_003.png",
+      "card": [
+        27.032328,
+        20.119362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.21700000000000003,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.3288,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_004",
+      "category": "formations",
+      "name": "Gravity shield tiered basin",
+      "height": 3.3713,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_004.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_004.png",
+      "card": [
+        25.912081,
+        3.586489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 3.81,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Successive episodes of filling and retreat mark nested levels on a basin wall. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_005",
+      "category": "formations",
+      "name": "Gravity shield slot canyon",
+      "height": 8.0582,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_005.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_005.png",
+      "card": [
+        40.316505,
+        8.572553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 9.106,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_006",
+      "category": "formations",
+      "name": "Gravity shield rim vent",
+      "height": 1.7268,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_006.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_006.png",
+      "card": [
+        4.219718,
+        1.837021
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 1.951,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_007",
+      "category": "formations",
+      "name": "Gravity shield joint cave",
+      "height": 5.427,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_007.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_007.png",
+      "card": [
+        22.913712,
+        5.773404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 6.133,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_008",
+      "category": "formations",
+      "name": "Gravity shield pressure ridge",
+      "height": 2.6313,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_008.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_008.png",
+      "card": [
+        9.527854,
+        2.799255
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.14,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 2.973,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "super_earth_formations_009",
+      "category": "formations",
+      "name": "Gravity shield collapse sinkhole",
+      "height": 3.9469,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_009.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_009.png",
+      "card": [
+        22.465036,
+        4.19883
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 4.46,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_010",
+      "category": "formations",
+      "name": "Gravity shield fracture swarm",
+      "height": 1.0196,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_010.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_010.png",
+      "card": [
+        5.35953,
+        1.084681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.152,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_011",
+      "category": "formations",
+      "name": "Gravity shield hoodoo",
+      "height": 6.9071,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_011.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_011.png",
+      "card": [
+        12.25034,
+        7.347979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.4079,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 7.805,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_012",
+      "category": "formations",
+      "name": "Gravity shield lobate tongue",
+      "height": 1.513,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_012.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_012.png",
+      "card": [
+        11.83008,
+        1.609574
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.71,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_013",
+      "category": "formations",
+      "name": "Gravity shield fan apron",
+      "height": 0.6743,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_013.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_013.png",
+      "card": [
+        5.50868,
+        0.71734
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.762,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_014",
+      "category": "formations",
+      "name": "Gravity shield nested caldera",
+      "height": 14.8008,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_014.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_014.png",
+      "card": [
+        111.212616,
+        15.745532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_015",
+      "category": "formations",
+      "name": "Gravity shield mesa",
+      "height": 11.5118,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_015.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_015.png",
+      "card": [
+        50.418091,
+        12.246595
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_016",
+      "category": "formations",
+      "name": "Gravity shield sawtooth divide",
+      "height": 17.2677,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_016.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_016.png",
+      "card": [
+        70.451103,
+        18.369894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Offset joint sets leave pointed summits along a narrow drainage divide. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_017",
+      "category": "formations",
+      "name": "Gravity shield sastrugi",
+      "height": 0.1891,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_017.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_017.png",
+      "card": [
+        7.542518,
+        0.20117
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.214,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "super_earth_formations_018",
+      "category": "formations",
+      "name": "Gravity shield terrace flight",
+      "height": 2.9602,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_018.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_018.png",
+      "card": [
+        19.921162,
+        3.149149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 3.345,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated changes of base level cut a staircase of exposed benches. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_019",
+      "category": "formations",
+      "name": "Gravity shield hollow cone",
+      "height": 6.4137,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_019.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_019.png",
+      "card": [
+        26.858467,
+        6.823085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 281,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 7.247,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_020",
+      "category": "formations",
+      "name": "Gravity shield sinuous channel",
+      "height": 2.3846,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_020.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_020.png",
+      "card": [
+        27.708582,
+        2.536808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 2.695,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Flow focused into a shallow trough leaves two curving lateral levees. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_021",
+      "category": "formations",
+      "name": "Gravity shield slump blocks",
+      "height": 4.8514,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_021.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_021.png",
+      "card": [
+        27.319893,
+        5.161064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.482,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_022",
+      "category": "formations",
+      "name": "Gravity shield buttress wall",
+      "height": 9.5383,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_022.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_022.png",
+      "card": [
+        48.060398,
+        10.147127
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 10.778,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_023",
+      "category": "formations",
+      "name": "Gravity shield dome field",
+      "height": 4.2758,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_023.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_023.png",
+      "card": [
+        30.152327,
+        4.548724
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 4.832,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_024",
+      "category": "formations",
+      "name": "Gravity shield radial ejecta",
+      "height": 0.9045,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_024.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_024.png",
+      "card": [
+        8.864049,
+        0.962234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.022,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_025",
+      "category": "formations",
+      "name": "Gravity shield cleft tower",
+      "height": 13.5674,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_025.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_025.png",
+      "card": [
+        28.362637,
+        14.433404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_026",
+      "category": "formations",
+      "name": "Gravity shield scalloped scarp",
+      "height": 5.3447,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_026.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_026.png",
+      "card": [
+        40.210384,
+        5.685851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 269,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 6.04,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_027",
+      "category": "formations",
+      "name": "Gravity shield frost polygons",
+      "height": 0.3947,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_027.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_027.png",
+      "card": [
+        22.24177,
+        0.419894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.446,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "super_earth_formations_028",
+      "category": "formations",
+      "name": "Gravity shield talus chute",
+      "height": 2.549,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_028.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_028.png",
+      "card": [
+        12.456509,
+        2.711702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 2.88,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_029",
+      "category": "formations",
+      "name": "Gravity shield pierced fin",
+      "height": 8.2227,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_029.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_029.png",
+      "card": [
+        40.788162,
+        8.747553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 9.292,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. High overburden and slope failure favour low fractured basalt scarps."
+    },
+    {
+      "id": "super_earth_formations_030",
+      "category": "formations",
+      "name": "Gravity shield summit complex",
+      "height": 30.424,
+      "model": "assets/planets/super_earth/formations/super_earth_formations_030.glb",
+      "sprite": "assets/planets/super_earth/formations/super_earth_formations_030.png",
+      "card": [
+        72.745079,
+        32.365955
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 257,
+        "tolerance": 35,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. High overburden and slope failure favour low fractured basalt scarps."
+    }
+  ],
+  "normal": "assets/planets/super_earth/textures/normal.png",
+  "roughness": "assets/planets/super_earth/textures/roughness.png",
+  "albedo": "assets/planets/super_earth/textures/albedo.png"
+}

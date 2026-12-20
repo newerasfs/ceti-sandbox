@@ -1,0 +1,5339 @@
+{
+  "id": "martian",
+  "profile": {
+    "referenceGravity": 0.38,
+    "bar": 0.006,
+    "kelvin": 213,
+    "solvent": "protected brine",
+    "environment": "dry",
+    "context": "A hypothetical buried colony needs a shielded brine lens under the irradiated surface. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+  },
+  "rules": {
+    "cover": [
+      0.18,
+      0.15,
+      0.06
+    ],
+    "stone": 1.33,
+    "relief": 1.18,
+    "patch": 24,
+    "dominant": "Ferric screw tree",
+    "landmark": "Ferric radial ejecta",
+    "gravity": 0.38,
+    "air": 0.006,
+    "mode": "dry",
+    "growth": "blade",
+    "fracture": "bedded",
+    "dip": 0.18,
+    "roughness": 0.88,
+    "transmission": 0.13,
+    "aquatic": false
+  },
+  "atlas": "assets/planets/martian/textures/impostors.png",
+  "assets": [
+    {
+      "id": "martian_flora_001",
+      "category": "flora",
+      "name": "Ferric starwort",
+      "height": 0.21,
+      "model": "assets/planets/martian/flora/martian_flora_001.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_001.png",
+      "card": [
+        0.180515,
+        0.223404
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.275,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          168.2,
+          257.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A short radial flower presents a large target for pollen transfer while keeping its stem below the strongest gusts. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_002",
+      "category": "flora",
+      "name": "Ferric cushion moss",
+      "height": 0.075,
+      "model": "assets/planets/martian/flora/martian_flora_002.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_002.png",
+      "card": [
+        0.180081,
+        0.079787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.385,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 3.8,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          168.2,
+          257.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A dense cushion traps a humid boundary layer across many short absorbing tips. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_003",
+      "category": "flora",
+      "name": "Ferric vault tree",
+      "height": 12.529,
+      "model": "assets/planets/martian/flora/martian_flora_003.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_003.png",
+      "card": [
+        4.363028,
+        13.328724
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.32,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0144,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 6.014,
+        "cluster": 1,
+        "kelvin": [
+          168.2,
+          257.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A divided woody crown spreads light collection over multiple tiers while a tapered base resists bending. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_004",
+      "category": "flora",
+      "name": "Ferric ribbon grass",
+      "height": 0.36,
+      "model": "assets/planets/martian/flora/martian_flora_004.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_004.png",
+      "card": [
+        0.472275,
+        0.382979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.2,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.173,
+        "cluster": 7,
+        "kelvin": [
+          168.2,
+          257.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Narrow folded blades shed wind load and shade their gas exchange surfaces. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_005",
+      "category": "flora",
+      "name": "Ferric brush reed",
+      "height": 1.2087,
+      "model": "assets/planets/martian/flora/martian_flora_005.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_005.png",
+      "card": [
+        1.159155,
+        1.285851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.445,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1489,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.58,
+        "cluster": 3,
+        "kelvin": [
+          168.2,
+          257.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Emergent tubes lift dispersal brushes above the wet margin and ventilate buried tissue. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_006",
+      "category": "flora",
+      "name": "Ferric scale lichen",
+      "height": 0.055,
+      "model": "assets/planets/martian/flora/martian_flora_006.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_006.png",
+      "card": [
+        0.508914,
+        0.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.16,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          156.2,
+          245.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping scales shield a thin absorbing film against irradiation and drying. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_007",
+      "category": "flora",
+      "name": "Ferric fork scrub",
+      "height": 1.5477,
+      "model": "assets/planets/martian/flora/martian_flora_007.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_007.png",
+      "card": [
+        1.322157,
+        1.646489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.115,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 225,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.1163,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.743,
+        "cluster": 3,
+        "kelvin": [
+          180.2,
+          269.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Multiple low forks divide wind load and allow recovery after a shoot is lost. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_008",
+      "category": "flora",
+      "name": "Ferric twining runner",
+      "height": 1.9531,
+      "model": "assets/planets/martian/flora/martian_flora_008.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_008.png",
+      "card": [
+        1.471854,
+        2.077766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "forest",
+        "humidity": 0.36,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0922,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.937,
+        "cluster": 3,
+        "kelvin": [
+          168.2,
+          257.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A climbing axis borrows support and spaces collectors around its host. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_009",
+      "category": "flora",
+      "name": "Ferric gill hood",
+      "height": 0.42,
+      "model": "assets/planets/martian/flora/martian_flora_009.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_009.png",
+      "card": [
+        0.587014,
+        0.446808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.435,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.202,
+        "cluster": 7,
+        "kelvin": [
+          168.2,
+          257.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A broad reproductive hood shelters the spore surface of a detritus recycler. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_010",
+      "category": "flora",
+      "name": "Ferric shelf colony",
+      "height": 0.78,
+      "model": "assets/planets/martian/flora/martian_flora_010.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_010.png",
+      "card": [
+        1.13515,
+        0.829787
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.325,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2308,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.374,
+        "cluster": 7,
+        "kelvin": [
+          168.2,
+          257.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Offset shelves intercept falling detritus without covering the entire colony. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_011",
+      "category": "flora",
+      "name": "Ferric antler reef",
+      "height": 0.995,
+      "model": "assets/planets/martian/flora/martian_flora_011.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_011.png",
+      "card": [
+        0.923665,
+        1.058511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "reef",
+        "humidity": 0.46,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1809,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.478,
+        "cluster": 7,
+        "kelvin": [
+          168.2,
+          257.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A branching scaffold presents suspension feeders to several current directions. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_012",
+      "category": "flora",
+      "name": "Ferric bladder raft",
+      "height": 0.49,
+      "model": "assets/planets/martian/flora/martian_flora_012.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_012.png",
+      "card": [
+        0.851349,
+        0.521277
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.49,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.235,
+        "cluster": 7,
+        "kelvin": [
+          168.2,
+          257.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "This buoyant dispersal form is reconstructed at a former or hypothetical fluid interface. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_013",
+      "category": "flora",
+      "name": "Ferric barrel store",
+      "height": 0.93,
+      "model": "assets/planets/martian/flora/martian_flora_013.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_013.png",
+      "card": [
+        1.287957,
+        0.989362
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "arid",
+        "humidity": 0.06,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 225,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1935,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.446,
+        "cluster": 7,
+        "kelvin": [
+          180.2,
+          269.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ribbed reservoir can expand after a pulse of solvent without tearing the skin. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_014",
+      "category": "flora",
+      "name": "Ferric sword rosette",
+      "height": 0.65,
+      "model": "assets/planets/martian/flora/martian_flora_014.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_014.png",
+      "card": [
+        1.111577,
+        0.691489
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "arid",
+        "humidity": 0.135,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 225,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.312,
+        "cluster": 7,
+        "kelvin": [
+          180.2,
+          269.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Overlapping thick blades channel condensate towards the protected growing tip. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_015",
+      "category": "flora",
+      "name": "Ferric lace fern",
+      "height": 0.84,
+      "model": "assets/planets/martian/flora/martian_flora_015.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_015.png",
+      "card": [
+        1.441109,
+        0.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "forest",
+        "humidity": 0.415,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2143,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.403,
+        "cluster": 7,
+        "kelvin": [
+          168.2,
+          257.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Divided fronds intercept scattered light while leaving openings for circulation. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_016",
+      "category": "flora",
+      "name": "Ferric fan shrub",
+      "height": 1.7098,
+      "model": "assets/planets/martian/flora/martian_flora_016.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_016.png",
+      "card": [
+        2.924144,
+        1.818936
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.23,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.1053,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.821,
+        "cluster": 3,
+        "kelvin": [
+          168.2,
+          257.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A planar crown orients broad collectors towards an oblique light source. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_017",
+      "category": "flora",
+      "name": "Ferric spore mace",
+      "height": 0.52,
+      "model": "assets/planets/martian/flora/martian_flora_017.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_017.png",
+      "card": [
+        0.68615,
+        0.553191
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.26,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 0.25,
+        "cluster": 7,
+        "kelvin": [
+          168.2,
+          257.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Elevated fertile clubs release propagules beyond the stagnant surface layer. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_018",
+      "category": "flora",
+      "name": "Ferric creeping cord",
+      "height": 0.19,
+      "model": "assets/planets/martian/flora/martian_flora_018.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_018.png",
+      "card": [
+        0.880401,
+        0.202128
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.335,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 0.54,
+        "cluster": 7,
+        "kelvin": [
+          168.2,
+          257.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Nodes along a horizontal runner root independently in disturbed sediment. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_019",
+      "category": "flora",
+      "name": "Ferric cup trap",
+      "height": 0.79,
+      "model": "assets/planets/martian/flora/martian_flora_019.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_019.png",
+      "card": [
+        1.00544,
+        0.840426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.32,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 225,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2278,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.379,
+        "cluster": 7,
+        "kelvin": [
+          180.2,
+          269.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flared cups collect nutrient particles that settle out around mineral seeps. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_020",
+      "category": "flora",
+      "name": "Ferric needle tuft",
+      "height": 0.26,
+      "model": "assets/planets/martian/flora/martian_flora_020.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_020.png",
+      "card": [
+        0.157733,
+        0.276596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.14,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          156.2,
+          245.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A compact bundle of upright needles limits exposed area and traps insulating gas. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_021",
+      "category": "flora",
+      "name": "Ferric pollen wand",
+      "height": 0.98,
+      "model": "assets/planets/martian/flora/martian_flora_021.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_021.png",
+      "card": [
+        0.781096,
+        1.042553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.245,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0,
+        "flex": 0.1837,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 0.47,
+        "cluster": 7,
+        "kelvin": [
+          168.2,
+          257.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A tall flexible axis separates reproductive whorls to intercept airborne particles. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_022",
+      "category": "flora",
+      "name": "Ferric bead vine",
+      "height": 0.8254,
+      "model": "assets/planets/martian/flora/martian_flora_022.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_022.png",
+      "card": [
+        0.652462,
+        0.878085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shade",
+        "humidity": 0.38,
+        "altitude": 0.23,
+        "light": 0.24,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.36,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2181,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 0.396,
+        "cluster": 7,
+        "kelvin": [
+          168.2,
+          257.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Segmented reserves along trailing shoots buffer intermittent access to nutrients. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_023",
+      "category": "flora",
+      "name": "Ferric plate reef",
+      "height": 0.64,
+      "model": "assets/planets/martian/flora/martian_flora_023.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_023.png",
+      "card": [
+        2.363004,
+        0.680851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "shore",
+        "humidity": 0.48,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "ground cover",
+        "collision": 0,
+        "flex": 0.2571,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 1.28,
+        "cluster": 7,
+        "kelvin": [
+          168.2,
+          257.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Stacked plates spread light collectors across shallow nutrient-rich margins. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_024",
+      "category": "flora",
+      "name": "Ferric stilt tree",
+      "height": 4.5694,
+      "model": "assets/planets/martian/flora/martian_flora_024.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_024.png",
+      "card": [
+        2.662962,
+        4.861063
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "shore",
+        "humidity": 0.4,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0394,
+        "biomes": [
+          "basin",
+          "vent"
+        ],
+        "spacing": 2.193,
+        "cluster": 3,
+        "kelvin": [
+          168.2,
+          257.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Splayed props stabilize a small crown in unconsolidated shoreline sediment. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_025",
+      "category": "flora",
+      "name": "Ferric spire conifer",
+      "height": 9.581,
+      "model": "assets/planets/martian/flora/martian_flora_025.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_025.png",
+      "card": [
+        3.697833,
+        10.192554
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "cold",
+        "humidity": 0.225,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0188,
+        "biomes": [
+          "tundra",
+          "upland"
+        ],
+        "spacing": 4.599,
+        "cluster": 1,
+        "kelvin": [
+          156.2,
+          245.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A narrow stepped crown diverts settling loads towards the perimeter. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_026",
+      "category": "flora",
+      "name": "Ferric parasol tree",
+      "height": 6.633,
+      "model": "assets/planets/martian/flora/martian_flora_026.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_026.png",
+      "card": [
+        1.831937,
+        7.056383
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "arid",
+        "humidity": 0.15,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 225,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0271,
+        "biomes": [
+          "steppe"
+        ],
+        "spacing": 3.184,
+        "cluster": 1,
+        "kelvin": [
+          180.2,
+          269.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "An expanded upper crown shades the root zone during intense illumination. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_027",
+      "category": "flora",
+      "name": "Ferric pendant tree",
+      "height": 8.107,
+      "model": "assets/planets/martian/flora/martian_flora_027.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_027.png",
+      "card": [
+        2.730954,
+        8.624469
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.405,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.0222,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 3.891,
+        "cluster": 1,
+        "kelvin": [
+          168.2,
+          257.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Flexible hanging shoots distribute light through the lower canopy and yield to gusts. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_028",
+      "category": "flora",
+      "name": "Ferric screw tree",
+      "height": 5.4538,
+      "model": "assets/planets/martian/flora/martian_flora_028.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_028.png",
+      "card": [
+        1.929711,
+        5.801915
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 5.8,
+        "near": [],
+        "afloat": false,
+        "role": "canopy",
+        "collision": 0.052,
+        "flex": 0.033,
+        "biomes": [
+          "steppe",
+          "upland"
+        ],
+        "spacing": 2.618,
+        "cluster": 3,
+        "kelvin": [
+          156.2,
+          245.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Spiral leaf insertion reduces self-shading along an exposed central axis. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_029",
+      "category": "flora",
+      "name": "Ferric buttress elder",
+      "height": 23.584,
+      "model": "assets/planets/martian/flora/martian_flora_029.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_029.png",
+      "card": [
+        7.494551,
+        25.089359
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "forest",
+        "humidity": 0.37,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 0.078,
+        "near": [],
+        "afloat": false,
+        "role": "landmark",
+        "collision": 0.052,
+        "flex": 0.0076,
+        "biomes": [
+          "basin"
+        ],
+        "spacing": 11.32,
+        "cluster": 1,
+        "kelvin": [
+          168.2,
+          257.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "Deep triangular flanges brace a tall emergent crown against overturning. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_flora_030",
+      "category": "flora",
+      "name": "Ferric nursery clump",
+      "height": 3.0954,
+      "model": "assets/planets/martian/flora/martian_flora_030.glb",
+      "sprite": "assets/planets/martian/flora/martian_flora_030.png",
+      "card": [
+        1.625657,
+        3.292979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.305,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 34,
+        "slopeCos": 0.82904,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "understory",
+        "collision": 0.052,
+        "flex": 0.0582,
+        "biomes": [
+          "steppe",
+          "vent"
+        ],
+        "spacing": 1.486,
+        "cluster": 3,
+        "kelvin": [
+          168.2,
+          257.8
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.35
+        ],
+        "maxLatitude": 0.94,
+        "glow": 0
+      },
+      "rationale": "A ring of connected stems shelters younger clones at the centre. A hypothetical buried colony needs a shielded brine lens under the irradiated surface. A flattened fan can orient its collecting area toward the available light."
+    },
+    {
+      "id": "martian_rocks_001",
+      "category": "rocks",
+      "name": "Ferric basalt pebble drift",
+      "height": 0.12,
+      "model": "assets/planets/martian/rocks/martian_rocks_001.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_001.png",
+      "card": [
+        0.265094,
+        0.12766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated contact during transport rounds loose fragments and sorts them into low clusters. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_002",
+      "category": "rocks",
+      "name": "Ferric dolerite joint block",
+      "height": 1.45,
+      "model": "assets/planets/martian/rocks/martian_rocks_002.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_002.png",
+      "card": [
+        2.840611,
+        1.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.638,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting fractures release angular blocks with steep planar sides. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_003",
+      "category": "rocks",
+      "name": "Ferric gypsum prism group",
+      "height": 0.67,
+      "model": "assets/planets/martian/rocks/martian_rocks_003.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_003.png",
+      "card": [
+        1.206009,
+        0.712766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.757,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Growth from a supersaturated fluid exposes crystal faces on crowded parallel prisms. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_004",
+      "category": "rocks",
+      "name": "Ferric breccia rubble fan",
+      "height": 0.29,
+      "model": "assets/planets/martian/rocks/martian_rocks_004.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_004.png",
+      "card": [
+        1.3117,
+        0.308511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.328,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Fragments shed from a scarp form a wedge that broadens downslope. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_005",
+      "category": "rocks",
+      "name": "Ferric sandstone tabular slab",
+      "height": 0.55,
+      "model": "assets/planets/martian/rocks/martian_rocks_005.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_005.png",
+      "card": [
+        3.692724,
+        0.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.621,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Closely spaced partings split a coherent layer into thin plates. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_006",
+      "category": "rocks",
+      "name": "Ferric chert split nodule",
+      "height": 0.81,
+      "model": "assets/planets/martian/rocks/martian_rocks_006.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_006.png",
+      "card": [
+        2.155103,
+        0.861702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.915,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant exterior fractures around a finer grained interior. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_007",
+      "category": "rocks",
+      "name": "Ferric quartz geode window",
+      "height": 1.1,
+      "model": "assets/planets/martian/rocks/martian_rocks_007.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_007.png",
+      "card": [
+        1.869981,
+        1.170213
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 1.243,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Crystals grow inwards from the walls of a fluid or vapour filled cavity. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_008",
+      "category": "rocks",
+      "name": "Ferric gypsum blade cluster",
+      "height": 0.51,
+      "model": "assets/planets/martian/rocks/martian_rocks_008.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_008.png",
+      "card": [
+        0.540928,
+        0.542553
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.576,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Strongly anisotropic growth produces flattened intersecting blades. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_009",
+      "category": "rocks",
+      "name": "Ferric basalt column joint",
+      "height": 3.3,
+      "model": "assets/planets/martian/rocks/martian_rocks_009.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_009.png",
+      "card": [
+        3.398659,
+        3.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.2369,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.729,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Contraction stresses partition a cooling layer into polygonal columns. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_010",
+      "category": "rocks",
+      "name": "Ferric silica vein outcrop",
+      "height": 2.7,
+      "model": "assets/planets/martian/rocks/martian_rocks_010.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_010.png",
+      "card": [
+        6.277955,
+        2.87234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 3.051,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A contrasting infill traces tensile cracks across a fractured exposure. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_011",
+      "category": "rocks",
+      "name": "Ferric hematite concretion bed",
+      "height": 0.4,
+      "model": "assets/planets/martian/rocks/martian_rocks_011.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_011.png",
+      "card": [
+        1.147845,
+        0.425532
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.452,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Cement or frost accretion around separate nuclei builds rounded nodules. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_012",
+      "category": "rocks",
+      "name": "Ferric sandstone laminated ledge",
+      "height": 1.8,
+      "model": "assets/planets/martian/rocks/martian_rocks_012.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_012.png",
+      "card": [
+        7.647007,
+        1.914894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.034,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated deposition grades the slope into thin resistant ledges. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_013",
+      "category": "rocks",
+      "name": "Ferric basalt breccia",
+      "height": 1.03,
+      "model": "assets/planets/martian/rocks/martian_rocks_013.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_013.png",
+      "card": [
+        2.017813,
+        1.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.164,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Angular clasts survive disruption and become locked into a finer matrix. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_014",
+      "category": "rocks",
+      "name": "Ferric hoarfrost spray",
+      "height": 0.33,
+      "model": "assets/planets/martian/rocks/martian_rocks_014.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_014.png",
+      "card": [
+        0.422952,
+        0.351064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.373,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "martian_rocks_015",
+      "category": "rocks",
+      "name": "Ferric basalt block train",
+      "height": 2.23,
+      "model": "assets/planets/martian/rocks/martian_rocks_015.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_015.png",
+      "card": [
+        5.167745,
+        2.37234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 2.52,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A single broken layer leaves aligned blocks of decreasing size. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_016",
+      "category": "rocks",
+      "name": "Ferric mica flake scatter",
+      "height": 0.09,
+      "model": "assets/planets/martian/rocks/martian_rocks_016.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_016.png",
+      "card": [
+        1.673242,
+        0.095745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 0.16,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Thermal cycling separates thin flakes along the exposed skin. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_017",
+      "category": "rocks",
+      "name": "Ferric scoria porous clinker",
+      "height": 0.72,
+      "model": "assets/planets/martian/rocks/martian_rocks_017.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_017.png",
+      "card": [
+        1.630454,
+        0.765957
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 225,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.814,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volatile loss during solidification leaves a rough aggregate of welded lobes. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_018",
+      "category": "rocks",
+      "name": "Ferric gypsum radial rosette",
+      "height": 0.32,
+      "model": "assets/planets/martian/rocks/martian_rocks_018.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_018.png",
+      "card": [
+        0.414328,
+        0.340426
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 0.362,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Competing plates nucleate at a shared centre and diverge as they grow. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_019",
+      "category": "rocks",
+      "name": "Ferric mudstone fracture teeth",
+      "height": 1.7,
+      "model": "assets/planets/martian/rocks/martian_rocks_019.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_019.png",
+      "card": [
+        2.014217,
+        1.808511
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.2725,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.921,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Breakage across inclined joints leaves a row of sharp triangular remnants. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_020",
+      "category": "rocks",
+      "name": "Ferric chert banded lens",
+      "height": 0.89,
+      "model": "assets/planets/martian/rocks/martian_rocks_020.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_020.png",
+      "card": [
+        1.700472,
+        0.946809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.006,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A tapered inclusion records a local change of material during deposition. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_021",
+      "category": "rocks",
+      "name": "Ferric basalt rind boulder",
+      "height": 2.43,
+      "model": "assets/planets/martian/rocks/martian_rocks_021.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_021.png",
+      "card": [
+        5.29208,
+        2.585106
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "open",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "steppe",
+          "meadow",
+          "upland"
+        ],
+        "spacing": 2.746,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Exposure modifies the outer rind while fresh breaks expose a contrasting core. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_022",
+      "category": "rocks",
+      "name": "Ferric stepped ice",
+      "height": 0.48,
+      "model": "assets/planets/martian/rocks/martian_rocks_022.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_022.png",
+      "card": [
+        1.151283,
+        0.510638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.542,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "martian_rocks_023",
+      "category": "rocks",
+      "name": "Ferric clay mosaic crust",
+      "height": 0.17,
+      "model": "assets/planets/martian/rocks/martian_rocks_023.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_023.png",
+      "card": [
+        3.147788,
+        0.180851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 0.192,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Volume loss divides a bonded surface film into a polygonal pavement. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_024",
+      "category": "rocks",
+      "name": "Ferric silica sinter knob",
+      "height": 0.69,
+      "model": "assets/planets/martian/rocks/martian_rocks_024.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_024.png",
+      "card": [
+        1.137773,
+        0.734043
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 225,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 0.78,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Material condensing near an outlet accumulates in successive bulbous coats. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_025",
+      "category": "rocks",
+      "name": "Ferric ice twins",
+      "height": 0.91,
+      "model": "assets/planets/martian/rocks/martian_rocks_025.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_025.png",
+      "card": [
+        0.810015,
+        0.968085
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 1.028,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "martian_rocks_026",
+      "category": "rocks",
+      "name": "Ferric basalt striated boss",
+      "height": 1.28,
+      "model": "assets/planets/martian/rocks/martian_rocks_026.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_026.png",
+      "card": [
+        2.417771,
+        1.361702
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.446,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Parallel discontinuities guide uneven removal across an exposed boss. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_027",
+      "category": "rocks",
+      "name": "Ferric sandstone scree cone",
+      "height": 1.36,
+      "model": "assets/planets/martian/rocks/martian_rocks_027.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_027.png",
+      "card": [
+        5.127593,
+        1.446809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 1.537,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated brittle failure builds an apron of loose debris at the angle of repose. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_028",
+      "category": "rocks",
+      "name": "Ferric ironstone intrusive rib",
+      "height": 4.6,
+      "model": "assets/planets/martian/rocks/martian_rocks_028.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_028.png",
+      "card": [
+        7.687862,
+        4.893617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 0.21,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0.3844,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 5.198,
+        "cluster": 3,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant seam remains proud after surrounding material breaks away. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_rocks_029",
+      "category": "rocks",
+      "name": "Ferric rime aggregate",
+      "height": 0.23,
+      "model": "assets/planets/martian/rocks/martian_rocks_029.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_029.png",
+      "card": [
+        0.566593,
+        0.244681
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.26,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "martian_rocks_030",
+      "category": "rocks",
+      "name": "Ferric basalt shatter cone",
+      "height": 0.59,
+      "model": "assets/planets/martian/rocks/martian_rocks_030.glb",
+      "sprite": "assets/planets/martian/rocks/martian_rocks_030.png",
+      "card": [
+        0.981436,
+        0.62766
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 41,
+        "slopeCos": 0.75471,
+        "density": 1.0,
+        "near": [],
+        "afloat": false,
+        "role": "rocks",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 0.667,
+        "cluster": 7,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A shock front propagating through brittle material produces radiating fracture surfaces. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_001",
+      "category": "formations",
+      "name": "Ferric arch",
+      "height": 15.1368,
+      "model": "assets/planets/martian/formations/martian_formations_001.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_001.png",
+      "card": [
+        31.740705,
+        16.102978
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Preferential loss of weak material along joints leaves an overhead bridge supported by two resistant ribs. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_002",
+      "category": "formations",
+      "name": "Ferric rim crater",
+      "height": 3.0274,
+      "model": "assets/planets/martian/formations/martian_formations_002.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_002.png",
+      "card": [
+        19.319899,
+        3.220638
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 3.421,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "An impact displaces shallow material into a ring of ejecta with a low central floor. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_003",
+      "category": "formations",
+      "name": "Ferric needle",
+      "height": 29.0121,
+      "model": "assets/planets/martian/formations/martian_formations_003.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_003.png",
+      "card": [
+        32.200199,
+        30.863937
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2553,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Recession along closely spaced fractures isolates a slender resistant core. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_004",
+      "category": "formations",
+      "name": "Ferric tiered basin",
+      "height": 5.1717,
+      "model": "assets/planets/martian/formations/martian_formations_004.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_004.png",
+      "card": [
+        30.714735,
+        5.501809
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 5.844,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Successive episodes of filling and retreat mark nested levels on a basin wall. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_005",
+      "category": "formations",
+      "name": "Ferric slot canyon",
+      "height": 12.3617,
+      "model": "assets/planets/martian/formations/martian_formations_005.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_005.png",
+      "card": [
+        49.613155,
+        13.150744
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Divergent fractures separate two steep walls and a subsidiary spur. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_006",
+      "category": "formations",
+      "name": "Ferric rim vent",
+      "height": 2.6489,
+      "model": "assets/planets/martian/formations/martian_formations_006.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_006.png",
+      "card": [
+        5.157734,
+        2.817979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 225,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 2.993,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Escaping volatiles deposit an annular lip with an open central conduit. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_007",
+      "category": "formations",
+      "name": "Ferric joint cave",
+      "height": 8.3252,
+      "model": "assets/planets/martian/formations/martian_formations_007.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_007.png",
+      "card": [
+        16.720892,
+        8.856596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 9.407,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A competent roof spans a cavity opened along a mechanically weak layer. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_008",
+      "category": "formations",
+      "name": "Ferric pressure ridge",
+      "height": 4.0365,
+      "model": "assets/planets/martian/formations/martian_formations_008.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_008.png",
+      "card": [
+        9.742725,
+        4.294149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.14,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 4.561,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "martian_formations_009",
+      "category": "formations",
+      "name": "Ferric collapse sinkhole",
+      "height": 6.0547,
+      "model": "assets/planets/martian/formations/martian_formations_009.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_009.png",
+      "card": [
+        23.895264,
+        6.44117
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 6.842,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Failure above a buried void leaves a broken inward-stepping perimeter. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_010",
+      "category": "formations",
+      "name": "Ferric fracture swarm",
+      "height": 1.5641,
+      "model": "assets/planets/martian/formations/martian_formations_010.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_010.png",
+      "card": [
+        5.605163,
+        1.663936
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.767,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local extension separates a set of subparallel fissure margins. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_011",
+      "category": "formations",
+      "name": "Ferric hoodoo",
+      "height": 10.5957,
+      "model": "assets/planets/martian/formations/martian_formations_011.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_011.png",
+      "card": [
+        23.084078,
+        11.272021
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 11.973,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A resistant cap protects a narrow column of weaker material beneath it. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_012",
+      "category": "formations",
+      "name": "Ferric lobate tongue",
+      "height": 2.321,
+      "model": "assets/planets/martian/formations/martian_formations_012.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_012.png",
+      "card": [
+        9.394369,
+        2.469149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 2.623,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A mobile layer loses momentum in overlapping lobes at its front. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_013",
+      "category": "formations",
+      "name": "Ferric fan apron",
+      "height": 1.0343,
+      "model": "assets/planets/martian/formations/martian_formations_013.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_013.png",
+      "card": [
+        4.09147,
+        1.100319
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.169,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Debris emerging from confinement spreads into a widening depositional fan. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_014",
+      "category": "formations",
+      "name": "Ferric nested caldera",
+      "height": 22.7052,
+      "model": "assets/planets/martian/formations/martian_formations_014.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_014.png",
+      "card": [
+        114.02269,
+        24.154469
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 225,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Withdrawal beneath a brittle lid causes subsidence along concentric faults. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_015",
+      "category": "formations",
+      "name": "Ferric mesa",
+      "height": 17.6596,
+      "model": "assets/planets/martian/formations/martian_formations_015.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_015.png",
+      "card": [
+        59.807415,
+        18.786808
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Retreat of a steep escarpment isolates a broad resistant upper bed. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_016",
+      "category": "formations",
+      "name": "Ferric sawtooth divide",
+      "height": 26.4893,
+      "model": "assets/planets/martian/formations/martian_formations_016.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_016.png",
+      "card": [
+        82.864395,
+        28.180107
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Offset joint sets leave pointed summits along a narrow drainage divide. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_017",
+      "category": "formations",
+      "name": "Ferric sastrugi",
+      "height": 0.2901,
+      "model": "assets/planets/martian/formations/martian_formations_017.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_017.png",
+      "card": [
+        7.070533,
+        0.308617
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.328,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "martian_formations_018",
+      "category": "formations",
+      "name": "Ferric terrace flight",
+      "height": 4.541,
+      "model": "assets/planets/martian/formations/martian_formations_018.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_018.png",
+      "card": [
+        19.243097,
+        4.830851
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "shore",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "shore",
+          "basin"
+        ],
+        "spacing": 5.131,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Repeated changes of base level cut a staircase of exposed benches. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_019",
+      "category": "formations",
+      "name": "Ferric hollow cone",
+      "height": 9.8389,
+      "model": "assets/planets/martian/formations/martian_formations_019.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_019.png",
+      "card": [
+        30.564632,
+        10.466914
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "vent",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 225,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [
+          "vent"
+        ],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "vent"
+        ],
+        "spacing": 11.118,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ejected fragments accumulate around a central throat with a steep outer flank. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_020",
+      "category": "formations",
+      "name": "Ferric sinuous channel",
+      "height": 3.6581,
+      "model": "assets/planets/martian/formations/martian_formations_020.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_020.png",
+      "card": [
+        27.453917,
+        3.891596
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 4.134,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Flow focused into a shallow trough leaves two curving lateral levees. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_021",
+      "category": "formations",
+      "name": "Ferric slump blocks",
+      "height": 7.4422,
+      "model": "assets/planets/martian/formations/martian_formations_021.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_021.png",
+      "card": [
+        27.367887,
+        7.917234
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 8.41,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Loss of toe support rotates coherent masses away from an unstable scarp. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_022",
+      "category": "formations",
+      "name": "Ferric buttress wall",
+      "height": 14.6322,
+      "model": "assets/planets/martian/formations/martian_formations_022.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_022.png",
+      "card": [
+        47.938805,
+        15.566171
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Intersecting joints guide retreat and leave transverse ribs on a resistant face. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_023",
+      "category": "formations",
+      "name": "Ferric dome field",
+      "height": 6.5593,
+      "model": "assets/planets/martian/formations/martian_formations_023.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_023.png",
+      "card": [
+        26.307878,
+        6.977979
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "basin",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "basin",
+          "fen",
+          "shore"
+        ],
+        "spacing": 7.412,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local expansion or intrusion lifts the surface above several pressure centres. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_024",
+      "category": "formations",
+      "name": "Ferric radial ejecta",
+      "height": 1.3875,
+      "model": "assets/planets/martian/formations/martian_formations_024.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_024.png",
+      "card": [
+        9.804137,
+        1.476064
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 3.1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 1.568,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Ballistic deposition preserves streaks radiating away from an impact. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_025",
+      "category": "formations",
+      "name": "Ferric cleft tower",
+      "height": 20.8131,
+      "model": "assets/planets/martian/formations/martian_formations_025.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_025.png",
+      "card": [
+        24.194302,
+        22.141594
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.2674,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A propagated crack separates two unequal pinnacles along a common base. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_026",
+      "category": "formations",
+      "name": "Ferric scalloped scarp",
+      "height": 8.1991,
+      "model": "assets/planets/martian/formations/martian_formations_026.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_026.png",
+      "card": [
+        50.698307,
+        8.722446
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "plain",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 213,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "meadow",
+          "steppe",
+          "forest",
+          "basin",
+          "tundra",
+          "shore",
+          "fen",
+          "vent"
+        ],
+        "spacing": 9.265,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Local undercutting causes repeated arcuate failures along a receding edge. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_027",
+      "category": "formations",
+      "name": "Ferric frost polygons",
+      "height": 0.6055,
+      "model": "assets/planets/martian/formations/martian_formations_027.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_027.png",
+      "card": [
+        14.197891,
+        0.644149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 0,
+        "bands": [
+          0
+        ],
+        "biome": "cold",
+        "humidity": 0.5,
+        "altitude": 0.23,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "snow"
+        ],
+        "spacing": 0.684,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Deposition, ice creep and wind scour sculpt exposed frost at persistently cold sites. Snow grains scatter visible light, while dense ice absorbs more red light along long paths."
+    },
+    {
+      "id": "martian_formations_028",
+      "category": "formations",
+      "name": "Ferric talus chute",
+      "height": 3.9103,
+      "model": "assets/planets/martian/formations/martian_formations_028.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_028.png",
+      "card": [
+        12.73283,
+        4.159894
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 1,
+        "bands": [
+          0,
+          1
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 1,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 4.419,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Gravity funnels a graded train of blocks between two constraining ridges. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_029",
+      "category": "formations",
+      "name": "Ferric pierced fin",
+      "height": 12.614,
+      "model": "assets/planets/martian/formations/martian_formations_029.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_029.png",
+      "card": [
+        47.418064,
+        13.419149
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.31,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "Uneven loss along adjacent weak zones opens two windows in a narrow wall. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    },
+    {
+      "id": "martian_formations_030",
+      "category": "formations",
+      "name": "Ferric summit complex",
+      "height": 46.6717,
+      "model": "assets/planets/martian/formations/martian_formations_030.glb",
+      "sprite": "assets/planets/martian/formations/martian_formations_030.png",
+      "card": [
+        91.42701,
+        49.650745
+      ],
+      "scale_range": [
+        0.71,
+        1.23
+      ],
+      "spawn": {
+        "layer": 2,
+        "bands": [
+          0,
+          1,
+          2
+        ],
+        "biome": "high",
+        "humidity": 0.24,
+        "altitude": 0.85,
+        "light": 0.78,
+        "temperature": 201,
+        "tolerance": 28,
+        "slope_max": 22,
+        "slopeCos": 0.92718,
+        "density": 0.07,
+        "near": [],
+        "afloat": false,
+        "role": "formations",
+        "collision": 0.45,
+        "flex": 0,
+        "biomes": [
+          "upland",
+          "steppe",
+          "tundra"
+        ],
+        "spacing": 12,
+        "cluster": 1,
+        "kelvin": [
+          0,
+          9000
+        ],
+        "wet": [
+          0,
+          1
+        ],
+        "altitudeRange": [
+          -0.6,
+          0.6
+        ],
+        "maxLatitude": 1,
+        "glow": 0
+      },
+      "rationale": "A thick coherent mass breaks into subsidiary peaks as its flanks retreat. Thin carbon dioxide winds sort ferric dust over fractured basalt and old lake salts."
+    }
+  ],
+  "normal": "assets/planets/martian/textures/normal.png",
+  "roughness": "assets/planets/martian/textures/roughness.png",
+  "albedo": "assets/planets/martian/textures/albedo.png"
+}
