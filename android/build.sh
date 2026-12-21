@@ -42,8 +42,18 @@ photo.write_text(text.replace(needle, """       if(window.CetiAndroid){
 """+needle))
 PY
 
+manifest="$project/android/AndroidManifest.xml"
+if [[ "${CETI_PREVIEW:-0}" == 1 ]]; then
+    # Keep a locally signed build separate from the release and its WebView data.
+    sed -e 's/package="ru.cetisandbox.game"/package="ru.cetisandbox.preview"/' \
+        -e 's/android:name=".GameActivity"/android:name="ru.cetisandbox.game.GameActivity"/' \
+        -e 's/android:label="Ceti Sandbox"/android:label="Ceti Sandbox Graphics"/' \
+        -e 's/android:versionName="1.0.0"/android:versionName="1.0.0-graphics"/' \
+        "$manifest" > "$work/AndroidManifest.xml"
+    manifest="$work/AndroidManifest.xml"
+fi
 "$tools/aapt2" compile --dir "$project/android/res" -o "$work/resources.zip"
-"$tools/aapt2" link -I "$platform" --manifest "$project/android/AndroidManifest.xml" \
+"$tools/aapt2" link -I "$platform" --manifest "$manifest" \
    -A "$work/assets" -o "$work/unsigned.apk" "$work/resources.zip"
 "${JAVA_HOME:?Укажите путь к JDK}/bin/javac" --release 8 -classpath "$platform" -d "$work/classes" \
    "$project/android/src/ru/cetisandbox/game/GameActivity.java"

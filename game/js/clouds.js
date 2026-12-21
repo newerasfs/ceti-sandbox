@@ -50,7 +50,7 @@ vec3 forecast(vec3 p,float amount,float span){
  humidity=mix(humidity,.09*humidity+.34*cover-.058,measured);
  if(viewAir.z==4.){
    float belt=sin(21.*lat+sd+1.5*rolls.y);
-   humidity+=.084*belt+.155*sin(viewAir.w+4.*lat)+.085;
+   humidity+=.046*belt+.078*sin(viewAir.w+4.*lat)-.04;
  }
  if(viewAir.z==3.)humidity+=.33;
  if(measured<1.&&viewAir.z<3.){
@@ -59,6 +59,9 @@ vec3 forecast(vec3 p,float amount,float span){
    tilted.xz=mat2(cos(angle),sin(angle),-sin(angle),cos(angle))*tilted.xz;
    float latShift=.41*sin(2.1*angle);
    tilted.xy=mat2(cos(latShift),sin(latShift),-sin(latShift),cos(latShift))*tilted.xy;
+   // Differential shear rolls fronts into broad rotating lows.
+   float spin=.64*climate.w*rolls.x*(1.-smoothstep(.13,.41,abs(rolls.y)));
+   tilted.xz=mat2(cos(spin),sin(spin),-sin(spin),cos(spin))*tilted.xz;
    float frontMap=atlasTex(measuredFronts,tilted).r;
    humidity=mix(humidity,.34*frontMap-.076,.45*(1.-measured));
  }
@@ -99,6 +102,13 @@ float cloudDensity(vec3 pos,float h,vec3 weather,float amount,float footprint){
 }
 float solarCloud(vec3 pos,vec3 L,vec3 weather,float amount,float footprint){
  float tau=0.;
+ // At orbital distances several shadow samples fall in one footprint.
+ // Keep the vertical density integral, skip unresolved secondary rays.
+ if(footprint>.75){
+   float h=(length(pos)-1.)/viewAir.x;
+   float left=clamp(cloudGeo.y-h,0.,.68);
+   return exp(-left*amount*3.4*smoothstep(-.08,.24,weather.x));
+ }
  // Increasing steps resolve nearby shading, then the rest of the deck.
  for(int i=0;i<5;i++){
    if(float(i)>=1.+airQuality.x+(airQuality.x>2.5?1.:0.))break;

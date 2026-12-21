@@ -143,7 +143,15 @@ function worldRelief(b,x,y,z){
      const arm=Math.abs(pgNoise(x*51+.34*coast,y*51,z*51)-.48);
      bed+=.091*coast+.046*(pgNoise(x*129+sd,y*129+sd,z*129+sd)-.5);
      bed-=.045*(1-sstep(.005,.046,arm))*(1-sstep(.004,.064,Math.abs(bed)));
-     bed-=.072*(1-sstep(.002,.021,seam))*(1-sstep(.04,.17,bed));
+     // Polar drainage. Tributaries converge into the main valleys where
+     // they meet the lake margin. Dune trains die away in wet basins.
+     const channel=1-sstep(.002,.022,seam);
+     const branches=(1-sstep(.001,.028,arm))*(1-sstep(.04,.16,seam));
+     bed-=.112*(channel+.58*branches)*(1-sstep(.045,.17,bed));
+     bed-=.056*sstep(.66,.97,lat);
+     const wind=161*(.69*x+.34*y+.19*z)+8*climate+2*warp;
+     bed+=.019*(.5+.5*Math.cos(wind))**3*(1-sstep(.3,.72,lat))*sstep(.001,.09,bed);
+     climate+=.12*channel+.085*branches;
    }
    if(!b.fx&&(b.kind==='rock'||b.kind==='ocean')){
      // Warp a second, oblique ridge field in 3D. A slowly varying

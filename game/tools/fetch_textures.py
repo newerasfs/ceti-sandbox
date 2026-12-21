@@ -1,4 +1,4 @@
-"""Повторная сборка карт. Python 3.10+, Pillow, NumPy. Исходники проверяются по SHA-256."""
+"""Повторная сборка карт. Python 3.10+, Pillow, NumPy, SciPy. Исходники проверяются по SHA-256."""
 import argparse, hashlib, json, tempfile, urllib.request, shutil
 from pathlib import Path
 import numpy as np
@@ -15,6 +15,9 @@ def build(row,path):
     Image.MAX_IMAGE_PIXELS=400000000
     with Image.open(path) as src:
         dst=ROOT/row['file']
+        if row.get('reconstruct'):
+            from mosaic import repair
+            return repair(row, src, dst)
         if row['keep']:
             if not dst.exists():
                 if row['body']=='Titan':src.convert('RGB').save(dst,quality=95)

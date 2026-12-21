@@ -7,7 +7,7 @@ ST.forEach((s,i)=>$('st').add(new Option(ru(s[0]),i)));
 $('st').add(new Option(compactPreset(true).name,'stable'));
 $('st').value=2;
 // UI actions
-const A={menu:()=>$('menu').hidden=!$('menu').hidden,tools:()=>$('tools').hidden=!$('tools').hidden,def:solar,emp:()=>{clear();view(6)},ran:rand,
+const A={menu:()=>$('menu').hidden=!$('menu').hidden,tools:()=>$('tools').hidden=!$('tools').hidden,def:solar,remnants:restoreNebulae,emp:()=>{clear();view(6)},ran:rand,
 thr:t=>{thr=!thr;t.classList.toggle('on',thr)},
 lock:()=>{fol=fol?null:sel;osBtn($('lk'),fol?'ul':'lk',fol?'Открепить':'Закрепить')},cl:()=>select(null),
 rogue:()=>{const s=mainStar()||{pos:ZERO},d=V3(rnd(-1,1),rnd(-.3,.3),rnd(-1,1)).normalize(),b=mk(rndP(pick(['rock','gas','ocean'])));b.pos.copy(s.pos).addScaledVector(d,s.star?Math.max(25*AU_SCENE,4*habitableDistance(s),safePeri(s,b)):25*AU_SCENE);b.vel.copy(s.pos).add(V3(rnd(-1,1),rnd(-1,1),rnd(-1,1)).multiplyScalar(4*AU_SCENE)).sub(b.pos).normalize().multiplyScalar(5*AU_SCENE);select(add(b))},

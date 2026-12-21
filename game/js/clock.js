@@ -200,7 +200,7 @@ function advanceSimulation(wall,rate,budget=WARP.budget){
   if(want>0){
     const requested=pgx.slow&&pgx.slowLeft>0?Math.max(.12*want,want-pgx.slowLeft*(1/.12-1)):want;
     if(fastSystem(requested)){
-      elapsed=requested;clock.mode='Kepler';clock.steps=1;
+      advanceNebulae(requested);elapsed=requested;clock.mode='Kepler';clock.steps=1;
     }else{
       clock.mode='KDK';
       while(elapsed<requested){
@@ -239,6 +239,7 @@ function advanceSimulation(wall,rate,budget=WARP.budget){
           coll(h);impStep(h,h/rate);
           pgx.stats.impacts+=performance.now()-t;
           // A shock may change body indices after the final kick.
+          if(nebulae.length)advanceNebulae(h);
           if(NV)novaStep(h);
           clock.steps++;
         }

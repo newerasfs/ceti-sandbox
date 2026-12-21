@@ -126,7 +126,20 @@ vec4 atlasSoil(vec3 p,float h){
    float grain=(n(p*117.+sd)-.5)*(1.-smoothstep(.003,.014,pixel));
    if(chartEco.z>.5){
      float phase=184.*dot(p,vec3(.69,.34,.19))+10.*sampleMap.a+3.1*grain;
-     c*=.93+.26*pow(.5+.5*cos(phase),3.)*(1.-high);
+     float sand=(1.-high)*(1.-smoothstep(.34,.83,abs(p.y)));
+     float crests=pow(.5+.5*cos(phase),3.)*(1.-smoothstep(.6,3.,fwidth(phase)));
+     c*=.85+.22*strata+.23*high;
+     c=mix(c,c*vec3(.69,.51,.43),sand*(.76-.42*crests));
+     c=mix(c,vec3(.12,.082,.051),.6*shore);
+   }else if(chartInfo.y>9556500.&&chartMode.z<.5&&ecology.x<.5&&liquidOpt.x==0.){
+     // Arid and alpine districts remain visible on high-gravity worlds
+     // beyond the biological treeline. Respect the simulated shoreline.
+     float warmth=smoothstep(233.,288.,chartEco.w);
+     float lee=smoothstep(.22,.75,arid+.15*strata)*(1.-high);
+     c=mix(c,vec3(.71,.47,.245)*(.89+.41*strata),lee*warmth*.63);
+     c=mix(c,vec3(.31,.28,.25)*(.94+.47*strata),high*.56);
+     ice=max(ice,smoothstep(.8,1.,chill+.006*(277.-chartEco.w)+.12*strata)*smoothstep(.02,.2,chartInfo.z));
+
    }
    if(province.x>.0){
      // High plateau deposits contrast with the darker, freshly exposed
@@ -158,6 +171,13 @@ vec4 atlasSoil(vec3 p,float h){
    vec3 tint=vec3(c.r*1.12,.74*c.g+.258*c.r,.89*c.b+.058*c.r);
    vec3 basalt=vec3(.79*c.r,.82*c.g+.1*c.r,c.b+.051*c.r);
    c=mix(c,mix(basalt,tint,dust)*(.53+.53*dust),dustCoat);
+ }
+ if(chartMode.x==4.){
+   // The measured Titan mosaic is low contrast under the tholin veil.
+   float phase=283.*dot(p,vec3(.73,.19,.28))+14.*sampleMap.r;
+   float dune=pow(.5+.5*cos(phase),3.)*(1.-smoothstep(.45,2.7,fwidth(phase)));
+   c=max(vec3(.026),(c-.31)*1.58+.3);
+   c*=1.+(.27*dune-.14)*(1.-smoothstep(.28,.65,abs(p.y)));
  }
  if(chartMode.x==3.){
    float caldera=atlasTex(chartData,p).b;
@@ -379,9 +399,8 @@ const PlanetAtlas=(()=>{
      u.chartDatum.value.w=limit+.22*sstep(199,279,f.temp);
    }
    if(b.solution){
-     // Suspended mineral particles in a cold ammonia-water solvent.
-     const haze=b.surfaceTraits.hue;
-     u.deepSea.value.setRGB(.22+.12*haze,.256+.11*haze,.18+.06*haze);
+     u.deepSea.value.set(b.solutionTones[0]);
+     u.shelfTint.value.set(b.solutionTones[1]);
    }
    if(b.solution)u.chartDatum.value.w=pgClamp(.68+(b.T-b.freeze)/70,.56,1.08);
    if(b.name==='Earth')u.deepSea.value.setRGB(.026,.106,.192);
@@ -523,7 +542,10 @@ const PlanetAtlas=(()=>{
    if(b.belts&&!b.fx){GiantWeather.request(b);return}
    if(Observatory.request(b)||b.belts)return;
    const focused=b===sel||(!sel&&(b===fol||!fol&&b.pgPx>innerHeight*.32));
-   const target=focused?Math.min(4096,R.capabilities.maxTextureSize):512;
+   // Two RGBA buffers plus a mip chain. Avoid allocating 128 MiB
+   // of CPU copies on every phone just to show a selected planet.
+   const cap=MOB&&(navigator.deviceMemory||4)<=4?2048:4096;
+   const target=focused?Math.min([1024,2048,4096,4096][renderTier.level],cap,R.capabilities.maxTextureSize):512;
    if(a.grid?.w!==target||a.pending&&a.target!==target)bake(b,target);
  }
  function update(b){

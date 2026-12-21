@@ -1,7 +1,7 @@
 // Offline copy is scoped to the current game folder.
 importScripts('./js/config.js');
 const prefix='ceti/'+self.registration.scope+'@';
-const version=prefix+'ceti-camera-6b';
+const version=prefix+'ceti-landscapes-7';
 const core=[
  "assets/models/grove-compact.glb",
  "assets/models/alien-near.glb",

@@ -296,7 +296,7 @@ A.rem=()=>{
  if(!body)return;
  const index=B.indexOf(body),children=B.filter(b=>b.par===body),ring=body.pgxRing,nova=NV?.s===body&&!NV.x?NV:null;
  if(nova)NV=null;
- else if(NV?.s===body||NV?.nb===body)endNova();
+ else if(NV?.s===body)endNova();
  B.splice(index,1);
  const gravityIndex=GS.indexOf(body);
  if(gravityIndex>=0)GS.splice(gravityIndex,1);
@@ -318,7 +318,7 @@ A.rem=()=>{
  pendingRemovals.push(entry);updateDeleteToast();
 };
 A.undo=()=>finishRemoval(pendingRemovals.at(-1),true);
-for(const action of ['def','emp','ran']){
+for(const action of ['def','emp','ran','remnants']){
  const run=A[action];
  A[action]=()=>{for(const entry of [...pendingRemovals])finishRemoval(entry,false);run()};
 }
@@ -494,7 +494,7 @@ const editorSelect=select;
 select=b=>{editorSelect(b);if(b)for(const e of document.querySelectorAll('.slider input'))syncRange(e)};
 const originalTools=A.tools;
 A.tools=()=>{originalTools();if(!toolsPanel.hidden)toolTab(false)};
-for(const [id,title] of [['def','Солнечная система'],['emp','Пустая система'],['ran','Случайная система']]){
+for(const [id,title] of [['def','Солнечная система'],['emp','Пустая система'],['ran','Случайная система'],['remnants','Остатки сверхновых']]){
  const run=A[id];A[id]=()=>{cancelFlight();run();$('mbt').querySelector('span').textContent=title};
 }
 function syncRange(el){el.style.setProperty('--progress',100*(el.valueAsNumber-Number(el.min))/(Number(el.max)-Number(el.min))+'%')}

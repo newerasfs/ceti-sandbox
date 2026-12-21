@@ -86,7 +86,10 @@ const AirColumn=(()=>{
    const physicalColumn=p*above*9.80665/gravity*28.97/mass;
    // Bound the *visual* molecular column on low-gravity moons so
    // Rayleigh loss does not erase differences between haze profiles.
-   const column=b.hazeProfile?Math.min(2.4,physicalColumn):physicalColumn;
+   const superEarth=b.kind==='rock'&&b.rE>1.5&&!b.variant&&k==='temperate';
+   const thickness=k==='solution'?.21+.77*b.surfaceTraits.opacity:1;
+   const column=k==='tholin'?Math.min(b.hazeProfile?1.18:1.75,physicalColumn):
+      superEarth?Math.min(2.8,physicalColumn*1.52):physicalColumn*thickness;
    const dust=k==='dust',ref=dust?.006:k==='acid'?92:k==='tholin'?1.5:1;
    const methane=b.kind==='cryo',richness=b.surfaceTraits.opacity;
    // A persistent photochemical haze on methane worlds. Thin/remove it
@@ -100,7 +103,7 @@ const AirColumn=(()=>{
    }
    const province=dust&&b.martian?b.u.province.value.w:0;
    if(province)depth*=1+province*(b.martian.opacity*(.72+.57*richness)-1);
-   const aerosol=depth*(b.aerosols??1);
+   const aerosol=depth*(b.aerosols??1)*thickness;
    const extinction=.098*column*beta;
    u.airR.value.set(...[680,550,440].map(w=>extinction*(550/w)**4));
    a.multiplyScalar(column);u.airM.value.fromArray(omega);
@@ -112,6 +115,10 @@ const AirColumn=(()=>{
      u.airM.value.fromArray(hues[(b.pal||0)%hues.length]);
      u.airM.value.y+=.13*tint;
      u.airM.value.z+=.19*tint;
+     if(b.fx&&b.name==='Titan')u.airM.value.set(1,.62,.13);
+   }else if(b.solution){
+     const shade=b.solutionTones[1];
+     u.airM.value.set((shade>>16)/255,(shade>>8&255)/255,(shade&255)/255);
    }
    const top=Math.max(6,Math.log(1+column/.001),hm*Math.log(1+aerosol/.004));
    const height=pgClamp(rel*top,.002,.29);
@@ -124,7 +131,7 @@ const AirColumn=(()=>{
    const dense=b.rE>1.5&&!giant&&!dust;
    const thermal=pgClamp(.5+.18*Math.log(T/260)+.15*Math.log(28/mass)+.2*Math.log1p(p));
    const visual=none?0:giant?.015+.014*thermal:dust?.015+.009*thermal:
-     dense?.035+.014*thermal:.025+.010*thermal;
+     methane?.052:superEarth?.05+.014*thermal:dense?.035+.014*thermal:.025+.010*thermal;
    // Optical depth is conserved as the vertical coordinate is rescaled.
    // Dust opacity corresponds to clear weather. The aerosol brush can
    // raise it into the optically thick regime.
@@ -172,7 +179,7 @@ const AirColumn=(()=>{
    }
    if(!star)u.solarRGB.value.setScalar(0);
    u.airGeo.value.set(rel,Math.max(.63,hm),H,height);
-   u.airOpt.value.set(hazeTau,methane?.57:gHG,+dust,k==='acid'?1:methane?.7:0);
+   u.airOpt.value.set(hazeTau,methane?.57:gHG,+dust,methane?.7:k==='acid'&&(b.name==='Venus'||b.cls==='Venusian World'||b.special==='toxic')?1:0);
    u.airSteps.value=renderTier.air;
    u.airQuality.value.set(renderTier.level,renderTier.cloud);
    const low=k==='acid'?2.8:methane?1.85+.9*b.surfaceTraits.pressure:.12;
@@ -236,6 +243,13 @@ vec3 sourceAir(float z,float sun,float mu,vec3 rayTau,float hazeTau,vec3 extinct
  vec3 diffuse=(rayTau+airM*airM*hazeTau)*day*(.142+.405*thick)*exp(-airA*.23);
  // Secondary white scattering in humid aerosol widens the pale limb.
  diffuse+=(rayTau*.24+vec3(.79,.84,.93)*hazeTau*min(1.,9.*airR.g))*day*exp(-airA*.5);
+ if(viewAir.z==4.){
+   // Multiple scattering in tholins absorbs blue. The upper, detached
+   // aerosol layer has a smaller particle size and a cooler spectrum.
+   vec3 tint=mix(airM*airM,vec3(.23,.52,1.),smoothstep(5.9,7.4,z));
+   diffuse=day*(.32+.51*thick)*(rayTau*.37+tint*hazeTau);
+   scatter=mix(scatter,vec3(.26,.55,1.)*hazeTau*hg+rayTau,smoothstep(5.8,7.2,z));
+ }
  return (.54*beam*scatter+diffuse)/max(extinction,vec3(1.e-8));
 }
 // Solve the transfer equation front to back in radii. Each interval
@@ -258,6 +272,10 @@ vec3 integrateAir(vec3 origin,vec3 ray,vec3 sunDir,float segment,float bias,int 
    float z=max(0.,(radius-1.)/viewAir.x);
    float ds=(b-a)*density*(1.-smoothstep(.72,1.,z*viewAir.x/viewAir.y));
    float gas=ds*exp(-z),aerosol=airOpt.x*ds*exp(-z/airGeo.y)/airGeo.y;
+   if(viewAir.z==4.){
+     float altitude=(z-6.12)*2.1;
+     aerosol*=.9+.11*cos(3.9*z)+1.1*exp(-altitude*altitude);
+   }
    vec3 tau=(airR+airA)*gas+aerosol,loss=exp(-tau);
    float sun=dot(point,sunDir)/radius;
    sky+=tr*(1.-loss)*sourceAir(z,sun,mu,airR*gas,aerosol,tau);

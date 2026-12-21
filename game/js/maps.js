@@ -28,17 +28,18 @@ const Observatory=(()=>{
    }));
  }
  function desired(b){
-   const weak=matchMedia('(pointer:coarse)').matches||R.capabilities.maxTextureSize<4096||navigator.deviceMemory<=4;
+   const mobile=matchMedia('(pointer:coarse)').matches;
+   const weak=R.capabilities.maxTextureSize<4096||(navigator.deviceMemory||4)<=4;
    if(b!==sel){
      if((b.pgPx||0)<(b.atlas.grid?.w>512?110:170))return 512;
-     if(weak)return b.belts&&sel?.par===b?Math.min(1024,R.capabilities.maxTextureSize):512;
+     if(weak||mobile)return b.belts&&sel?.par===b?Math.min(1024,R.capabilities.maxTextureSize):512;
      // Keep only the largest non-selected disc above preview resolution.
      if(B.some(o=>o!==sel&&o!==b&&o.pgPx>b.pgPx))return 512;
      return Math.min(2048,R.capabilities.maxTextureSize);
    }
    const width=SOLAR_MAPS[b.name].nativeWidth;
    if(b.belts)return Math.min(width,weak?2048:renderTier.level>1?4096:2048,R.capabilities.maxTextureSize);
-   return Math.min(width,weak?2048:8192,[1024,2048,4096,8192][renderTier.level],R.capabilities.maxTextureSize);
+   return Math.min(width,weak?2048:mobile?4096:8192,[1024,2048,4096,8192][renderTier.level],R.capabilities.maxTextureSize);
  }
  function request(b){
    const a=b.atlas,c=SOLAR_MAPS[b.name];

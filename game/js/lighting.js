@@ -430,14 +430,14 @@ function glareMesh(col){
  g.setAttribute('lens',new T.Float32BufferAttribute(lens,4));g.setIndex(idx);
  const uniforms={field:{value:fieldTex},t:stellarTime,col:{value:col},sd:{value:0},
    climate:{value:new T.Vector4()},weatherState:{value:V3()},cloudPoint:{value:V3()},
-   source:{value:new T.Vector2()}};
+   source:{value:new T.Vector2()},pointMix:{value:0},frontOffset:{value:0}};
  for(const k of ['aspect','gain','width','spikes','mist','sunset','sharp','cloud'])uniforms[k]={value:0};
  const mesh=new T.Mesh(g,spaceMaterial({uniforms,transparent:true,depthTest:true,
    depthWrite:false,blending:T.AdditiveBlending,
    vertexShader:`
    ${flareCloudGL}
    uniform vec2 source;
-   uniform float aspect,width,gain;
+   uniform float aspect,width,gain,frontOffset,pointMix;
    attribute vec4 lens;
    varying vec2 p;
    varying vec3 optics;
@@ -445,16 +445,18 @@ function glareMesh(col){
      float tr=cloudTransmission();
      p=position.xy;
      float size=lens.w==0.?width:lens.y*min(1.,sqrt(aspect));
-     optics=vec3(gain*tr*lens.z,lens.w,lens.x);
+     optics=vec3(gain*tr*lens.z*(lens.w==0.?1.:1.-pointMix),lens.w,lens.x);
      // Preserve the emitter depth even for the displaced ghost images.
-     gl_Position=projectionMatrix*modelViewMatrix[3];
+     vec4 emitter=modelViewMatrix[3];
+     emitter.z+=frontOffset;
+     gl_Position=projectionMatrix*emitter;
      gl_Position.xy=(source*(1.-lens.x)+p*size*2./vec2(aspect,1.))*gl_Position.w;
    }`,
    fragmentShader:`
    varying vec2 p;
    varying vec3 optics;
    uniform vec3 col;
-   uniform float t,spikes,sunset,sharp,mist;
+   uniform float t,spikes,sunset,sharp,mist,pointMix;
    float hash(float x){return fract(sin(x*13.97)*4163.17);}
    float rays(float a,float count,float scale){
      float f=a*count,r=floor(f),seed=hash(r);
@@ -488,7 +490,9 @@ function glareMesh(col){
        vec3 streak=${GLARE.streak.toFixed(6)}/(1.+y*y*14500.)/(1.+p.x*p.x*5.);
        vec3 fringe=vec3(r-.76)+vec3(-1.,0.,1.)*${GLARE.dispersion.toFixed(6)}*3.;
        vec3 halo=${GLARE.halo.toFixed(6)}/(1.+fringe*fringe*215.);
-       rgb=mix(tint,vec3(1.),.43)*core+tint*(bloom*(1.+mist)+burst+streak+halo);
+       vec3 lens=mix(tint,vec3(1.),.43)*core+tint*(bloom*(1.+mist)+burst+streak+halo);
+       vec3 psf=3.1*exp(-r*r*455.)+.69*exp(-r*7.9)+.14*streak+.18*burst;
+       rgb=mix(lens,col*psf,pointMix);
      }
      gl_FragColor=vec4(rgb*optics.x*(1.-smoothstep(.73,1.,r)),1.);
    }`}));
@@ -586,6 +590,9 @@ function starOptics(b,light,dt){
  const meter=input*Math.min(1,signal)*(1-.32*pgClamp(edge));
  b.eye=(b.eye??meter)+(meter-(b.eye??meter))*(1-Math.exp(-dt*GLARE.exposureSpeed));
  const compact=b.star[3]<.05,giant=evolved(b);
+ // Apparent radius in CSS pixels, zoom included. Share one visibility
+ // weight between the resolved photosphere and the unresolved PSF.
+ const disc=b.dk?1:sstep(2.5,10,px);
  u.source.value.set(clip.x,clip.y);u.aspect.value=C.aspect;
  u.gain.value=GLARE.intensity*signal*b.transmission*(1+GLARE.flash*(meter-b.eye))*(1-sstep(45,235,px));
  u.width.value=GLARE.width*Math.min(1,Math.sqrt(C.aspect))*(giant?GLARE.giantWidth:compact?GLARE.dwarfWidth:1)*(.51+.49*Math.min(signal,1.35));
@@ -594,6 +601,17 @@ function starOptics(b,light,dt){
  u.gain.value*=(1-.86*air)*Math.exp(-depth/Math.max(.18,up));
  u.width.value*=1-.42*air;
  u.mist.value=air*.07+haze;u.sunset.value=haze*GLARE.sunset;u.spikes.value=q.spikes;
+ if(!b.dk){
+   const point=1-disc;
+   u.pointMix.value=point;
+   // Put the unresolved source just in front of its own photosphere,
+   // keeping nearer occulting bodies in the depth buffer.
+   u.frontOffset.value=b.vr*1.03*(1-sstep(9,24,px));
+   const width=(19+17*Math.min(1.5,signal))*(giant?1.24:compact?.78:1)/innerHeight;
+   u.width.value+=(width-u.width.value)*point;
+   u.gain.value*=1+point*1.45;
+   u.sharp.value+=point*(.82-u.sharp.value);
+ }
  b.fl.geometry.setDrawRange(0,6*(1+Math.min(GLARE.artifacts.length,q.ghosts)));
  b.fl.visible=frame>0&&u.gain.value>.001;
  if(b.dk){
@@ -605,10 +623,10 @@ function starOptics(b,light,dt){
    b.fl.visible=frame>0&&light>0&&u.gain.value>.001;
    return;
  }
- b.mesh.material.visible=px>.3;b.mesh.material.uniforms.k.value=sstep(.3,1.4,px);
+ b.mesh.material.visible=disc>0;b.mesh.material.uniforms.k.value=disc;
  // A horizon crossing or cloud deck is not an eclipse.
  const blocked=surface?(light<1&&up>0?1-visibleStar(b,C.position,sel):0):1-light;
- const corona=sstep(.015,.94,blocked)*sstep(.55,3,px);
+ const corona=sstep(.015,.94,blocked)*disc;
  b.crn.visible=clearPath&&corona>.001;b.crn.material.uniforms.k.value=corona*GLARE.coronaGain;
 }
 function observerLight(dt){
