@@ -286,6 +286,12 @@ const GiantWeather=(()=>{
  return {init,request,release};
 })();
 
+// Optical colours only. Chemistry, pressure, melting points and inventory
+// are still determined by the climate solver. Deep solvent and shelf pairs.
+const solutionTones=[
+ [0xa79162,0xf5eac0],[0x856232,0xd7ac59],[0x897563,0xe0caa9],
+ [0x385d76,0xaccfe1],[0x426b5b,0xa7c899],[0x644338,0xbc8664]
+];
 function seedSurface(b){
  const u=b.u,seed=hs(u.sd.value+'|'+u.tv.value);
  const draw=i=>{
@@ -306,7 +312,10 @@ function seedSurface(b){
  b.ocean=ocean?.shape?ocean:null;
  const tint=draw(23)*.038-.019;
  if(b.ocean)u.solvent.value.set(ocean.deep).offsetHSL(tint,0,0);
- if(b.solution)u.solvent.value.set(b.solution.deep);
+ if(b.solution){
+   b.solutionTones=solutionTones[Math.floor(draw(31)*solutionTones.length)];
+   u.solvent.value.set(b.solutionTones[0]);
+ }
  u.shelfColor={value:new T.Color(b.ocean?.shallow||0).offsetHSL(tint,0,0)};
  u.rockColor={value:new T.Color(b.ocean?.rock||0)};
  u.ecology={value:new T.Vector4(b.ocean?.shape||0,b.ocean?.niche||0,draw(24)*6.28,1)};

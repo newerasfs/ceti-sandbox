@@ -98,7 +98,7 @@ const BH_THERMAL={
 // T is the vertical haze transmission at the native surface pressure.
 const TITAN_PROFILES=TP.flatMap((_,pal)=>{
  const hue=['Янтарная','Песочная','Медная','Охристая','Киноварная','Дымчатая','Сизая'][pal];
- return [.21,.126,.055,.014,.002].map((transmission,i)=>({
+ return [.83,.56,.25,.058,.006].map((transmission,i)=>({
    name:hue+' · '+['просветы','вуаль','туман','мгла','плотная пелена'][i],
    pal,pressure:1.15+.31*i+.035*pal,transmission,
    opacity:i/4,circulation:(i+2*pal)%4+.12+.11*pal,

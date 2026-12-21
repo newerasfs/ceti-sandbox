@@ -380,6 +380,12 @@ void main(){
  vec3 back=distanceH>2.6?forecast(b,cloudK,footprint*viewAir.x):front;
  if(max(max(front.x,front.z),max(back.x,back.z))<-.19&&distanceH<2.6&&viewAir.z!=3.)discard;
  float steps=min(26.,airQuality.y+floor(airQuality.x*1.5*smoothstep(3.,22.,distanceH)));
+ // At subpixel cloud scales spend the budget on the vertical profile.
+ // Sample the synoptic map at the ends and the middle of grazing paths.
+ float farCloud=airQuality.x==1.?smoothstep(.24,.87,footprint):0.;
+ if(farCloud>0.)steps=max(5.,floor(steps*(1.-.44*farCloud)+.5));
+ bool sparse=distanceH>5.&&farCloud>.5;
+ vec3 middle=sparse?forecast(normalize(eye+ray*(lo+hi)*.5),cloudK,footprint*viewAir.x):front;
  float ds=(hi-lo)/steps;
  float jitter=dither()*255.*mix(.045,.012,smoothstep(.04,.4,footprint));
  vec3 sum=vec3(0.);
@@ -392,7 +398,8 @@ void main(){
    vec3 pos=eye+ray*(lo+f*(hi-lo));
    float z=(length(pos)-1.)/viewAir.x;
    vec3 weather=mix(front,back,smoothstep(.06,.94,f));
-   if(distanceH>5.)weather=forecast(normalize(pos),cloudK,footprint*viewAir.x);
+   if(sparse)weather=mix(weather,middle,1.-smoothstep(.0,.37,abs(f-.5)));
+   else if(distanceH>5.)weather=forecast(normalize(pos),cloudK,footprint*viewAir.x);
    float rho=cloudDensity(pos,z,weather,cloudK,footprint);
    if(rho<.0005)continue;
    float alpha=1.-exp(-rho*ds/viewAir.x*extinction);
@@ -403,7 +410,7 @@ void main(){
    float silver=lining*.21*visibility*(1.-alpha);
    vec3 direct=beam*(.22+.89*sqrt(max(0.,sun)))*(.34+.99*visibility+silver);
    vec3 bounce=vec3(.22,.279,.385)*day*(.63+.45*visibility);
-   vec3 tint=mix(vec3(1.),airM,.65*airOpt.w+.15*cloudGeo.w);
+   vec3 tint=mix(vec3(1.),airM,airOpt.w);
    vec3 light=(direct+bounce)*tint*1.12;
    light*=smoothstep(-.075,.135,sun+.21*sqrt(max(0.,2.*z*viewAir.x)));
    float weight=trans*alpha;
@@ -415,6 +422,15 @@ void main(){
  if(alpha<.001)discard;
  float centerDepth=mix(lo,hi,depth/alpha);
  vec3 col=throughAir(sum/alpha,eye+ray*centerDepth,-ray,centerDepth,vSun,vec3(1.));
+ // Neutral condensates must stay achromatic even under coloured
+ // starlight and through the wavelength-dependent foreground column.
+ if(airOpt.w==0.)col=vec3(dot(col,vec3(.2126,.7152,.0722)));
+ else if(viewAir.z==4.){
+   float radiance=dot(col,vec3(.3,.55,.15));
+   vec3 tint=mix(airM,vec3(1.,.67,.24),.32);
+   col=mix(col,tint*(radiance*1.35),.94);
+   alpha*=.63;
+ }
  // Long slant paths lose unresolved cloud contrast to aerial perspective.
  float slant=abs(dot(ray,normalize(eye+ray*centerDepth)));
  float unresolved=1.-smoothstep(.025,.25,slant);
@@ -481,6 +497,12 @@ void main(){
    float d=length(normalize(vW-cameraPosition)-shadowCone.xyz)/max(.00001,shadowCone.w);
    float contrast=smoothstep(.002,.025,shadowCone.w)*smoothstep(.0,.11,dot(ray,normalize(eye)));
    sky*=1.-.84*contrast*(1.-smoothstep(.79,1.14,d));
+ }
+ if(viewAir.z==4.&&r>ah){
+   // A narrow forward-lit limb survives even the four-tap mobile path.
+   float z=(impact-1.)/viewAir.x;
+   float edge=smoothstep(4.15,6.3,z)*(1.-smoothstep(6.3,7.85,z));
+   sky+=vec3(.09,.29,.69)*edge*smoothstep(-.4,.42,dot(foot,vSun))*min(1.,airOpt.x);
  }
  sky*=uncovered(r<ah?eye:foot);
  float alpha=clamp(1.-dot(through,vec3(.22,.61,.17)),0.,1.);

@@ -157,14 +157,14 @@ run(async page=>{
      check(ns.fl.material.uniforms.pulse.value<.01,'missing trough');
    }
    clear();const star=add(mk({name:'Framing',star:ST[8]}));select(star);A.nova();
-   check(Math.abs(NV.year*18/(speed*.033)-6)<.001,'default duration');
+   check(Math.abs(NV.year*18*365.25-42)<.001,'simulation duration');
    advanceSimulation(4,NV.year,10000);frameNova();
    check(NV.framing&&cam.dg>2*NV.r,'follow');
    cam.dg*=.7;const user=cam.dg;frameNova();
    check(!NV.framing&&cam.dg===user,'zoom override');
    clear();return 'occlusion, pulse and framing OK';
  }));
- for(const [type,remnant] of [[8,'ns'],[9,'bh'],[2,'neb']]){
+ for(const [type,remnant] of [[8,'ns'],[9,'bh'],[2,'neb'],[5,'Ia']]){
    await page.evaluate(({type,remnant})=>{
      clear();paused=true;
      const star=type===9?starModel(9,12):ST[type];
@@ -197,9 +197,13 @@ run(async page=>{
    console.log(remnant,await page.evaluate(remnant=>{
      const shell=NV.sh;
      advanceSimulation(19,NOVA.year,10000);
-     check(!NV&&!shell.parent,'volume not retired');
-     check(remnant==='neb'?SR.length===0:SR.length===1&&SR[0].rk===1&&
+     check(!NV&&shell.parent===S&&nebulae[0].sh===shell,'volume not retained');
+     check(remnant==='neb'||remnant==='Ia'?SR.length===0:SR.length===1&&SR[0].rk===1&&
        !!(remnant==='bh'?SR[0].dk:SR[0].spin),'remnant');
+     clear();
+     check(!shell.parent&&nebulae.length===0,'volume leaked into new system');
+     restoreNebulae();
+     check(nebulae.length===1&&nebulae[0].o===remnant,'lost nebula');
      finiteSystem();
      return 'paused frames identical, cleanup OK';
    },remnant));

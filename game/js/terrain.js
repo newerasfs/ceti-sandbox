@@ -194,6 +194,9 @@ const SurveyField=(()=>{
      out.dry=water>.001?dry:6000;
      out.tint=pgClamp(.48+.42*(climate-.5)+.26*(grain-.5)+.13*metre+.11*ridges);
      out.upland=pgClamp(upland+.001*folded);
+     // Reuse the relief evaluation for scatter. These weights are continuous
+     // across the paging grid and never change the collision height.
+     out.canyon=canyon;out.ridge=rockBand;out.dune=zone.arid*(1-upland);
      out.moist=zone.wet;out.zone=zone;out.edit=edit;out.bed=base;
    }
    return filled;
@@ -439,7 +442,10 @@ const GroundMaterials=(()=>{
       float sea=chartInfo.z*(1.-smoothstep(-width,width,bed));
       float shore=chartInfo.z*(1.-smoothstep(.3,21.,abs(bed)))*(1.-ice);
       float nearD=d/detailReach;
-      float detail=1.-smoothstep(24.,140.,nearD);
+      // Spread the last octave over several doublings in viewing distance.
+      // Pixel coverage, rather than a moving circle, limits fine relief.
+      float materialDistance=log2(1.+nearD);
+      float detail=1.-smoothstep(6.7,10.45,materialDistance);
       // Large ridges use the same spherical coordinates as the atlas.
       // No dominant-axis switch on cliffs or across cube diagonals.
       vec4 hill=triplanar(vMacro,N),ledge=triplanar(vMacro*16.,N);
@@ -506,14 +512,21 @@ const GroundMaterials=(()=>{
       if(cell.y<.5)cell.x=step(.012,air)*step(.2,dry);
       vec3 flow=vMap*.049087385; // 2 pi / 128 m, matches the recentering period
       vec3 coord=vMap*.25+.29*sin(4.*flow.zxy+3.*flow.yzx+sd)+.15*sin(7.*flow+flow.zxy*5.);
+      // The two offsets have the same period as the floating origin.
+      // Warp in 3D before all three projections and before computing gradients.
+      coord+=.47*sin(flow.zxy+flow.yzx*2.+sd)+.31*coarse.xyz;
       vec2 primary=cell;
       // Оба периода кратны смещению начала сетки (128 м).
       vec4 strata=vapor(vMap/32.+fract(sd*.27)+.05*coarse.xyz);
       float patchMix=smoothstep(.22,.77,strata.b+.23*coarse.w);
       float deposit=clamp(.17+.5*patchMix+.23*sand+.35*crag,0.,1.);
-      float scan=scanBlend*(1.-smoothstep(36.,160.,nearD))*(1.-sea*(1.-ice));
-      relief*=scan;
       vec3 dx=dFdx(coord),dy=dFdy(coord);
+      float footprint=max(length(dx),length(dy));
+      // A 2x2 material atlas has shared low mips. Suppress those before
+      // their filter footprint can cross the padded boundary of a tile.
+      float scan=scanBlend*(1.-smoothstep(6.4,10.25,materialDistance+.62*(patchMix-.5)))
+                   *(1.-smoothstep(.032,.128,footprint))*(1.-sea*(1.-ice));
+      relief*=scan;
       float shadePOM;
       vec3 local=occlusionRay(coord,N,V,relief*(1.-smoothstep(6.,36.,nearD)),dx,dy,shadePOM);
       vec3 scanNormal=vec3(0.);
@@ -521,14 +534,14 @@ const GroundMaterials=(()=>{
       float micro=.5;
       if(scan>.001){
         samplePBR=scanSurface(local,weights(N),dx,dy,scanNormal,micro);
-        if(airQuality.x>.5){
+        if(airQuality.x>.5&&footprint<.082){
           float exposure=clamp(crag+.32*grain,0.,1.);
           vec4 splat=vec4(exposure,sand*(1.-exposure),green*(1.-exposure),snow);
           splat.xyz*=1.-snow;
           float best=max(max(splat.x,splat.y),max(splat.z,splat.w));
           cell=best==splat.x?vec2(0.):best==splat.y?vec2(1.,0.):best==splat.z?vec2(0.,1.):vec2(1.);
           float runner=max(min(max(splat.x,splat.y),max(splat.z,splat.w)),max(min(splat.x,splat.y),min(splat.z,splat.w)));
-          float outcrop=deposit*smoothstep(.0,.32,best-runner);
+          float outcrop=deposit*smoothstep(.0,.32,best-runner)*(1.-smoothstep(.025,.082,footprint));
           vec3 rockNormal;float rockHeight;
           vec4 substrate=scanSurface(local*1.59375+vec3(.31,.67,.23),weights(N),dx*1.59375,dy*1.59375,rockNormal,rockHeight);
           samplePBR=mix(samplePBR,substrate,outcrop);
@@ -539,8 +552,7 @@ const GroundMaterials=(()=>{
       vec4 fine=triplanar(local,N);
       fine.w=mix(fine.w,micro-.45,.79*scan);
       vec4 grit=triplanar(local*8.,N);
-      float footprint=max(length(dx),length(dy));
-      if(airQuality.x>1.5&&detail>.01){
+      if(airQuality.x>1.5&&detail>.01&&footprint<.26){
         vec4 secondary=triplanar(local*5.25+strata.brg*.18,N);
         grit=mix(grit,secondary,patchMix);
       }
@@ -580,10 +592,11 @@ const GroundMaterials=(()=>{
       // contrast within each deposit. Snow and foliage keep more local colour.
       float luminance=dot(samplePBR.rgb,vec3(.2126,.7152,.0722));
       float avg=mix(mix(.304,.451,primary.x),mix(.36,.65,primary.x),primary.y);
-      vec3 soil=land*clamp(luminance/avg,.33,1.81);
-      soil=mix(soil,samplePBR.rgb,.19+.27*green+.32*snow);
-      soil*=1.24;
-      land=mix(land,soil,.89*scan);
+      vec3 soil=land*clamp(1.+.78*(luminance/avg-1.),.54,1.57);
+      // Preserve the low-frequency albedo and chroma of the parent rock.
+      vec3 pigment=samplePBR.rgb*dot(soil,vec3(.2126,.7152,.0722))/max(.05,luminance);
+      soil=mix(soil,pigment,.12+.17*green+.22*snow);
+      land=mix(land,soil,.81*scan);
       // Вторая шкала ячеек даёт одновременно края трещин, гальку и поры.
       vec3 domain=vMap*(geotype.y/128.)+.043*coarse.xyz+.028*strata.brg+fract(sd*.09);
       vec4 chip=vapor(domain),dust=vapor(domain.zxy*5.+.14*chip.brg);
@@ -946,7 +959,7 @@ class SurveyMap {
      u.localDisk.value[i].copy(u.diskLight.value[i]).applyMatrix3(u.worldToBody.value);
    const star=mainStar();u.solar.value=star?visibleStar(star,C.position,b):.12;
    u.shadeSize.value=0;
-   if(!SurveyField.cloudDeck(b)&&agl<1850&&this.last?.step<128){
+   if(!SurveyField.cloudDeck(b)&&agl<[1850,2600,3400,4400][renderTier.level]&&this.last?.step<256){
      // Re-evaluate the habitat after a temperature or inventory edit.
      const s=this.scatter;
      const changed=s&&!f.gas&&s.life!==!!b.u.chartEco.value.x&&s.life!==FieldModels.viable(SurveyField.profile(b));

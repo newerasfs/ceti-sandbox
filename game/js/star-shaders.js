@@ -16,7 +16,7 @@ void main(){
  p.xz=mat2(cos(a),sin(a),-sin(a),cos(a))*p.xz;
  float px=max(length(dFdx(p)),length(dFdy(p)));
  if(kelvin>100000.){
-   gl_FragColor=vec4(mix(vec3(.24,.57,1.),vec3(1.09,1.22,1.44),sqrt(mu))*k,1.);return;
+   gl_FragColor=vec4(mix(vec3(.24,.57,1.),vec3(1.09,1.22,1.44),sqrt(mu))*k,k);return;
  }
  vec3 q=p+sd;
  vec2 flow=noisePair(q*6.+t*.026)-.5;
@@ -39,7 +39,7 @@ void main(){
  float energy=(.90+convection+faculae)*(.48+.52*pow(mu,.56))*(1.-.38*penumbra-.34*umbra);
  vec3 tint=mix(col*col,col,.36+.64*mu);
  tint=mix(tint,vec3(1.),clamp(.08+convection*.52+faculae*.53,0.,.39));
- gl_FragColor=vec4(tint*energy*k+dither(),1.);
+ gl_FragColor=vec4(tint*energy*k+dither(),k);
 }`;
 const COF=`
 varying vec3 vO,vN,vW;

@@ -99,7 +99,8 @@
     "shift": false,
     "author": "2024-2025 ItzImcool\nNASA/JPL-Caltech/ASI/USGS\nNASA / JPL / SwRI / MSSS / Gerald Eichstädt / Jason Perry / John Rogers\n2026 AstroChara",
     "license": "CC-BY-4.0",
-    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/io.png.license"
+    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/io.png.license",
+    "reconstruct": true
   },
   {
     "body": "Titan",
@@ -116,7 +117,8 @@
     "shift": false,
     "author": "2026 Askaniy Anpilogov, Pedro Garcia, AstroChara\nMartonchik & Orton (1994)\nKarkoschka et al. (2016)\nSeignovert et al. (2019)\nNASA/JPL-Caltech/ASI/USGS\nCaltech-JPL/Univ. of Arizona/LPG-Univ. of Nantes-CNRS",
     "license": "CC-BY-3.0",
-    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/titan.png.license"
+    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/titan.png.license",
+    "reconstruct": true
   },
   {
     "body": "Phobos",
@@ -184,7 +186,8 @@
     "shift": false,
     "author": "2019 Askaniy Anpilogov\nNASA/JPL-Caltech/ASI/USGS\nNASA/JPL-Caltech/Björn Jónsson\nNASA/JPL-Caltech/SwRI/MSSS/Brian Swift",
     "license": "CC-BY-3.0",
-    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/ganymede.jpg.license"
+    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/ganymede.jpg.license",
+    "reconstruct": true
   },
   {
     "body": "Saturn",
@@ -240,19 +243,20 @@
   {
     "body": "Triton",
     "file": "assets/textures/triton.jpg",
-    "key": "triton",
-    "url": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/triton.jpg",
-    "sha256": "0b1a0fbbd14a0f06fb4593f73abff9f3516397aef95895211b1926090854e4d8",
+    "key": "Triton_Voyager2_ClrMosaic_GlobalFill_600m.tif",
+    "url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Triton_Voyager2_ClrMosaic_GlobalFill_600m.tif",
+    "sha256": "f20ed332e85df469725629b81d3a73ad026897fe561ec59d6245d249a09507db",
     "size": [
-      4096,
-      2048
+      14138,
+      7069
     ],
     "keep": false,
-    "fill": false,
+    "fill": true,
     "shift": false,
-    "author": "2018 Askaniy Anpilogov\nNASA/JPL-Caltech/ASI/USGS",
-    "license": "CC-BY-3.0",
-    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/triton.jpg.license"
+    "author": "NASA/JPL-Caltech/Lunar & Planetary Institute, Paul Schenk, Voyager 2, PIA18668",
+    "license": "Условия JPL",
+    "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+    "reconstruct": true
   },
   {
     "body": "Charon",
@@ -303,7 +307,8 @@
     "shift": false,
     "author": "2025-2026 ItzImcool\n2020 Paul Schenk\nNASA / JPL / Ted Stryk",
     "license": "CC-BY-SA-4.0",
-    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/titania.jpg.license"
+    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/titania.jpg.license",
+    "reconstruct": true
   },
   {
     "body": "Oberon",
@@ -320,7 +325,8 @@
     "shift": false,
     "author": "2025-2026 ItzImcool\n2020 Paul Schenk\nNASA / JPL / Ted Stryk",
     "license": "CC-BY-SA-4.0",
-    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/oberon.jpg.license"
+    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/oberon.jpg.license",
+    "reconstruct": true
   },
   {
     "body": "Пан",
@@ -337,7 +343,8 @@
     "shift": false,
     "author": "2025 ItzImcool\nNASA/JPL-Caltech/Space Science Institute",
     "license": "CC-BY-4.0",
-    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/lores/pan.jpg.license"
+    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/lores/pan.jpg.license",
+    "reconstruct": true
   },
   {
     "body": "Дафнис",
@@ -354,7 +361,8 @@
     "shift": false,
     "author": "2025 ItzImcool\nNASA/JPL-Caltech/Space Science Institute",
     "license": "CC-BY-4.0",
-    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/lores/daphnis.jpg.license"
+    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/lores/daphnis.jpg.license",
+    "reconstruct": true
   },
   {
     "body": "Атлас",
@@ -371,7 +379,8 @@
     "shift": false,
     "author": "2025 ItzImcool\nNASA/JPL-Caltech/Space Science Institute",
     "license": "CC-BY-4.0",
-    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/atlas.jpg.license"
+    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/atlas.jpg.license",
+    "reconstruct": true
   },
   {
     "body": "Прометей",
@@ -388,7 +397,8 @@
     "shift": false,
     "author": "2025 ItzImcool\nNASA/JPL-Caltech/Space Science Institute",
     "license": "CC-BY-4.0",
-    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/prometheus.jpg.license"
+    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/prometheus.jpg.license",
+    "reconstruct": true
   },
   {
     "body": "Пандора",
@@ -405,7 +415,8 @@
     "shift": false,
     "author": "2025 ItzImcool\nNASA/JPL-Caltech/Space Science Institute",
     "license": "CC-BY-4.0",
-    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/pandora.jpg.license"
+    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/pandora.jpg.license",
+    "reconstruct": true
   },
   {
     "body": "Янус",
@@ -422,7 +433,8 @@
     "shift": false,
     "author": "2025 ItzImcool\nNASA/JPL-Caltech/Space Science Institute",
     "license": "CC-BY-4.0",
-    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/janus.jpg.license"
+    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/janus.jpg.license",
+    "reconstruct": true
   },
   {
     "body": "Эпиметей",
@@ -439,7 +451,8 @@
     "shift": false,
     "author": "2024 ItzImcool\nNASA/JPL-Caltech/Space Science Institute",
     "license": "CC-BY-4.0",
-    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/epimetheus.jpg.license"
+    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/epimetheus.jpg.license",
+    "reconstruct": true
   },
   {
     "body": "Europa",
@@ -456,7 +469,8 @@
     "shift": true,
     "author": "NASA/JPL/USGS, Voyager и Galileo",
     "license": "Данные NASA / USGS",
-    "terms": "https://www.doi.gov/copyright"
+    "terms": "https://www.doi.gov/copyright",
+    "reconstruct": true
   },
   {
     "body": "Callisto",
@@ -473,7 +487,8 @@
     "shift": true,
     "author": "NASA/JPL/USGS, Voyager и Galileo",
     "license": "Данные NASA / USGS",
-    "terms": "https://www.doi.gov/copyright"
+    "terms": "https://www.doi.gov/copyright",
+    "reconstruct": true
   },
   {
     "body": "Ceres",
@@ -490,7 +505,8 @@
     "shift": true,
     "author": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA, Dawn FC, USGS",
     "license": "Dawn / PDS, атрибуция",
-    "terms": "https://pds.nasa.gov/datastandards/citing/"
+    "terms": "https://pds.nasa.gov/datastandards/citing/",
+    "reconstruct": true
   },
   {
     "body": "Vesta",
@@ -507,7 +523,8 @@
     "shift": false,
     "author": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA, Dawn FC, USGS",
     "license": "Dawn / PDS, атрибуция",
-    "terms": "https://pds.nasa.gov/datastandards/citing/"
+    "terms": "https://pds.nasa.gov/datastandards/citing/",
+    "reconstruct": true
   },
   {
     "body": "Rhea",
@@ -524,7 +541,8 @@
     "shift": false,
     "author": "NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute, Cassini PIA18438",
     "license": "Условия JPL",
-    "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+    "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+    "reconstruct": true
   },
   {
     "body": "Мимас",
@@ -541,7 +559,8 @@
     "shift": false,
     "author": "NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute, Cassini PIA18437",
     "license": "Условия JPL",
-    "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+    "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+    "reconstruct": true
   },
   {
     "body": "Enceladus",
@@ -558,7 +577,8 @@
     "shift": false,
     "author": "NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute, Cassini PIA18435",
     "license": "Условия JPL",
-    "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+    "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+    "reconstruct": true
   },
   {
     "body": "Miranda",
@@ -575,7 +595,8 @@
     "shift": false,
     "author": "2025-2026 ItzImcool\n2020 Paul Schenk\nNASA / JPL / Ted Stryk",
     "license": "CC-BY-SA-4.0",
-    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/miranda.jpg.license"
+    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/miranda.jpg.license",
+    "reconstruct": true
   },
   {
     "body": "Ariel",
@@ -592,7 +613,8 @@
     "shift": false,
     "author": "2024-2026 ItzImcool\n2020 Paul Schenk\nNASA / JPL / Ted Stryk",
     "license": "CC-BY-SA-4.0",
-    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/ariel.jpg.license"
+    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/ariel.jpg.license",
+    "reconstruct": true
   },
   {
     "body": "Umbriel",
@@ -609,7 +631,8 @@
     "shift": false,
     "author": "2025-2026 ItzImcool\n2020 Paul Schenk\n2006 Phil Stooke\nNASA / JPL / Ted Stryk",
     "license": "CC-BY-SA-4.0",
-    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/umbriel.jpg.license"
+    "terms": "https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/umbriel.jpg.license",
+    "reconstruct": true
   },
   {
     "body": "Tethys",
@@ -626,7 +649,8 @@
     "shift": false,
     "author": "NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute, Cassini PIA18439",
     "license": "Условия JPL",
-    "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+    "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+    "reconstruct": true
   },
   {
     "body": "Dione",
@@ -643,7 +667,8 @@
     "shift": false,
     "author": "NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute, Cassini PIA18434",
     "license": "Условия JPL",
-    "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+    "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+    "reconstruct": true
   },
   {
     "body": "Iapetus",
@@ -660,6 +685,7 @@
     "shift": false,
     "author": "NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute, Cassini PIA18436",
     "license": "Условия JPL",
-    "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+    "terms": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+    "reconstruct": true
   }
 ]

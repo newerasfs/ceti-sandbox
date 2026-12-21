@@ -38,7 +38,7 @@ function starFx(b,s){
  const col=stellarTint(s);
  const base={col:{value:col},t:stellarTime,kelvin:{value:s[5]},field:{value:fieldTex},sd:{value:hs(b.name+'|'+s[5])%8191*.002}};
  b.mesh.material.dispose();
- b.mesh.material=spaceMaterial({uniforms:{...base,k:{value:1}},vertexShader:VS,fragmentShader:SBF,extensions:{derivatives:true}});
+ b.mesh.material=spaceMaterial({uniforms:{...base,k:{value:1}},vertexShader:VS,fragmentShader:SBF,transparent:true,premultipliedAlpha:true,extensions:{derivatives:true}});
  const cm=new T.Mesh(SPH,spaceMaterial({uniforms:{...base,Rc:{value:3},k:{value:1}},vertexShader:VS,fragmentShader:COF,
    transparent:true,depthWrite:false,blending:T.AdditiveBlending,side:T.BackSide}));
  cm.scale.setScalar(3);b.mesh.add(cm);b.crn=cm;

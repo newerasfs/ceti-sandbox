@@ -22,7 +22,7 @@ function replaceBody(old,spec,collapse=false){
  b.pos.copy(old.pos);b.vel.copy(old.vel);
  if(flight?.b===old)cancelFlight();
  if(vm==='surf'&&focus)exitSurf();
- if(!collapse&&(NV?.s===old||NV?.nb===old))endNova();
+ if(!collapse&&NV?.s===old)endNova();
  if(b.star&&!collapse)adjustStellarOrbits(old,b,old);
  else{
    if(!b.star&&old.par){b.par=old.par;b.assignedOrbit=true}

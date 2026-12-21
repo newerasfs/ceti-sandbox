@@ -87,11 +87,10 @@ NASA / JPL
 https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/neptune.jpg
 CC-BY-4.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/medres/neptune.jpg.license
 
-Triton · triton.jpg · 4096 × 2048 → 4096 × 2048
-2018 Askaniy Anpilogov
-NASA/JPL-Caltech/ASI/USGS
-https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/triton.jpg
-CC-BY-3.0 · https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/triton.jpg.license
+Triton · triton.jpg · 14138 × 7069 → 4096 × 2048
+NASA/JPL-Caltech/Lunar & Planetary Institute, Paul Schenk, Voyager 2, PIA18668
+https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Triton_Voyager2_ClrMosaic_GlobalFill_600m.tif
+Условия JPL · https://www.jpl.nasa.gov/jpl-image-use-policy/
 
 Charon · charon.jpg · 4096 × 2048 → 4096 × 2048
 2018 Askaniy Anpilogov
@@ -553,12 +552,10 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 Дорисовка рельефа и кратеров с опорой на исходную проекцию.
 
 —— triton.jpg  /  preview/triton.jpg
-https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/triton.jpg
-SPDX-FileCopyrightText: 2018 Askaniy Anpilogov
-SPDX-FileCopyrightText: NASA/JPL-Caltech/ASI/USGS
-
-SPDX-License-Identifier: CC-BY-3.0
-RGB
+NASA/JPL-Caltech/Lunar & Planetary Institute, Paul Schenk, Voyager 2, PIA18668
+https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Triton_Voyager2_ClrMosaic_GlobalFill_600m.tif
+Условия JPL · https://www.jpl.nasa.gov/jpl-image-use-policy/
+Достроена область без съёмки, скорректирована цветопередача.
 
 —— uranus.jpg  /  preview/uranus.jpg
 https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480251055615bc1a3ead763c64312/textures/hires/uranus.jpg
@@ -592,3 +589,7 @@ https://raw.githubusercontent.com/CelestiaProject/CelestiaContent/85134337e37480
 FarGetaNik, Dawn data, USGS, PDS
 В CelestiaContent отдельно не указана лицензия на этот файл. Источники и права приведены в licenses/Celestia.txt и Celestia-LICENSE.md. Для распространения уточните права у авторов.
 RGB
+
+Изменения Ceti Sandbox Graphics
+См. MAPS.md для каждой из 26 обработанных карт и эскизов. Выровнены стыки и полюса, добавлен синтетический рельеф в пробелах. Обработанные карты CC BY-SA 4.0 доступны на тех же условиях https://creativecommons.org/licenses/by-sa/4.0/
+Маска titan_spec.png извлечена из альфа-канала titan.png. Авторы и условия CC BY 3.0 указаны выше для Титана.

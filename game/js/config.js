@@ -62,7 +62,8 @@ const SOLAR_MAPS=
     "base": "#6b5d50",
     "preview": "assets/textures/preview/titan.jpg",
     "color": "assets/textures/titan.jpg",
-    "nativeWidth": 4096
+    "nativeWidth": 4096,
+    "spec": "assets/textures/titan_spec.png"
   },
   "Phobos": {
     "painted": false,
@@ -114,7 +115,7 @@ const SOLAR_MAPS=
     "nativeWidth": 4096
   },
   "Triton": {
-    "painted": false,
+    "painted": true,
     "base": "#a8a6a0",
     "preview": "assets/textures/preview/triton.jpg",
     "nativeWidth": 4096,
@@ -200,21 +201,21 @@ const SOLAR_MAPS=
     "color": "assets/textures/epimetheus.jpg"
   },
   "Europa": {
-    "painted": false,
+    "painted": true,
     "base": "#cdcac2",
     "preview": "assets/textures/preview/europa.jpg",
     "nativeWidth": 4096,
     "color": "assets/textures/europa.jpg"
   },
   "Callisto": {
-    "painted": false,
+    "painted": true,
     "base": "#9c9790",
     "preview": "assets/textures/preview/callisto.jpg",
     "nativeWidth": 4096,
     "color": "assets/textures/callisto.jpg"
   },
   "Ceres": {
-    "painted": false,
+    "painted": true,
     "base": "#6b6966",
     "preview": "assets/textures/preview/ceres.jpg",
     "unit": 40,
@@ -222,28 +223,28 @@ const SOLAR_MAPS=
     "color": "assets/textures/ceres.jpg"
   },
   "Vesta": {
-    "painted": false,
+    "painted": true,
     "base": "#7d7b77",
     "preview": "assets/textures/preview/vesta.jpg",
     "nativeWidth": 4096,
     "color": "assets/textures/vesta.jpg"
   },
   "Rhea": {
-    "painted": false,
+    "painted": true,
     "base": "#cdccc4",
     "preview": "assets/textures/preview/rhea.jpg",
     "nativeWidth": 4096,
     "color": "assets/textures/rhea.jpg"
   },
   "Мимас": {
-    "painted": false,
+    "painted": true,
     "base": "#cacac8",
     "preview": "assets/textures/preview/mimas.jpg",
     "nativeWidth": 4096,
     "color": "assets/textures/mimas.jpg"
   },
   "Enceladus": {
-    "painted": false,
+    "painted": true,
     "base": "#e6e6e5",
     "preview": "assets/textures/preview/enceladus.jpg",
     "nativeWidth": 4096,
@@ -271,21 +272,21 @@ const SOLAR_MAPS=
     "color": "assets/textures/umbriel.jpg"
   },
   "Tethys": {
-    "painted": false,
+    "painted": true,
     "base": "#b0aaa3",
     "preview": "assets/textures/preview/tethys.jpg",
     "nativeWidth": 4096,
     "color": "assets/textures/tethys.jpg"
   },
   "Dione": {
-    "painted": false,
+    "painted": true,
     "base": "#b0aaa3",
     "preview": "assets/textures/preview/dione.jpg",
     "nativeWidth": 4096,
     "color": "assets/textures/dione.jpg"
   },
   "Iapetus": {
-    "painted": false,
+    "painted": true,
     "base": "#b0aaa3",
     "preview": "assets/textures/preview/iapetus.jpg",
     "nativeWidth": 4096,

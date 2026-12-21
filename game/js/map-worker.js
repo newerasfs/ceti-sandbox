@@ -52,7 +52,13 @@ async function packAtlas(job,read){
      h=sea?-Math.max(3,3650*(1-Math.min(1,g/113))):Math.max(4,dem?dem[i]*34:450);
      moist=Math.min(1,Math.max(0,.56+(g-r)*.012-Math.max(0,h)/7000));
    }else if(titan){
-     h=spec&&spec[i]>90?-150:Math.max(8,28+(r-65)*9);
+     // The preview has no auxiliary texture. Only dark polar pixels
+     // may be lakes there. The final map uses the source alpha mask.
+     const pole=Math.abs((Math.floor(i/w)+.5)*4/w-1);
+     const lake=spec?spec[i]/255:pole>.61&&r<63?1:0;
+     const highland=Math.max(9,65+(r-67)*12);
+     h=highland*(1-lake)-195*lake;
+     moist=.15+.75*lake;
    }else if(grid)h=interpolate(i);
    else if(dem)h=(dem[i]-128)*c.unit;
    const code=Math.min(65535,Math.max(0,32768+Math.round(h/unit)));

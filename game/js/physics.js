@@ -154,7 +154,11 @@ function thVis(b,dt,rd){
   }
   if(b.special)goal.ac.value.set(MOON_TYPES[b.special][6]);
   const cover=Math.max(goal.cl.value*(.7+.3*humidity),humidity*(.37+.42*steam),.99*haze);
-  const clouds=b.name==='Venus'?1:b.name==='Mars'?.18:b.solution?pgClamp(.48+.19*humidity+.12*steam):b.ocean?Math.min(cover,.13+.18*traits.deck):b.variant==='brine'?.045:titan?(b.hazeProfile?.deck??(.47+.29*traits.deck)):pgClamp(diverse?Math.max(.92*veil,(cover+.14*cold)*(.37+1.23*traits.deck)):cover);
+  let clouds=b.name==='Venus'?1:b.name==='Mars'?.18:b.solution?pgClamp(.48+.19*humidity+.12*steam):b.ocean?Math.min(cover,.13+.18*traits.deck):b.variant==='brine'?.045:titan?(b.hazeProfile?.deck??(.47+.29*traits.deck)):pgClamp(diverse?Math.max(.92*veil,(cover+.14*cold)*(.37+1.23*traits.deck)):cover);
+  if(b.solution)clouds*=.34+.63*traits.opacity;
+  else if(titan&&b.fx)clouds=.19;
+  else if(b.kind==='rock'&&b.rE>1.5&&!b.variant&&p>.08&&T<420)
+    clouds=pgClamp(.68*clouds+.15+.14*traits.storms,.23,.78);
   for(const name of climateColors)u[name].value.lerp(goal[name].value,k);
   for(const name of climateScalars)u[name].value+=(goal[name].value-u[name].value)*k;
   u.strata.value.lerp(goal.strata.value,k);
@@ -247,6 +251,10 @@ function zeroP(shiftPackets=false){
    pool.v[3*i]-=p.x;pool.v[3*i+1]-=p.y;pool.v[3*i+2]-=p.z;
  }
  for(const c of CL.values())c.v.sub(p);
+ for(const n of nebulae){
+   n.origin.addScaledVector(p,(n.t-NOVA.collapse)*NOVA.year);
+   n.velocity.sub(p);
+ }
  if(NV?.velocity){
    NV.origin.addScaledVector(p,(NV.t-NOVA.collapse)*NV.year);
    NV.velocity.sub(p);

@@ -607,14 +607,18 @@ class SurveyScatter{
    const groups=Array.from({length:5},()=>[]),totals=[0,0,0,0,0];
    for(const p of this.sources){
      const a=p.spawn,layer=p.id>=0?p.layer:p.category==='rocks'?3:4;
-     if(!a.bands.includes(band)||!this.accepts(a,s))continue;
+     if(!a.bands.includes(band))continue;
+     // Avoid clipping entire rows at biome boundaries. The exact test is in anchor().
+     if(!this.accepts(a,s)&&(!band&&s.biome==='deep'||s.temp<a.kelvin[0]-15||s.temp>a.kelvin[1]+15))continue;
      let weight=p.density*Math.exp(-3*(p.moist-s.wet)**2-1.6*(s.high-a.altitude)**2);
      if(layer<3){
        weight*=Math.exp(-1.6*(s.light-a.light)**2-Math.min(5,((s.temp-a.temperature)/a.tolerance)**2));
        if(layer===2)weight*=(1-.7*this.uvStress)*(1-.33*f.wind);
        if(layer===0)weight*=1+.31*this.uvStress;
      }
-     weight*=.13+2.6*pgNoise(i*.31+p.id*31,j*.31,f.sd)**2;
+     const domain=rules.patch*(layer<3?2.3:5.7);
+     weight*=.19+2.55*pgNoise(center.x/domain+p.id*11,center.y/domain+f.sd,center.z/domain)**2;
+     if(layer===4&&p.height>grid.width*.4)continue;
      if(weight<=0)continue;
      totals[layer]+=weight;groups[layer].push([totals[layer],p]);
    }
@@ -623,11 +627,14 @@ class SurveyScatter{
      const a=p.spawn,stone=p.id<0,[lo,hi]=p.scale_range;
      const age=(lo+(hi-lo)*rnd())*(stone?1:pgClamp((.84+.16*Math.sqrt(f.air+.04))/
        (this.support*(1+.19*f.wind+.27*this.uvStress)),.45,1.37));
-     const size=p.height*age,range=band===2?1520:band===1?365:Math.min(96,13+size*33);
-     const angle=member*2.4+rnd()*.48,spread=Math.sqrt(member)*a.spacing*1.41/grid.width;
+     const size=p.height*age,range=band===2?2340:band===1?525:Math.min(144,20+size*44);
+     // A cliff cannot plausibly occupy a whole near cell. Large landmarks
+     // live in the coarse stream and remain resident as the camera passes.
+     if(stone&&size>grid.width*.33)return;
+     const angle=member*2.4+rnd()*1.08+cx*pgTau,spread=Math.sqrt(member)*a.spacing*1.41/grid.width;
      const u=cx+Math.cos(angle)*spread,v=cy+Math.sin(angle)*spread;
-     const pad=Math.min(.46,.5*a.spacing/grid.width);
-     if(Math.min(u,v,1-u,1-v)<pad)return;
+     // A cluster owns its satellites even when they cross a cell boundary.
+     if(Math.min(u,v,1-u,1-v)<-.32)return;
      sphere(u,v,siteDir);
      const z=f.R/Math.max(.05,siteDir.dot(m.up));
      const x=z*siteDir.dot(m.east),y=z*siteDir.dot(m.north);
@@ -637,9 +644,23 @@ class SurveyScatter{
        const prev=occupied.get(slot(q,r));
        if(prev&&(prev.x-x)**2+(prev.y-y)**2<a.spacing**2)return;
      }
+     if(stone){
+       const width=p.card[0]*age;
+       const radius=Math.min(.36*width,.85*size);
+       // Suppress intersecting bases across species and repeated silhouettes.
+       for(const old of candidates){
+         if(!old.radius0)continue;
+         const min=radius+old.radius0+(old.p===p?.85*size:0);
+         if((old.x-x)**2+(old.y-y)**2<min*min)return;
+       }
+     }
      const o={x,y,p,size,range,tint:(.87+rnd()*.26)*(stone?1:.86+.24*s.wet),
        hue:(rnd()-.5)*.084,angle:rnd()*pgTau,phase:rnd()*pgTau,aspect:.87+.26*rnd(),chance:rnd(),
        rise:s.biome==='shelf'?-.07*size:stone?-.06*size:-Math.min(.13,.05*size)};
+     if(stone){
+       o.radius0=Math.min(.36*p.card[0]*age,.85*size);
+       o.aspect=.62+.65*rnd();o.stretch=.71+.58*rnd();
+     }
      const safe=p.category==='formations'?Math.max(3,.72*p.card[0]*age):stone?size*1.3:.21*size;
      if(size>1&&Math.hypot(x-this.landing.x,y-this.landing.y)<safe+1.6)return;
      occupied.set(slot(ix,iy),o);candidates.push(o);
@@ -650,7 +671,9 @@ class SurveyScatter{
      if(!layer)coverIndex=candidates.length;
      const group=groups[layer],total=totals[layer];
      const multiplier=layer===4?rules.relief:layer===3?rules.stone:rules.cover[layer];
-     const cluster=layer<3?ecology*(.46+patch):.14+1.68*(1-grove);
+     // The cell supplies candidates only. Substrate and slope tests are
+     // applied at each exact site, including the edge of a dry basin.
+     const cluster=layer<3?.58+.52*ecology:1.28;
      let count=Math.floor(base[layer]*this.density*multiplier*cluster*pgClamp(total)*(s.biome==='shelf'?.052:1)+rnd());
      while(count>0){
        const target=rnd()*total;
@@ -677,7 +700,8 @@ class SurveyScatter{
      }
    }
    for(let k=coverIndex;k<candidates.length;k++)coverRange=Math.max(coverRange,candidates[k].range);
-   return {center,candidates,biome:s.biome,coverIndex,coverRange,i,j,obstacles:band?[]:candidates.filter(o=>o.p.spawn.collision)};
+   const obstacles=candidates.filter(o=>o.p.spawn.collision&&(!band||o.p.id<0));
+   return {center,candidates,biome:s.biome,coverIndex,coverRange,i,j,obstacles};
  }
  anchor(o){
    const {map:m,point,vec,norm,up}=this;
@@ -702,8 +726,53 @@ class SurveyScatter{
    m.read(l,o.x,o.y+step,norm).sub(point);
    norm.crossVectors(vec,norm).normalize();
    const slope=norm.dot(up);
-   if(slope<o.p.spawn.slopeCos||o.chance>sstep(.59,.93,slope))return false;
-   if(o.p.id>=0)norm.lerp(up,.81).normalize();
+   if(slope<o.p.spawn.slopeCos)return false;
+   if(o.p.id>=0){
+     const patch=this.rules.patch,phase=m.f.sd;
+     const cover=pgNoise(point.x/patch+phase,point.y/patch,point.z/patch);
+     if(o.chance>sstep(.59,.93,slope)*(.085+.915*sstep(.18,.67,cover)))return false;
+     norm.lerp(up,.81).normalize();
+   }else{
+     const f=m.f,r=this.rules,big=o.p.category==='formations';
+     const span=Math.max(9,r.patch)*(big?4.7:1.5);
+     const x=point.x/span,y=point.y/span,z=point.z/span;
+     const weathering=pgClamp(.5*s.wet+.5*sstep(165,355,s.temp));
+     const joint=pgNoise(x+f.sd,y,z);
+     const patch=pgNoise(2.4*x,2.4*y+f.sd,2.4*z,2);
+     const belt=1-sstep(.042,.23,Math.abs(joint-.51+.29*(patch-.5)));
+     const talus=sstep(.009,.17,1-slope)*(1-s.wet*.6);
+     const rock=sstep(.12,.77,patch+.14*s.high-.23*weathering);
+     let abundance=big?.1+.72*belt*rock+.17*s.high:.13+.47*rock+.41*talus+.17*belt;
+     if(big||o.size>1.1){
+       // The same analytic landforms used by the local clipmap. Read
+       // them once per anchored rock, never per pixel or per frame.
+       const d=this.substrate??={};
+       SurveyField.sample(f,up,d);
+       const rim=f.crater*Math.abs(terrainKernel.bowl(point.x/756,point.y/756+f.sd,point.z/756));
+       const arid=f.titan||r.mode==='dry'||r.mode==='salt';
+       const outcrop=.31*d.ridge+.37*d.canyon+.7*rim;
+       abundance+=outcrop*(big?1:.6);
+       if(arid)abundance*=1-.69*d.dune*(1-d.canyon);
+       if(s.biome==='shore'||s.biome==='basin')abundance*=big?.5:.84;
+       if(s.biome==='vent')abundance+=.29;
+     }
+     if(o.chance>abundance)return false;
+     // Fit the base to the actual morphed triangles. Bury the exposed
+     // foot, reject unsupported ledges rather than balancing on a peak.
+     const radius=o.radius0*.78;
+     let gap=0,buried=0;
+     for(let j=0;j<4;j++){
+       const x=o.x+(j===0?radius:j===1?-radius:0);
+       const y=o.y+(j===2?radius:j===3?-radius:0);
+       let level=l;
+       while(level.depth&&(Math.abs(x/level.step-level.ix-m.N/2)>m.N/2-1||
+                           Math.abs(y/level.step-level.iy-m.N/2)>m.N/2-1))level=m.levels[level.depth-1];
+       const offset=m.read(level,x,y,vec).sub(point).dot(norm);
+       gap=Math.max(gap,-offset);buried=Math.max(buried,offset);
+     }
+     if(gap+buried>.53*o.size*o.aspect)return false;
+     o.rise=-(gap+.105*o.size*o.aspect)/Math.max(.5,slope);
+   }
    o.valid=true;o.biome=s.biome;
    if(l.morph===1){
      (o.point??=V3()).copy(point);(o.normal??=V3()).copy(norm);
@@ -738,7 +807,7 @@ class SurveyScatter{
    const sorted=this.sorted;
    sorted.length=0;
    const low=visualTier()===0,high=visualTier()===2;
-   const radius=[5,7,8,10][renderTier.level];
+   const radius=[6,8,10,12][renderTier.level];
    this.prepareCells(dir,radius);
    const start=performance.now();
    for(const {i,j,key,grid} of this.cellQueue){
@@ -750,11 +819,13 @@ class SurveyScatter{
        c.age=Math.min(1,c.age+dt*3);
        if(!c.candidates.length)continue;
        c.distance=c.center.distanceTo(this.origin);
-       if(c.distance<52)for(const o of c.obstacles){
+       if(c.distance<52+grid.width*1.35)for(const o of c.obstacles){
+         const reach=24+o.size*o.p.spawn.collision;
+         if(Math.abs(o.x-m.x)>reach||Math.abs(o.y-m.y)>reach)continue;
          if(!this.anchor(o))continue;
          o.center??=V3();
          o.center.copy(this.up).multiplyScalar(f.R);
-         o.top=o.size+.12;o.radius=o.size*o.p.spawn.collision+.19;
+         o.top=o.size*(o.p.id<0?o.aspect:1)+.12;o.radius=o.size*o.p.spawn.collision+.19;
          this.solids.push(o);
        }
        if(!m.frustum.intersectsSphere(this.sphere.set(c.center,grid.width*1.35+38)))continue;
@@ -763,6 +834,7 @@ class SurveyScatter{
    sorted.sort((a,b)=>a.distance-b.distance);
    for(const p of this.pools)p.count=0;
    this.deadline=performance.now()+(low?1.1:2.5);
+   let newSites=[110,180,270,420][renderTier.level];
 
    const triangles=[61000,156000,334000,590000][renderTier.level]*scale;
    const budget=[triangles*.44,triangles,triangles*.66];
@@ -773,19 +845,24 @@ class SurveyScatter{
      const o=cell.candidates[index],p=o.p,stone=p.id<0;
      const band=cell.grid.index,lane=stone?2:p.layer?1:0;
      if(!stone&&!p.spawn.collision&&o.phase>pgTau*renderTier.cover)continue;
-     const range=Math.min(o.range*scale*renderTier.lod,cell.grid.width*(radius-1.3));
+     const range=Math.min(o.range*scale*renderTier.lod,cell.grid.width*(radius-.95));
      if(cell.distance>range+cell.grid.width*1.1)continue;
      const dx=o.x-m.x,dy=o.y-m.y,dz=agl-o.rise;
      const d=Math.sqrt(dx*dx+dy*dy+dz*dz);
-     const startBand=band===2?270:band===1?42:0;
+     // Keep all stone sizes approaching the observer. Fade the overlapping
+     // non-colliding vegetation streams in the outer belts only.
+     const startBand=stone?0:band===2?270:band===1?42:0;
      if(d>range||d<startBand*scale*.72)continue;
      const clearance=stone?1:sstep(.035,.095,d/o.size);
      const thin=stone||p.layer?1:1-sstep(.86,1.,o.chance+.70*sstep(3.,14.,d));
-     const mask=thin*clearance*(1-sstep(.72,1,d/range))*sstep(0,1,cell.age)*
-       (band?sstep(startBand*.72,startBand*1.1,d/scale):1);
+     const mask=thin*clearance*(1-sstep(.60,1,d/range))*sstep(0,1,cell.age)*
+       (startBand?sstep(startBand*.72,startBand*1.1,d/scale):1);
      if(mask<.001)continue;
      const fresh=o.last!==frame-1;
      if(fresh){o.fade=0;o.coverage=0}
+     // Spread first-time terrain queries over frames, without delaying
+     // collision checks, moving terrain or objects already in view.
+     if(fresh&&o.anchorOrigin===undefined&&d>24&&newSites--<=0)continue;
      if((!allowance[lane]&&!o.fade)||!this.anchor(o))continue;
      // Проверяем индивидуальные границы до списания бюджета видимости.
      if(d>Math.max(16,o.size*2)&&!m.frustum.intersectsSphere(this.sphere.set(this.point,o.size+p.card[0]*o.size/p.height+1)))continue;
@@ -793,11 +870,11 @@ class SurveyScatter{
      if(active)allowance[lane]--;
      o.fade=pgClamp(o.fade+(active?1:-1)*step*3.4);
      const coverage=Math.min(mask*sstep(0,1,o.fade),o.coverage+step*3.4);
-     if(coverage<.001){o.last=-1;continue}
+     if(coverage<.001){o.last=frame;o.coverage=coverage;continue}
      const root=this.point.sub(this.origin).addScaledVector(this.up,o.rise);
      this.q.setFromUnitVectors(FieldModels.Y,this.norm).multiply(this.spin.setFromAxisAngle(FieldModels.Y,o.angle));
      const unit=o.size/p.height,support=stone?1:this.support*(1-.15*this.uvStress);
-     this.vec.set(unit*support,unit*(stone?o.aspect:1),unit*o.aspect*support);
+     this.vec.set(unit*support,unit*(stone?o.aspect:1),unit*(stone?o.stretch:o.aspect)*support);
      this.matrix.compose(root,this.q,this.vec);
      const hue=o.hue+(stone?0:.32*(.5-f.sun));
      this.color.setRGB(o.tint*(1+hue),o.tint*(1-.3*hue),o.tint*(1-hue));
@@ -817,7 +894,7 @@ class SurveyScatter{
        }
        else attr.growth.setXYZW(k,o.phase,stone?-1:p.spawn.flex,0,1);
      };
-     const metric=d/(Math.max(.35,Math.sqrt(o.size))*renderTier.lod);
+     const metric=d/(Math.max(.35,Math.sqrt(o.size),stone?.62*o.size:0)*renderTier.lod);
      const last=p.triangles.length-1,limit=this.cards?3:last;
      let goal=metric<(o.goal===0?5.8:4.7)?0:metric<(o.goal<=1?14:11)?1:metric<(o.goal===3?24:29)?2:3;
      goal=Math.min(limit,goal);
