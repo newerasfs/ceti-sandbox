@@ -562,7 +562,7 @@ else if(b.name!='Earth'&&/Glacial|Hothouse/.test(c)){if(b.wp==null)b.wp=Math.ran
  }
  return u;
 }
-function add(b){nextAudit=0;if(B.includes(b))return b;B.push(b);if((b.star||b.m>1e-8)&&!GS.includes(b))GS.push(b);SR=B.filter(x=>x.star);b.grp=new T.Group();b.grp.add(b.mesh);S.add(b.grp);b.grp.position.copy(b.pos);if(!b.star)ensureU(b);
+function add(b){nextAudit=0;if(B.includes(b))return b;B.push(b);if((b.star||b.m>1e-8)&&!GS.includes(b))GS.push(b);if(b.star)SR.push(b);b.grp=new T.Group();b.grp.add(b.mesh);S.add(b.grp);b.grp.position.copy(b.pos);if(!b.star)ensureU(b);
 if(!b.star){if(b.ring&&!b.pgxRing)mkRing(b);if(b.deriveAir&&!b.hydrogen&&b.kind!=='airless'&&!b.fx&&!b.pg&&b.atm>0){
  b.atm=b.variant==='brine'?.055:AirColumn.inventory(b);b.deriveAir=false;
 }
@@ -571,10 +571,11 @@ const ps=new Float32Array(TL*3),o=p?p.pos:ZERO;for(let i=0;i<TL;i++)ps.set([b.po
 b.trackHead=0;
 g.setIndex(new T.BufferAttribute(orbitTrailIndex,1));g.setDrawRange(0,TL);
 b.ln=new T.Line(g,ringOrbitMaterial());b.ln.frustumCulled=false;b.ln.renderOrder=6;S.add(b.ln)}return b}
-function rm(b){if(b?.atlas)PlanetAtlas.dispose(b);nextAudit=0;if(!b)return;/*P:6C*/pgxForget(b);/*P:5C*/pgDetach(b);
+function rm(b,bulk=false){if(b?.atlas)PlanetAtlas.dispose(b);nextAudit=0;if(!b)return;/*P:6C*/pgxForget(b);/*P:5C*/pgDetach(b);
 if(b.star)b.mesh.traverse(m=>{
   if(m.geometry&&m.geometry!==SPH&&!m.isSprite)m.geometry.dispose();
   if(m.material)m.material.dispose();
 });
 if(b.plumes)for(const m of b.plumes.children)m.material.dispose();
-if(!b.star){b.mesh.material.dispose();b.cm.material.dispose();b.mc.material.dispose();b.am.material.dispose();b.gl.material.dispose();if(b.rmesh){b.rmesh.geometry.dispose();b.rmesh.material.dispose()}if(b.ln){b.ln.geometry.dispose();b.ln.material.dispose()}}S.remove(b.grp);if(b.ln)S.remove(b.ln);{const bi=B.indexOf(b);if(bi>=0)B.splice(bi,1)}SR=B.filter(x=>x.star);for(const o of B)if(o.par===b){o.par=null;if(o.rail)o.rail=null};if(sel===b)select(null);if(fol===b)fol=null}
+if(!b.star){b.mesh.material.dispose();b.cm.material.dispose();b.mc.material.dispose();b.am.material.dispose();b.gl.material.dispose();if(b.rmesh){b.rmesh.geometry.dispose();b.rmesh.material.dispose()}if(b.ln){b.ln.geometry.dispose();b.ln.material.dispose()}}S.remove(b.grp);if(b.ln)S.remove(b.ln);
+if(!bulk){const bi=B.indexOf(b);if(bi>=0)B.splice(bi,1);SR=B.filter(x=>x.star)}for(const o of B)if(o.par===b){o.par=null;if(o.rail)o.rail=null};if(sel===b)select(null);if(fol===b)fol=null}

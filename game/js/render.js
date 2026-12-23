@@ -184,7 +184,7 @@ function surfaceSamples(){
  const d=R.getPixelRatio(),level=renderTier.level;
  const budget=level===3?3400000:1800000;
  const ratio=vm==='surf'&&level>1?Math.max(d,Math.min(d*(level===3?1.46:1.18),Math.sqrt(budget/(innerWidth*innerHeight)))):d;
- if(Math.abs(CP._pixelRatio-ratio)>.001){CP.setPixelRatio(ratio);resizeBloom()}
+ if(Math.abs(CP._pixelRatio-ratio)>.001)sizeComposer(innerWidth,innerHeight,ratio);
 }
 function draw(){
  if(!Photo.exporting)surfaceSamples();
@@ -218,14 +218,43 @@ const hiddenSurface=vm==='surf'&&sel?.u?.capBlend?.value===1&&
  projection[8]=x;projection[9]=y;C.projectionMatrixInverse.copy(C.projectionMatrix).invert();
  if(hiddenSurface)hiddenSurface.visible=wasVisible;
  skyTransmission.value=transmission;C.position.copy(o);S.position.set(0,0,0);DPts.position.set(0,0,0);TLn.position.set(0,0,0);S.updateMatrixWorld(true);C.updateMatrixWorld()}}
-let frameRequest;
-function frame(){if(opening.suspended())return;frameRequest=requestAnimationFrame(frame);try{frm()}catch(e){console.error(e);dbg(e);try{if(!isFinite(cam.d)||cam.d<=0)cam.d=cam.dg=10;setCam();C.updateProjectionMatrix()}catch(_){}if(NV)endNova();for(const b of [...B])if(!isFinite(b.pos.x+b.pos.y+b.pos.z+b.vel.x+b.vel.y+b.vel.z))rm(b);try{draw()}catch(_){}}}
+// Shared deadline for cooperative work. Reserve time for presentation and
+// input. A late stage still gets a short slice so progress cannot starve.
+const frameWork={
+  end:Infinity,late:0,peak:0,stepMs:0,over:Object.create(null),
+  slice(stage,ms,floor){
+    const left=this.end-performance.now();
+    if(left<ms)this.over[stage]=(this.over[stage]||0)+1;
+    return Math.min(ms,Math.max(floor,left));
+  }
+};
+let frameRequest,contextLost=false,pageAway=false,androidPaused=false;
+function stopFrames(){
+  cancelAnimationFrame(frameRequest);frameRequest=null;
+}
+function resumeFrames(){
+  if(document.hidden||contextLost||pageAway||androidPaused||opening.suspended()||frameRequest!=null)return;
+  clk.getDelta();frameAA.reset();frameRequest=requestAnimationFrame(frame);
+}
+document.addEventListener('visibilitychange',()=>document.hidden?stopFrames():resumeFrames());
+addEventListener('ceti-pause',()=>{androidPaused=true;stopFrames()});
+addEventListener('ceti-resume',()=>{androidPaused=false;resumeFrames()});
+addEventListener('pagehide',()=>{pageAway=true;stopFrames()});
+addEventListener('pageshow',()=>{pageAway=false;resumeFrames()});
+cv.addEventListener('webglcontextlost',e=>{
+  e.preventDefault();contextLost=true;stopFrames();
+  // r128 replaces WebGLProperties on restore. Old texture disposal listeners
+  // must not delete handles belonging to the lost context after a chart fade.
+  R.properties.dispose();
+});
+cv.addEventListener('webglcontextrestored',()=>{contextLost=false;resumeFrames()});
+function frame(){frameRequest=null;if(document.hidden||contextLost||pageAway||androidPaused||opening.suspended())return;frameRequest=requestAnimationFrame(frame);try{frm()}catch(e){console.error(e);dbg(e);try{if(!isFinite(cam.d)||cam.d<=0)cam.d=cam.dg=10;setCam();C.updateProjectionMatrix()}catch(_){}if(NV)endNova();for(const b of [...B])if(!isFinite(b.pos.x+b.pos.y+b.pos.z+b.vel.x+b.vel.y+b.vel.z))rm(b);try{draw()}catch(_){}}}
 // Keep UI pixel density independent from the 3D drawing buffer. The
 // flight camera has its own controller, including terrain draw distance.
 const adjustOrbitResolution=(()=>{
  let seconds=0,frames=0,activeTier;
  return elapsed=>{
-   if(paused||!MOB||renderTier.level>1||opening.active||vm==='surf'||document.hidden||
+   if(paused||!MOB||$('render-tier').value!=='auto'||renderTier.level>1||opening.active||vm==='surf'||document.hidden||
       activeTier!==renderTier||elapsed>.35||elapsed<=0){
      activeTier=renderTier;seconds=frames=0;return;
    }
@@ -239,7 +268,16 @@ const adjustOrbitResolution=(()=>{
  };
 })();
 function frm(){
- if(opening.suspended())return;
+ if(opening.suspended()||contextLost)return;
+ const t=performance.now();
+ frameWork.end=t+(MOB?11:12);
+ try{runFrame()}finally{
+   const ms=performance.now()-t;
+   if(ms>1000/60)frameWork.late++;
+   frameWork.peak=Math.max(frameWork.peak,ms);frameWork.end=Infinity;
+ }
+}
+function runFrame(){
  pgxResetTimers();
  const elapsed=clk.getDelta(),rd=Math.min(elapsed,.05);
  pgStats.frame=elapsed*1000;adjustOrbitResolution(elapsed);
@@ -296,7 +334,9 @@ MatterBrush.step(dt);
 if(!opening.active)frameView();Photo.before();C.updateProjectionMatrix();Photo.prepare();
  SF.material.uniforms.pixelRatio.value=R.getPixelRatio();
  // Camera and body positions must be from the same accepted step.
- for(const b of B)if(!b.star)buildShadows(b);
+ // Map lines and markers do not consume planet shader uniforms. A live
+ // map thumbnail prepares its own receiver, retaining every potential caster.
+ if($('mp').hidden||exposureMode.value)for(const b of B)if(!b.star)buildShadows(b);
  const observerFlux=observerLight(paused?0:NV?Math.min(.25,dt/(3*NV.year)):rd);
  // Daylight and eclipses drive the same transmission for sky and distant bodies.
  skyTransmission.value=1;
@@ -1025,6 +1065,14 @@ try{
  CP.writeBuffer.depthBuffer=false;CP.writeBuffer.texture.type=T.UnsignedByteType;
  CP.addPass(new T.RenderPass(S,C));
  bloom=new T.UnrealBloomPass(new T.Vector2(innerWidth,innerHeight),.15,.29,.91,type);
+ // The composer normally resizes every pass to the full scene buffer.
+ // Bloom has its own tier scale, including during surface supersampling.
+ const setBloom=bloom.setSize.bind(bloom);
+ bloom.setSize=(w,h)=>{
+   const scale=R.getPixelRatio()*renderTier.bloom;
+   if(Photo.exporting)setBloom(w,h);
+   else setBloom(Math.round(innerWidth*scale),Math.round(innerHeight*scale));
+ };
  CP.addPass(bloom);CP.addPass(eyePass());
- CP.setPixelRatio(R.getPixelRatio());CP.setSize(innerWidth,innerHeight);resizeBloom();
+ sizeComposer(innerWidth,innerHeight,R.getPixelRatio());
 }catch(e){CP=null}

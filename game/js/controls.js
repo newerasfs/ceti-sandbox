@@ -217,7 +217,7 @@ const SurveyFlight=(()=>{
      }
    }
    if(map&&!f.gas){
-     const until=performance.now()+(MOB?7:12);
+     const until=performance.now()+frameWork.slice('landing',MOB?7:12,1.5);
      do{
        map.stream(sl,eye,.18,Math.max(.5,until-performance.now()));
        if(map.last&&map.last.step<=.31)break;
@@ -266,11 +266,24 @@ const SurveyFlight=(()=>{
    prevTime=speed*.033;setTimeRate(1/secondsPerYear);realTime=speed;
    zoom0=C.zoom;framing=C.view?.enabled?{...C.view}:null;
    acquire(b);mode=auto?1:0;
-   if(!f.gas)Promise.all([GroundMaterials.prepare(),FieldModels.prepare(f)]).catch(e=>console.error('Surface assets',e));
+   if(!f.gas){
+     GroundMaterials.prepare().catch(e=>console.error('Surface assets',e));
+     syncField();
+   }
    deactivate();P.clear();
    dest=find&&agl>.75*f.R?chooseSite():null;journey=0;
    $('ring-observer').open=false;syncHUD();indicators();
  }
+ function syncField(){
+   if(!host)return;
+   if(f.gas||!+$('field-density').value||SurveyField.cloudDeck(host)){
+     for(const m of [map,preload])if(m?.scatter){
+       m.scatter.dispose();m.scatter=null;m.u.shadeSize.value=0;
+     }
+     FieldModels.release();
+   }else FieldModels.prepare(f).catch(e=>console.error('Surface assets',e));
+ }
+ $('field-density').addEventListener('change',syncField);
  function bottom(){
    // Giants stop in their optical cloud deck. There is no invented ground.
    if(f.gas)return Math.min(.0017,.56*host.u.viewAir.value.x)*f.R;
@@ -302,6 +315,7 @@ const SurveyFlight=(()=>{
  }
  function adaptive(dt){
    if(document.hidden)return;
+   if($('render-tier').value!=='auto'){quality=1;slow=0;avg=.02;return}
    avg+=(dt-avg)*.04;
    slow+=dt;
    if(slow<3.2)return;
@@ -321,8 +335,9 @@ const SurveyFlight=(()=>{
    if(f.gas!==SurveyField.cloudDeck(b)||changedSea||f.epoch!==b.atlas.epoch||Math.abs(f.R-PGSC.radius(b)*1000)>.1||
      (f.air>.01)!==(b.atm>.01)||Math.abs(b.T-f.temp)>15){
      map?.dispose();preload?.dispose();map=preload=null;f=SurveyField.profile(b);
-     if(f.gas)FieldModels.release();
+     syncField();
    }
+   if(!+$('field-density').value&&(FieldModels.current||map?.scatter))syncField();
    if(!landing.hidden&&!prepareLanding())return;
    const fw=stick.y+(KY.w|0)-(KY.s|0),rt=stick.x+(KY.d|0)-(KY.a|0);
    const k=1-Math.exp(-dt*14),radius=f.R;
@@ -397,9 +412,9 @@ const SurveyFlight=(()=>{
      if(preload&&preload.tier!==renderTier){preload.dispose();preload=null}
      if(!preload&&(map.up.dot(sl)<.988||map.tier!==renderTier))preload=new SurveyMap(f,sl);
      const budget=MOB?1.7:3.2;
-     map.stream(sl,Math.max(eye,agl),dt,budget);
+     map.stream(sl,Math.max(eye,agl),dt,frameWork.slice('terrain',budget,.7));
      if(preload){
-       preload.root.visible=false;preload.stream(sl,Math.max(eye,agl),dt,budget*.62);
+       preload.root.visible=false;preload.stream(sl,Math.max(eye,agl),dt,frameWork.slice('preload',budget*.62,.4));
        if(preload.last&&preload.last.step<=Math.max(preload.spacing,agl*.049,map.last?.step||Infinity)&&preload.last.morph===1){
          map.dispose();map=preload;preload=null;
        }

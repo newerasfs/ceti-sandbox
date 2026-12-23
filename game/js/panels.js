@@ -60,7 +60,52 @@ function appearance(b){
 }
 // Один WebGL-буфер. Прокси разделяют геометрию, текстуры и материалы
 // основной сцены, но сохраняют собственные матрицы и порядок отрисовки.
-function renderMapGlobe(b){
+// Two outstanding bodies, at most two images each. The GL pixel pack
+// binding is external to Three's state cache, including on failure.
+const thumbQueue=[],thumbBuffers=[],thumbBytes=mapGlobeSize*mapGlobeSize*4;
+let idleThumb=null,nextIdleThumb=0;
+function globeImage(pixels){
+  const size=mapGlobeSize;
+  const image=document.createElement('canvas');image.width=image.height=size;
+  const ctx=image.getContext('2d'),data=ctx.createImageData(size,size);
+  // Прозрачные оболочки в WebGL имеют предварительно умноженный цвет.
+  for(let y=0;y<size;y++)for(let x=0;x<size;x++){
+   const k=((size-1-y)*size+x)*4,j=(y*size+x)*4,a=pixels[k+3];
+   if(!a)continue;
+   for(let c=0;c<3;c++)data.data[j+c]=pixels[k+c]*255/a;
+   data.data[j+3]=a;
+  }
+  ctx.putImageData(data,0,0);return image;
+}
+function discardThumbs(){
+ thumbQueue.length=thumbBuffers.length=0;idleThumb=null;
+}
+cv.addEventListener('webglcontextlost',discardThumbs);
+function pollThumbs(){
+ const job=thumbQueue[0];
+ if(!job)return;
+ const gl=R.getContext(),status=gl.clientWaitSync(job.fence,0,0);
+ if(status===gl.TIMEOUT_EXPIRED)return;
+ thumbQueue.shift();gl.deleteSync(job.fence);
+ const old=gl.getParameter(gl.PIXEL_PACK_BUFFER_BINDING);
+ try{
+  const {b,cache}=job;
+  if(status===gl.WAIT_FAILED||!B.includes(b)||cache.key!==appearance(b))return;
+  const pixels=mapGlobeRenderer.pixels;
+  gl.bindBuffer(gl.PIXEL_PACK_BUFFER,job.buffer);
+  gl.getBufferSubData(gl.PIXEL_PACK_BUFFER,0,pixels);
+  cache.image=globeImage(pixels);
+  if(job.count===2){
+   gl.getBufferSubData(gl.PIXEL_PACK_BUFFER,thumbBytes,pixels);
+   cache.card=globeImage(pixels);
+  }else cache.card=cache.image;
+  cache.stamp=performance.now();mapGlobeCache.set(b,cache);
+ }finally{
+  gl.bindBuffer(gl.PIXEL_PACK_BUFFER,old);thumbBuffers.push(job.buffer);
+ }
+}
+function renderMapGlobe(b,async=R.capabilities.isWebGL2){
+ if(async&&(thumbQueue.length>=2||thumbQueue.some(job=>job.b===b)))return;
  const size=mapGlobeSize;
  if(!mapGlobeRenderer){
   const scene=new T.Scene(),camera=new T.PerspectiveCamera(36,1,.01,100);
@@ -73,12 +118,19 @@ function renderMapGlobe(b){
   mapGlobeRenderer={scene,camera,target,pixels,clearColor,pool};
  }
  const {scene,camera,target,pixels,clearColor,pool}=mapGlobeRenderer;
+ const gl=R.getContext(),pack=gl.PIXEL_PACK_BUFFER;
+ const recycled=async&&thumbBuffers.pop();
+ const buffer=async?(recycled||gl.createBuffer()):null;
+ if(async&&!buffer)return;
+ let count=0,submitted=false;
  const previous=R.getRenderTarget(),alpha=R.getClearAlpha(),ring=b.pgxRing;
  const oldFade=b.u?.pgFade.value.clone(),oldPx=b.pgPx,oldCut=b.u?.surveyCut?.value.w;
  if(oldCut)b.u.surveyCut.value.w=0;
  const starK=b.star&&!b.dk?b.mesh.material.uniforms.k.value:0;
  const originalGeometry=b.mesh.geometry;
- const ringShown=ring&&ring.mesh.visible;
+ const ringShown=ring?.mesh.visible,rearShown=ring?.rear.visible;
+ const center=b.u?.ringCenter.value.clone(),pc=b.am?.material.uniforms.pc.value.clone();
+ const clouds=b.cm?.material.visible,air=b.am?.material.visible;
  const visible=[],direction=V3(),restore=[];
  R.getClearColor(clearColor);
  function include(source,geometry=source.geometry){
@@ -103,17 +155,17 @@ function renderMapGlobe(b){
    if(pgxUpdateRingShadow(ring,q)){include(ring.rear);include(ring.mesh)}
   }
   R.render(scene,camera);
-  R.readRenderTargetPixels(target,0,0,size,size,pixels);
-  const image=document.createElement('canvas');image.width=image.height=size;
-  const ctx=image.getContext('2d'),data=ctx.createImageData(size,size);
-  // Прозрачные оболочки в WebGL имеют предварительно умноженный цвет.
-  for(let y=0;y<size;y++)for(let x=0;x<size;x++){
-   const k=((size-1-y)*size+x)*4,j=(y*size+x)*4,a=pixels[k+3];
-   if(!a)continue;
-   for(let c=0;c<3;c++)data.data[j+c]=pixels[k+c]*255/a;
-   data.data[j+3]=a;
+  if(buffer){
+   const old=gl.getParameter(gl.PIXEL_PACK_BUFFER_BINDING);
+   try{
+    gl.bindBuffer(pack,buffer);
+    if(!count&&!recycled)gl.bufferData(pack,thumbBytes*2,gl.STREAM_READ);
+    gl.readPixels(0,0,size,size,gl.RGBA,gl.UNSIGNED_BYTE,count++*thumbBytes);
+   }finally{gl.bindBuffer(pack,old)}
+   return null;
   }
-  ctx.putImageData(data,0,0);return image;
+  R.readRenderTargetPixels(target,0,0,size,size,pixels);
+  return globeImage(pixels);
  }
  try{
   R.setClearColor(0,0);R.setRenderTarget(target);
@@ -122,6 +174,7 @@ function renderMapGlobe(b){
   if(sel===b&&vm!=='surf'&&!flight&&!ringFocus&&fol===b)
    direction.subVectors(C.position,b.pos).normalize();
   if(!b.star){
+   if(!$('mp').hidden||!async)buildShadows(b);
    b.pgPx=size*.45;b.previewPass=true;try{planetView(b)}finally{b.previewPass=false}
    b.u.ringCenter.value.set(0,0,0);b.am.material.uniforms.pc.value.set(0,0,0);
    b.u.pgFade.value.set(1,1);
@@ -142,15 +195,22 @@ function renderMapGlobe(b){
   }
   const image=capture(b.vr*(b.dk?6.5:1.075));
   const card=ring?capture(b.vr*Math.max(1.25,ring.outer*(1+ring.e)*1.04)):image;
-  mapGlobeCache.set(b,{image,card,key:appearance(b),direction,pose:bq(b).clone(),stamp:performance.now()});
+  const cache={image,card,key:appearance(b),direction,pose:bq(b).clone(),stamp:performance.now()};
+  if(buffer){
+   const fence=gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE,0);
+   if(fence){thumbQueue.push({b,cache,buffer,count,fence});submitted=true;gl.flush()}
+  }else mapGlobeCache.set(b,cache);
  }finally{
+  if(buffer&&!submitted)gl.deleteBuffer(buffer);
   if(b.star&&!b.dk)b.mesh.material.uniforms.k.value=starK;
   if(oldFade){
    if(oldCut)b.u.surveyCut.value.w=oldCut;
    b.u.pgFade.value.copy(oldFade);b.pgPx=oldPx;b.mesh.geometry=originalGeometry;
-   if(ring)ring.mesh.visible=ring.rear.visible=ringShown;
+   b.u.ringCenter.value.copy(center);b.am.material.uniforms.pc.value.copy(pc);
+   if(ring){ring.mesh.visible=ringShown;ring.rear.visible=rearShown}
   }
   for(const m of restore)m.visible=false;
+  if(oldFade){b.cm.material.visible=clouds;b.am.material.visible=air}
   for(const p of pool){p.material=null;p.geometry=smallShell;p.onBeforeRender=T.Object3D.prototype.onBeforeRender;p.visible=false}
   R.setRenderTarget(previous);R.setClearColor(clearColor,alpha);
  }
@@ -175,15 +235,28 @@ function paintThumb(canvas,b){
 }
 const previewDirection=V3();
 function ensureThumb(b){
- if(!thumbBudget)return;
+ if(!thumbBudget||thumbQueue.some(job=>job.b===b))return;
  const cache=mapGlobeCache.get(b);
- if(cache){
+ if(cache&&cache.key===appearance(b)){
   if(b!==sel||flight||vm==='surf'||!fol||ringFocus||performance.now()-cache.stamp<350)return;
   const sameView=previewDirection.subVectors(C.position,b.pos).normalize().dot(cache.direction)>.997;
   if(sameView&&(paused||performance.now()-cache.stamp<900||Math.abs(cache.pose.dot(bq(b)))>.985))return;
  }
+ if(b!==sel&&b!==mapPreview&&frameWork.end<=performance.now()&&fc%6)return;
  thumbBudget--;
- renderMapGlobe(b);
+ if(R.capabilities.isWebGL2){renderMapGlobe(b);return}
+ // WebGL1 only. Schedule a single visible request outside the frame.
+ if(idleThumb||performance.now()<nextIdleThumb)return;
+ const request=idleThumb={b};
+ const paint=()=>{
+   if(idleThumb!==request)return;
+   idleThumb=null;
+   if(document.hidden||contextLost||opening.suspended()||flight||P.size||!B.includes(b))return;
+   if(!drawer.classList.contains('open')&&$('mp').hidden&&(b!==sel||$('info-chip').hidden))return;
+   nextIdleThumb=performance.now()+400;
+   renderMapGlobe(b,false);
+ };
+ if(window.requestIdleCallback)requestIdleCallback(paint,{timeout:1000});else setTimeout(paint,80);
 }
 function nodeFor(b){
  return {b,name:bodyName(b),parent:null,children:[],tile:null,line:null,
@@ -208,8 +281,8 @@ function audit(){
  for(const n of catalogue.values())if(!live.has(n.b))cleanNode(n);
  for(const b of B){
   if(!catalogue.has(b))catalogue.set(b,nodeFor(b));
-  const n=catalogue.get(b),cache=mapGlobeCache.get(b);
-  if(cache&&cache.key!==appearance(b))mapGlobeCache.delete(b);
+  const n=catalogue.get(b);
+
   n.children.length=0;n.parent=null;n.name=bodyName(b);
  }
  roots.length=ordered.length=priority.length=0;
@@ -358,20 +431,15 @@ function syncFocus(force){
 function updateBrowser(){
  const now=performance.now(),open=drawer.classList.contains('open');
  if(now>nextAudit||catalogue.size!==B.length){audit();nextAudit=now+450}
- thumbBudget=1;
+ pollThumbs();thumbBudget=1;
+ if(open||!$('mp').hidden){
+   const focus=$('mp').hidden?sel:mapPreview;
+   if(focus&&B.includes(focus))ensureThumb(focus);
+ }
  if(sel&&!$('info-chip').hidden&&$('mp').hidden){
   ensureThumb(sel);paintThumb($('info-chip').firstElementChild,sel);
  }
- if(!open){
-  // Заранее готовим первый экран ленты по одному снимку за свободный кадр.
-  if(thumbBudget&&$('mp').hidden&&!flight&&!P.size&&fc%4===0){
-   for(let i=0;i<Math.min(10,roots.length);i++){
-    const b=roots[i].b;
-    if(!mapGlobeCache.has(b)){ensureThumb(b);break}
-   }
-  }
-  return;
- }
+ if(!open)return;
  syncFocus(false);
  for(const rail of [primary,secondary]){
   if(rail===secondary&&!branch)continue;
@@ -570,25 +638,36 @@ function orbitPath(n){
  const reach=n.apo*s;
  if(reach<1||x+reach<0||y+reach<0||x-reach>m.w||y-reach>m.h)return;
  const line=lineFor(n),g=line.geometry;
- segments=g.attributes.position.array;used=0;
- // r = p / (1 + e cos ν). Ограничиваем открытые ветви за границей поля.
- const far=Math.max(n.r.length()*2,n.peri*2,(Math.hypot(x,y)+m.w+m.h)*1e5/s);
- const end=n.e<1?Math.PI:Math.acos(pgClamp((n.p/far-1)/n.e,-1+1e-15,1));
- const step=end/2,half=Math.cos(step/2);
- for(let j=-2;j<2;j++){
-  const a=j*step,c=a+step,b=a+step*.5;
-  const ca=Math.cos(a),cb=Math.cos(b),cc=Math.cos(c),sa=Math.sin(a),sb=Math.sin(b),sc=Math.sin(c);
-  const wa=1+n.e*ca,wb=half+n.e*cb,wc=1+n.e*cc;
-  arcSegment(x*wa+n.p*(ux*ca+vx*sa),y*wa+n.p*(uy*ca+vy*sa),wa,
-    x*wb+n.p*(ux*cb+vx*sb),y*wb+n.p*(uy*cb+vy*sb),wb,
-    x*wc+n.p*(ux*cc+vx*sc),y*wc+n.p*(uy*cc+vy*sc),wc,0);
+ // Reuse only exactly equal projected arcs. The clipping rectangle and
+ // escape asymptote are part of the key. Labels and picking stay live.
+ const key=n.pathKey??=new Float64Array(11);
+ const length=n.e<1?0:n.r.length();
+ if(key[0]!==x||key[1]!==y||key[2]!==ux||key[3]!==uy||key[4]!==vx||key[5]!==vy||
+    key[6]!==m.w||key[7]!==m.h||key[8]!==n.p||key[9]!==n.e||key[10]!==length||
+    n.pathScale!==s||n.pathPeri!==n.peri){
+   key.set([x,y,ux,uy,vx,vy,m.w,m.h,n.p,n.e,length]);n.pathScale=s;n.pathPeri=n.peri;
+   segments=g.attributes.position.array;used=0;
+   // r = p / (1 + e cos ν). Ограничиваем открытые ветви за границей поля.
+   const far=Math.max(n.r.length()*2,n.peri*2,(Math.hypot(x,y)+m.w+m.h)*1e5/s);
+   const end=n.e<1?Math.PI:Math.acos(pgClamp((n.p/far-1)/n.e,-1+1e-15,1));
+   const step=end/2,half=Math.cos(step/2);
+   for(let j=-2;j<2;j++){
+    const a=j*step,c=a+step,b=a+step*.5;
+    const ca=Math.cos(a),cb=Math.cos(b),cc=Math.cos(c),sa=Math.sin(a),sb=Math.sin(b),sc=Math.sin(c);
+    const wa=1+n.e*ca,wb=half+n.e*cb,wc=1+n.e*cc;
+    arcSegment(x*wa+n.p*(ux*ca+vx*sa),y*wa+n.p*(uy*ca+vy*sa),wa,
+      x*wb+n.p*(ux*cb+vx*sb),y*wb+n.p*(uy*cb+vy*sb),wb,
+      x*wc+n.p*(ux*cc+vx*sc),y*wc+n.p*(uy*cc+vy*sc),wc,0);
+   }
+   n.pathCount=used;
+   if(!used)return;
+   if(segments!==g.attributes.position.array){
+    g.dispose();g.setAttribute('position',new T.BufferAttribute(segments,3).setUsage(T.DynamicDrawUsage));
+   }
+   g.setDrawRange(0,used/3);
+   const attr=g.attributes.position;attr.updateRange.offset=0;attr.updateRange.count=used;attr.needsUpdate=true;
  }
- if(!used)return;
- if(segments!==g.attributes.position.array){
-  g.dispose();g.setAttribute('position',new T.BufferAttribute(segments,3).setUsage(T.DynamicDrawUsage));
- }
- g.setDrawRange(0,used/3);
- const attr=g.attributes.position;attr.updateRange.offset=0;attr.updateRange.count=used;attr.needsUpdate=true;
+ if(!n.pathCount)return;
  line.material.color.setHex(focus?0x9ed6e5:orbitColors[n.color]);
  line.material.opacity=n.alpha*(focus?.99:n.depth?.48:.62);line.renderOrder=focus?2:1;line.visible=true;
 }

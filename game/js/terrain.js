@@ -210,6 +210,15 @@ const GroundMaterials=(()=>{
  let job,readyAt=Infinity;
  function prepare(){
    if(job)return job;
+   // The bundled Basis transcoder requires a Worker. Without it retain
+   // the local relief shader and avoid a rejected transcoder job.
+   if(typeof Worker==='undefined'){
+     job=new T.TextureLoader().loadAsync(DETAIL_MAP).then(tile=>{
+       tile.wrapS=tile.wrapT=T.RepeatWrapping;tile.needsUpdate=true;
+       scans.normalTile.value=imageFilters.apply(tile);
+     });
+     return job;
+   }
    const loader=new T.BasisTextureLoader().setTranscoderPath('lib/basis/').setWorkerLimit(1).detectSupport(R);
    job=Promise.all([
      new T.TextureLoader().loadAsync(DETAIL_MAP),
@@ -730,6 +739,8 @@ class SurveyMap {
    this.east=Geodesy.frame(...Geodesy.angles(dir)).east;
    this.north=V3().crossVectors(dir,this.east);
    this.root=new T.Group();this.levels=[];
+   this.spare=null;this.staging=new T.BufferGeometry();
+   this.staging.setIndex(new T.BufferAttribute(new Uint16Array(this.N*this.N*6),1));
    this.u=GroundMaterials.uniforms(f);
    this.material=GroundMaterials.ground(this.u);
    this.work=null;this.elapsed=0;this.point=V3();this.aux=V3();this.detail={};
@@ -783,8 +794,13 @@ class SurveyMap {
  *build(depth,step,ix,iy){
    const N=this.N,f=this.f,attr=this.detail,dir=this.point,tmp=this.aux;
    const parent=this.levels[depth-1],prev=this.levels[depth];
-   const count=(N+1)**2,raw=new Float32Array(3*count),delta=new Float32Array(3*count);
-   const fields=new Float32Array(4*count),habitat=new Float32Array(2*count);
+   const count=(N+1)**2;
+   const {raw,delta,fields,habitat,normals}=this.spare||{
+     raw:new Float32Array(3*count),delta:new Float32Array(3*count),
+     fields:new Float32Array(4*count),habitat:new Float32Array(2*count),normals:new Float32Array(3*count)
+   };
+   this.spare=null;
+   if(!parent)delta.fill(0);
    const origin=this.chart((ix+N/2)*step,(iy+N/2)*step,V3());
    origin.multiplyScalar(f.R+SurveyField.sample(f,origin));
    for(let j=0;j<=N;j++){
@@ -833,32 +849,18 @@ class SurveyMap {
      }
      if(j%3===2)yield;
    }
-   const geo=prev?prev.mesh.geometry:new T.BufferGeometry();
-   const mesh=prev?prev.mesh:new T.Mesh(geo,this.material);
-   if(!prev){
-     geo.setIndex(new T.BufferAttribute(new Uint16Array(N*N*6),1));
-     for(const [name,size,data] of [['position',3,raw],['biome',4,fields],['habitat',2,habitat],['parentDelta',3,delta]])
-       geo.setAttribute(name,new T.BufferAttribute(data,size).setUsage(T.DynamicDrawUsage));
-     this.root.add(mesh);mesh.scale.setScalar(1/f.R);
-     mesh.onBeforeRender=()=>{
-       const l=mesh.userData.chunk;
-       this.u.offsetM.value.copy(l.tex);this.u.offsetKM.value.copy(l.macro);
-       this.u.refine.value=l.morph;
-       this.material.uniformsNeedUpdate=true;
-     };
-   }else{
-     for(const [name,data] of [['position',raw],['biome',fields],['habitat',habitat],['parentDelta',delta]]){
-       const v=geo.attributes[name];v.array=data;v.needsUpdate=true;
-     }
-   }
-   mesh.position.copy(origin).multiplyScalar(1/f.R);
-   const tex=V3(origin.x%128,origin.y%128,origin.z%128);
-   const macro=V3(origin.x%262144,origin.y%262144,origin.z%262144);
-   const l={origin,tex,macro,raw,delta,fields,habitat,mesh,depth,step,ix,iy,morph:prev?prev.morph:depth?0:1};
-   mesh.userData.chunk=l;this.levels[depth]=l;
-   this.indices(l,null);geo.computeVertexNormals();geo.computeBoundingSphere();
+   // Finish on private arrays. A yield here must leave the live mesh,
+   // parent hole and collision surface in the previous generation.
+   const stage=this.staging;
+   stage.setAttribute('position',new T.BufferAttribute(raw,3));
+   stage.setAttribute('normal',new T.BufferAttribute(normals,3));
+   this.indices({mesh:{geometry:stage},depth,ix,iy},null);
+   yield;
+   stage.computeVertexNormals();
+   yield;
+   stage.computeBoundingSphere();
    if(parent){
-     const n=geo.attributes.normal,pn=parent.mesh.geometry.attributes.normal;
+     const n=stage.attributes.normal,pn=parent.mesh.geometry.attributes.normal;
      for(let j=0;j<=N;j++)for(let i=0;i<=N;i++){
        const edge=1-sstep(0,3,Math.min(i,j,N-i,N-j));
        if(!edge)continue;
@@ -868,9 +870,35 @@ class SurveyMap {
        dir.fromBufferAttribute(n,k).lerp(tmp,edge).normalize();
        n.setXYZ(k,dir.x,dir.y,dir.z);
      }
-     this.indices(parent,l);
    }
-   if(this.levels[depth+1])this.indices(l,this.levels[depth+1]);
+   yield;
+   const geo=prev?prev.mesh.geometry:new T.BufferGeometry();
+   const mesh=prev?prev.mesh:new T.Mesh(geo,this.material);
+   if(!prev){
+     geo.setIndex(new T.BufferAttribute(new Uint16Array(N*N*6),1));
+     for(const [name,size,data] of [['position',3,raw],['normal',3,normals],['biome',4,fields],['habitat',2,habitat],['parentDelta',3,delta]])
+       geo.setAttribute(name,new T.BufferAttribute(data,size).setUsage(T.DynamicDrawUsage));
+     this.root.add(mesh);mesh.scale.setScalar(1/f.R);
+     mesh.onBeforeRender=()=>{
+       const l=mesh.userData.chunk;
+       this.u.offsetM.value.copy(l.tex);this.u.offsetKM.value.copy(l.macro);
+       this.u.refine.value=l.morph;
+       this.material.uniformsNeedUpdate=true;
+     };
+   }else{
+     for(const [name,data] of [['position',raw],['normal',normals],['biome',fields],['habitat',habitat],['parentDelta',delta]]){
+       const v=geo.attributes[name];v.array=data;v.needsUpdate=true;
+     }
+   }
+   mesh.position.copy(origin).multiplyScalar(1/f.R);
+   const tex=V3(origin.x%128,origin.y%128,origin.z%128);
+   const macro=V3(origin.x%262144,origin.y%262144,origin.z%262144);
+   const l={origin,tex,macro,raw,delta,fields,habitat,normals,mesh,depth,step,ix,iy,morph:prev?prev.morph:depth?0:1};
+   mesh.userData.chunk=l;this.levels[depth]=l;
+   (geo.boundingSphere??=new T.Sphere()).copy(stage.boundingSphere);
+   this.indices(l,this.levels[depth+1]);
+   if(parent)this.indices(parent,l);
+   if(prev)this.spare={raw:prev.raw,delta:prev.delta,fields:prev.fields,habitat:prev.habitat,normals:prev.normals};
  }
  pop(){
    const l=this.levels.pop();
@@ -946,7 +974,10 @@ class SurveyMap {
      u.localDisk.value[i].copy(u.diskLight.value[i]).applyMatrix3(u.worldToBody.value);
    const star=mainStar();u.solar.value=star?visibleStar(star,C.position,b):.12;
    u.shadeSize.value=0;
-   if(!SurveyField.cloudDeck(b)&&agl<1850&&this.last?.step<128){
+   if(!+$('field-density').value||SurveyField.cloudDeck(b)){
+     this.scatter?.dispose();this.scatter=null;return;
+   }
+   if(agl<1850&&this.last?.step<128){
      // Re-evaluate the habitat after a temperature or inventory edit.
      const s=this.scatter;
      const changed=s&&!f.gas&&s.life!==!!b.u.chartEco.value.x&&s.life!==FieldModels.viable(SurveyField.profile(b));
@@ -960,7 +991,7 @@ class SurveyMap {
  }
  dispose(){
    this.f.b.u.surveyCut.value.w=0;
-   this.scatter?.dispose();this.work=null;
+   this.scatter?.dispose();this.work=this.spare=null;this.staging.dispose();
    this.f.b.mesh.remove(this.root);
    while(this.levels.length)this.pop();
    this.material.dispose();

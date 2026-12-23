@@ -20,8 +20,10 @@
   if(!copies.size||now-last<40)return;
   last=now;
   const sources=layers.map(c=>[c,c.getBoundingClientRect()]);
-  for(const [el,{ctx,pane}] of copies){
-   const b=pane.view.getBoundingClientRect(),canvas=ctx.canvas;
+  const targets=[];
+  for(const {ctx,pane} of copies.values())targets.push([ctx,pane,pane.view.getBoundingClientRect()]);
+  for(const [ctx,pane,b] of targets){
+   const canvas=ctx.canvas;
    if(!b.width||!b.height||!pane.lens)continue;
    const pad=pane.pad||0,w=Math.round(b.width+2*pad),h=Math.round(b.height+2*pad);
    if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
@@ -32,7 +34,7 @@
    }
    const filter=pane.lens.url+' saturate(1.25)';
    if(canvas.style.filter!==filter)canvas.style.filter=filter;
-   canvas.style.inset=-pad+'px';
+   if(canvas.style.inset!==-pad+'px')canvas.style.inset=-pad+'px';
   }
  }
  function paintMenu(){

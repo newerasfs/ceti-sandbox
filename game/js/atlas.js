@@ -430,6 +430,7 @@ const PlanetAtlas=(()=>{
      martian:!!b.martian,ocean:b.ocean?{shape:b.ocean.shape}:null,u};
    return f;
  }
+ const idleWorkers=[];
  function bake(b,target){
    const a=b.atlas;
    if(a.dead||a.target===target&&a.pending)return;
@@ -451,21 +452,25 @@ const PlanetAtlas=(()=>{
    const workers=[];
    let done,closed=false,grid,next,complete,stage=0;
    a.progress=0;
-   function stopWorkers(){
-     for(const worker of workers)worker.terminate();
+   function stopWorkers(reuse=false){
+     for(const worker of workers){
+       worker.onmessage=worker.onerror=worker.onmessageerror=null;
+       if(reuse&&idleWorkers.length<(MOB?2:4))idleWorkers.push(worker);
+       else worker.terminate();
+     }
      workers.length=0;grid=null;
    }
    a.pending=new Promise(resolve=>{done=resolve});
-   function finish(){
+   function finish(reuse=false){
      if(closed)return;
-     closed=true;stopWorkers();a.pending=null;a.cancelBake=null;done();
+     closed=true;stopWorkers(reuse);a.pending=null;a.cancelBake=null;done();
    }
    a.cancelBake=finish;
    function accept(grid){
      if(closed||a.dead)return;
      if(grid.w===512)a.preview=grid;
      if(grid.w>a.grid.w)publish(b,grid);
-     if(grid.w===target)finish();
+     if(grid.w===target)finish(true);
    }
    let fallback=false;
    async function local(){
@@ -507,7 +512,7 @@ const PlanetAtlas=(()=>{
    try{
      const threads=Math.max(1,Math.min(MOB?2:4,(navigator.hardwareConcurrency||2)-1));
      for(let i=0;i<threads;i++){
-       const worker=new Worker('js/terrain-worker.js');
+       const worker=idleWorkers.pop()||new Worker('js/terrain-worker.js');
        workers.push(worker);
        worker.onerror=e=>{e.preventDefault();console.warn('Резервный расчёт рельефа',e.message);local()};
        worker.onmessageerror=local;

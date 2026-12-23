@@ -60,7 +60,21 @@ function rollNebula(random=Math.random){
  skyStyle.value=1+Math.floor(random()*3);
 }
 function view(d){cam.th=.7;cam.ph=1.15;cam.t.set(0,0,0);cam.d=cam.dg=d;fol=null}
-function clear(){Pilot.refocus();MatterBrush.clear();endNova();simClock.reset();particleVersion++;skyStyle.value=skyInside.value=skySeed.value=0;/*P:6H*/pgxStopWorker();pgx.slowLeft=0;pgxSpace.body.fill(null);pgxSpace.giants.length=0;for(const b of [...B])rm(b);ENC.length=GS.length=FRG.used=0;nd=0;nde=0;TX.fill(-1);pgxTraceCenter.fill(null);CL.clear();$('info').hidden=true}
+function clear(){
+  Pilot.refocus();MatterBrush.clear();endNova();simClock.reset();particleVersion++;
+  skyStyle.value=skyInside.value=skySeed.value=0;
+  pgxStopWorker();pgx.slowLeft=0;pgxSpace.body.fill(null);pgxSpace.giants.length=0;
+  // No packet survives a complete world switch. Drop references once,
+  // before releasing individual render resources and cancelling grid jobs.
+  if(vm==='surf')exitSurf();
+  for(const f of packetPools){
+    f.source.fill(null,0,f.count);f.owner.fill(null,0,f.count);
+  }
+  ENC.length=GS.length=FRG.used=0;nd=nde=0;TX.fill(-1);pgxTraceCenter.fill(null);CL.clear();
+  const retired=B.splice(0);SR=[];
+  for(const b of retired)rm(b,true);
+  $('info').hidden=true;
+}
 // The Solar System retains catalog elements. Synthetic systems use the flux floor as well.
 function habitableDistance(star){
  if(star.dk)return AU_SCENE*Math.sqrt(star.L)*(star.stable?1:1.12);

@@ -6515,6 +6515,7 @@ CetiSandbox/
   tests/appearance.cjs
   tests/biospheres.py
   tests/browser.cjs
+  tests/brush-sweep.cjs
   tests/captures/Earth-ground-day.png
   tests/captures/Mars-ground-day.png
   tests/captures/Polar-ground-day.png
@@ -6528,7 +6529,9 @@ CetiSandbox/
   tests/check-maps.py
   tests/check.cjs
   tests/destruction-results.json
+  tests/export.cjs
   tests/field.cjs
+  tests/focus.cjs
   tests/frame-times.txt
   tests/giants.cjs
   tests/habitats.cjs
@@ -6537,12 +6540,21 @@ CetiSandbox/
   tests/impact-results.json
   tests/impacts.cjs
   tests/launch-outcomes.cjs
+  tests/lifecycle.cjs
+  tests/limits.cjs
+  tests/offline.cjs
+  tests/perf-summary.py
   tests/perf6.cjs
+  tests/physics-perf.cjs
   tests/planets.cjs
+  tests/probe.cjs
   tests/relativity.cjs
+  tests/resilience.cjs
   tests/sky.cjs
   tests/streams.cjs
   tests/surface.cjs
+  tests/thumbnails.cjs
+  tests/worker-failure.cjs
   tools/aerial.py
   tools/aerial.txt
   tools/aerialmeta.txt

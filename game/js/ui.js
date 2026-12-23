@@ -562,11 +562,11 @@ opening.connect({
  warm(){frm()},
  resume(delay){
   if(flight)flight.start+=delay;
-  clk.getDelta();
+  stopFrames();clk.getDelta();
   frame();
  },
  pause(){
-  cancelAnimationFrame(frameRequest);
+  stopFrames();
   toggleDrawer(false);
   Pilot.reset();
  }

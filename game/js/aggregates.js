@@ -267,11 +267,73 @@ function ringStress(r){
     }
   }
 }
+// Stackless tree over a single snapshot. Never retain body references or
+// bounds across a drift, transfer, velocity edit or change of topology.
+const packetTree={nodes:[],order:[],count:0,tests:0,buildMs:0,epoch:0};
+function packetNode(lo,hi,sort){
+  const tree=packetTree,index=tree.count++,order=tree.order;
+  const q=tree.nodes[index]??={};
+  let x=Infinity,y=Infinity,z=Infinity,X=-Infinity,Y=-Infinity,Z=-Infinity,m=0,v=0;
+  for(let i=lo;i<hi;i++){
+    const b=B[order[i]],p=b.pos;
+    x=Math.min(x,p.x);y=Math.min(y,p.y);z=Math.min(z,p.z);
+    X=Math.max(X,p.x);Y=Math.max(Y,p.y);Z=Math.max(Z,p.z);
+    v=Math.max(v,b.vel.lengthSq());m=Math.max(m,b.m);
+  }
+  q.x=x;q.y=y;q.z=z;q.X=X;q.Y=Y;q.Z=Z;q.mu=G*m;q.v=v;q.lo=lo;q.hi=hi;
+  if(hi-lo>4){
+    if(sort){
+      const axis=X-x>=Y-y&&X-x>=Z-z?'x':Y-y>=Z-z?'y':'z';
+      const sorted=order.slice(lo,hi).sort((a,b)=>B[a].pos[axis]-B[b].pos[axis]||a-b);
+      for(let i=lo;i<hi;i++)order[i]=sorted[i-lo];
+    }
+    const mid=(lo+hi)>>1;
+    packetNode(lo,mid,sort);packetNode(mid,hi,sort);
+  }
+  q.end=tree.count;
+}
+function packetBound(p,v,limit,clump){
+  const tree=packetTree,factor=clump?.08:.09,v2=v.lengthSq();
+  // The slot permutation is only a locality hint. Always refit all
+  // bounds on the first eligible query, even when reusing the order.
+  if(!tree.count){
+    const t=performance.now(),sort=!(tree.epoch++%32)||tree.order.length!==B.length;
+    if(sort){
+      tree.order.length=B.length;
+      for(let i=0;i<B.length;i++)tree.order[i]=i;
+    }
+    packetNode(0,B.length,sort);tree.buildMs=performance.now()-t;
+  }
+  for(let i=0;i<tree.count;){
+    const q=tree.nodes[i++];
+    // Largest axial gap <= distance, ignoring radius can only shorten it.
+    // |v-u|² <= 2(|v|²+|u|²). Inflate both time thresholds. At numerical
+    // extremes fall through to the original Float64 operations.
+    const d=Math.max(q.x-p.x,p.x-q.X,q.y-p.y,p.y-q.Y,q.z-p.z,p.z-q.Z);
+    if(d>1e-90&&d<1e90&&limit>1e-90&&limit<1e90){
+      const l2=limit*limit*1.000000000001;
+      if(d*d*d>l2/(factor*factor)*q.mu&&d*d>l2/(.22*.22)*(2*(v2+q.v)+1e-32)){
+        i=q.end;continue;
+      }
+    }
+    if(i!==q.end)continue;
+    tree.tests+=q.hi-q.lo;
+    for(let k=q.lo;k<q.hi;k++){
+      const b=B[tree.order[k]],r=Math.max(b.vr,p.distanceTo(b.pos));
+      limit=Math.min(limit,factor*Math.sqrt((clump?r**3:r*r*r)/(G*b.m)),.22*r/Math.max(1e-16,v.distanceTo(b.vel)));
+    }
+  }
+  return limit;
+}
 function packetTimeLimit(){
+  const tree=packetTree,indexed=B.length>=24&&(nd+FRG.used+CL.size)>=96;
+  tree.count=tree.tests=tree.buildMs=0;
+
   let limit=Infinity;
   if(CL.size)for(const c of CL.values()){
     const m=Math.max(1e-32,c.m);
     limit=Math.min(limit,.18*Math.sqrt(c.r**3/(G*m)));
+    if(indexed){limit=packetBound(c.p,c.v,limit,true);continue}
     for(let i=0;i<B.length;i++){
       const b=B[i],d=Math.max(b.vr,c.p.distanceTo(b.pos));
       limit=Math.min(limit,.08*Math.sqrt(d**3/(G*b.m)),.22*d/Math.max(1e-16,c.v.distanceTo(b.vel)));
@@ -282,6 +344,7 @@ function packetTimeLimit(){
     for(let i=0;i<f.count;i++){
       if(f.state[i]!==CELL.ACTIVE||f.belt[i])continue;
       const k=i*3,p=sleepP.fromArray(f.p,k),v=sleepV.fromArray(f.v,k);
+      if(indexed){limit=packetBound(p,v,limit,false);continue}
       for(let j=0;j<B.length;j++){
         const b=B[j],d=Math.max(b.vr,p.distanceTo(b.pos)),speed=v.distanceTo(b.vel);
         limit=Math.min(limit,.09*Math.sqrt(d*d*d/(G*b.m)),.22*d/Math.max(1e-16,speed));

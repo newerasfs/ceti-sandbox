@@ -120,7 +120,7 @@ run(async page=>{
        const files=SOLAR_MAPS[['Jupiter','Saturn','Uranus','Neptune'][b.belts.source]];
        const full=(await fetch(files.color,{method:'HEAD'})).ok;
        ensure(tex.image.src.endsWith(full?files.color:files.preview),'wrong giant texture');
-       const width=full?(b.belts.source>=2?2048:4096):512;
+       const width=full?files.nativeWidth:512;
        ensure(tex.image.width===width&&tex.image.height===width/2,'map resolution');
        ensure(tex.anisotropy>=1&&tex.flipY===false,'map sampling');
        ensure(b.u.vortex.value.every(v=>Math.abs(Math.hypot(v.x,v.y,v.z)-1)<1e-6&&v.w),'vortices');

@@ -20,7 +20,11 @@ import android.widget.FrameLayout;
 import android.widget.Toast;
 
 import java.io.ByteArrayInputStream;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
 import java.io.IOException;
+import java.nio.ByteBuffer;
 import java.io.OutputStream;
 import java.nio.charset.StandardCharsets;
 import java.util.Collections;
@@ -29,10 +33,10 @@ public final class GameActivity extends Activity {
     private static final String HOST = "appassets.androidplatform.net";
     private static final String START = "https://" + HOST + "/game/index.html";
     private static final int EXPORT_PNG = 1;
-    private static final int MAX_ENCODED_PNG = 44 * 1024 * 1024;
+    private static final int MAX_PNG = 33 * 1024 * 1024;
 
     private WebView web;
-    private String pendingPng;
+    private final PhotoExport photos = new PhotoExport();
 
     @Override public void onCreate(Bundle saved) {
         super.onCreate(saved);
@@ -44,7 +48,7 @@ public final class GameActivity extends Activity {
         settings.setAllowFileAccess(false);
         settings.setAllowContentAccess(false);
         settings.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
-        web.addJavascriptInterface(new PhotoExport(), "CetiAndroid");
+        web.addJavascriptInterface(photos, "CetiAndroid");
         web.setWebChromeClient(new WebChromeClient());
         web.setWebViewClient(new WebViewClient() {
             @Override public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
@@ -127,42 +131,137 @@ public final class GameActivity extends Activity {
         }
     }
 
+    // WebView dispatches @JavascriptInterface calls on its private bridge
+    // thread. Each call acknowledges at most 48 KiB of decoded data.
     public final class PhotoExport {
-        @JavascriptInterface public void savePng(String name, String data) {
-            if (data == null || data.length() > MAX_ENCODED_PNG ||
-                name == null || !name.matches("Ceti-[0-9]+x[0-9]+\\.png")) return;
-            runOnUiThread(() -> {
-                if (pendingPng != null) return;
-                pendingPng = data;
-                Intent intent = new Intent(Intent.ACTION_CREATE_DOCUMENT)
-                    .addCategory(Intent.CATEGORY_OPENABLE)
-                    .setType("image/png")
-                    .putExtra(Intent.EXTRA_TITLE, name);
+        private File file;
+        private FileOutputStream stream;
+        private String title;
+        private int id, remaining;
+        private boolean picking, copying, closed;
+
+        @JavascriptInterface public synchronized int beginPng(String name, int bytes) {
+            if (closed || file != null || bytes < 24 || bytes > MAX_PNG ||
+                name == null || !name.matches("Ceti-[1-9][0-9]{0,3}x[1-9][0-9]{0,3}\\.png")) return 0;
+            try {
+                file = File.createTempFile("ceti-", ".png", getCacheDir());
+                stream = new FileOutputStream(file);
+                title = name;
+                remaining = bytes;
+                return ++id;
+            } catch (IOException error) {
+                release();
+                return 0;
+            }
+        }
+
+        @JavascriptInterface public synchronized boolean appendPng(int token, String part) {
+            if (closed || token != id || stream == null) return false;
+            try {
+                if (part == null || part.length() > 65536) throw new IOException("PNG chunk");
+                byte[] data = Base64.decode(part, Base64.NO_WRAP);
+                if (data.length == 0 || data.length > remaining) throw new IOException("PNG length");
+                if (stream.getChannel().position() == 0) validateHeader(data);
+                stream.write(data);
+                remaining -= data.length;
+                return true;
+            } catch (IllegalArgumentException | IOException error) {
+                release();
+                return false;
+            }
+        }
+
+        private void validateHeader(byte[] data) throws IOException {
+            if (data.length < 24) throw new IOException("Short PNG");
+            ByteBuffer header = ByteBuffer.wrap(data);
+            if (header.getLong() != 0x89504e470d0a1a0aL || header.getInt() != 13 ||
+                header.getInt() != 0x49484452) throw new IOException("PNG header");
+            int width = header.getInt(), height = header.getInt(), edge = Math.max(width, height);
+            if (width <= 0 || height <= 0 || (edge != 1920 && edge != 2560 && edge != 3840) ||
+                !title.equals("Ceti-" + width + "x" + height + ".png")) throw new IOException("PNG dimensions");
+        }
+
+        @JavascriptInterface public synchronized void cancelPng(int token) {
+            if (token == id && stream != null) release();
+        }
+
+        @JavascriptInterface public synchronized boolean finishPng(int token) {
+            if (closed || token != id || stream == null || remaining != 0) return false;
+            try {
+                stream.close();
+                stream = null;
+            } catch (IOException error) {
+                release();
+                return false;
+            }
+            picking = true;
+            runOnUiThread(() -> pick(token));
+            return true;
+        }
+
+        private synchronized void pick(int token) {
+            if (closed || token != id || !picking) return;
+            Intent intent = new Intent(Intent.ACTION_CREATE_DOCUMENT)
+                .addCategory(Intent.CATEGORY_OPENABLE)
+                .setType("image/png")
+                .putExtra(Intent.EXTRA_TITLE, title);
+            try {
+                startActivityForResult(intent, EXPORT_PNG);
+            } catch (ActivityNotFoundException | SecurityException error) {
+                showMessage("Не удалось открыть окно сохранения");
+                result(null);
+            }
+        }
+
+        synchronized void result(Uri destination) {
+            if (closed || !picking) return;
+            picking = false;
+            copying = true;
+            final int token = id;
+            final File source = file;
+            new Thread(() -> {
                 try {
-                    startActivityForResult(intent, EXPORT_PNG);
-                } catch (ActivityNotFoundException error) {
-                    pendingPng = null;
-                    showMessage("Не удалось открыть окно сохранения");
+                    if (destination != null) {
+                        try (FileInputStream input = new FileInputStream(source);
+                             OutputStream output = getContentResolver().openOutputStream(destination)) {
+                            if (output == null) throw new IOException("Missing output stream");
+                            byte[] buffer = new byte[49152];
+                            int n;
+                            while ((n = input.read(buffer)) != -1) output.write(buffer, 0, n);
+                        }
+                    }
+                } catch (IOException | RuntimeException error) {
+                    runOnUiThread(() -> { if (!isDestroyed()) showMessage("Не удалось сохранить снимок"); });
+                } finally {
+                    synchronized (PhotoExport.this) { release(); }
+                    runOnUiThread(() -> {
+                        if (!isDestroyed()) web.evaluateJavascript(
+                            "window.cetiPngFinished && window.cetiPngFinished(" + token + ")", null);
+                    });
                 }
-            });
+            }, "ceti-save-png").start();
+        }
+
+        private void release() {
+            if (stream != null) try { stream.close(); } catch (IOException ignored) {}
+            if (file != null) file.delete();
+            stream = null;
+            file = null;
+            picking = copying = false;
+        }
+
+        synchronized void shutdown() {
+            closed = true;
+            if (!copying && file != null) new Thread(() -> {
+                synchronized (PhotoExport.this) { release(); }
+            }, "ceti-cancel-png").start();
         }
     }
 
     @Override protected void onActivityResult(int requestCode, int resultCode, Intent result) {
         super.onActivityResult(requestCode, resultCode, result);
-        if (requestCode != EXPORT_PNG) return;
-        String png = pendingPng;
-        pendingPng = null;
-        if (resultCode != RESULT_OK || result == null || result.getData() == null || png == null) return;
-        Uri destination = result.getData();
-        new Thread(() -> {
-            try (OutputStream output = getContentResolver().openOutputStream(destination)) {
-                if (output == null) throw new IOException("Missing output stream");
-                output.write(Base64.decode(png, Base64.NO_WRAP));
-            } catch (IllegalArgumentException | IOException error) {
-                runOnUiThread(() -> showMessage("Не удалось сохранить снимок"));
-            }
-        }, "ceti-save-png").start();
+        if (requestCode == EXPORT_PNG)
+            photos.result(resultCode == RESULT_OK && result != null ? result.getData() : null);
     }
 
     private void showMessage(String message) {
@@ -175,6 +274,7 @@ public final class GameActivity extends Activity {
     }
 
     @Override protected void onPause() {
+        web.evaluateJavascript("window.dispatchEvent(new Event('ceti-pause'))", null);
         web.onPause();
         super.onPause();
     }
@@ -182,9 +282,11 @@ public final class GameActivity extends Activity {
     @Override protected void onResume() {
         super.onResume();
         web.onResume();
+        web.evaluateJavascript("window.dispatchEvent(new Event('ceti-resume'))", null);
     }
 
     @Override protected void onDestroy() {
+        photos.shutdown();
         web.removeJavascriptInterface("CetiAndroid");
         web.destroy();
         super.onDestroy();

@@ -189,13 +189,14 @@ function pgUpload(g,deadline){
 function pgJobs(){
   // Stop early after an expensive quantum. This cannot pre-empt a GC or a GL call.
   const start=performance.now(),reserve=Math.min(PGK.budget*.55,PGK.reserve+pgStats.guard);
-  const deadline=start+PGK.budget-reserve;
+  const budget=frameWork.slice('grid',PGK.budget-reserve,.55);
+  const deadline=start+budget;
   if(!pgWorker&&PGK.worker)pgStartWorker();
   const n=B.length;
   // Give draw data first use of the budget. Always leave time for simulation.
-  if(sel&&sel.pg)pgUpload(sel.pg,start+PGK.budget*.28);
-  for(let i=0;i<n&&performance.now()<start+PGK.budget*.4;i++){
-    const b=B[i];if(b.pg&&b!==sel)pgUpload(b.pg,start+PGK.budget*.4);
+  if(sel&&sel.pg)pgUpload(sel.pg,start+Math.min(budget*.45,PGK.budget*.28));
+  for(let i=0;i<n&&performance.now()<start+Math.min(budget*.65,PGK.budget*.4);i++){
+    const b=B[i];if(b.pg&&b!==sel)pgUpload(b.pg,start+Math.min(budget*.65,PGK.budget*.4));
   }
   let misses=0;
   while(n&&performance.now()<deadline&&misses<n+3){

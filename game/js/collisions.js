@@ -238,6 +238,20 @@ function press(e,h,d,n){
   if(e.feed&&e.age>1.05+.85*(1-e.cos))accrete(e,h,d);
 }
 function coll(h){
+  // Conservative receiver bounds independent of sweep contacts. For a
+  // gridded planet pgxRoche uses density and softness <= 1, for stars
+  // and simple shells rocheD uses the mass ratio. Refit after a contact.
+  let bounds=B.length>=16,largest=0,dense=0;
+  if(bounds){
+    for(const b of B){
+      largest=Math.max(largest,b.m);
+      if(!b.star&&b.rE>0)dense=Math.max(dense,b.vr*Math.cbrt(pgx.rho(b)));
+      else if(!b.star&&b.pg){bounds=false;break}
+    }
+    for(const b of B)if(!b.star){
+      b.tidalReach=2.45*Math.max(b.vr*Math.cbrt(largest/b.m),b.pg?dense/Math.cbrt(pgx.rho(b)):0);
+    }
+  }
   for(let k=ENC.length-1;k>=0;k--){
     const e=ENC[k];e.away+=h;
     if(e.away>1.4*e.t0)ENC.splice(k,1);
@@ -246,9 +260,19 @@ function coll(h){
   for(let i=0;i<B.length;i++)for(let j=i+1;j<B.length;j++){
     const a=B[i],b=B[j];
     if(a.rail?.host===b||b.rail?.host===a||a.rail&&b.rail&&a.rail.host===b.rail.host)continue;
-    const d=n.copy(b.pos).sub(a.pos).length(),R=a.vr*(a.tp===b?a.tk||1:1)+b.vr*(b.tp===a?b.tk||1:1);
+    const R=a.vr*(a.tp===b?a.tk||1:1)+b.vr*(b.tp===a?b.tk||1:1);
     // Sweep the actual drift segment, including high warp and small projectiles.
     delta.subVectors(b.flight?.drift||ZERO,a.flight?.drift||ZERO);
+    n.copy(b.pos).sub(a.pos);
+    if(bounds){
+      const tide=Math.max(a.star?0:a.tidalReach,b.star?0:b.tidalReach);
+      // The segment cannot reach R if even one component remains outside.
+      // Independently require that the final separation excludes all tides.
+      if(Math.abs(n.x)>Math.max(tide,R+Math.abs(delta.x))*1.000000000001||
+         Math.abs(n.y)>Math.max(tide,R+Math.abs(delta.y))*1.000000000001||
+         Math.abs(n.z)>Math.max(tide,R+Math.abs(delta.z))*1.000000000001)continue;
+    }
+    const d=n.length();
     old.copy(n).sub(delta);
     const A=delta.lengthSq(),D=old.dot(delta),F=old.lengthSq()-R*R,disc=D*D-A*F,
       t=F<=0?0:A>0&&D<0&&disc>=0?F/(-D+Math.sqrt(disc)):2;
@@ -263,6 +287,7 @@ function coll(h){
     if(n.lengthSq()<1e-24)n.set(1,0,0);n.normalize();
     if(!e)e=encOpen(a,b,n);
     const count=B.length;
+    bounds=false; // press can transfer mass and resize both bodies
     press(e,h,d,n);
     if(count!==B.length)return;
   }

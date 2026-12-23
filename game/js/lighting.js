@@ -311,7 +311,7 @@ float uncovered(vec3 point){
  return clamp(1.-loss,0.,1.);
 }
 `;
-const sunRay=V3(),shadowRay=V3(),candidatePool=[];
+const sunRay=V3(),shadowRay=V3(),candidatePool=[],shadowOrder=[];
 function buildShadows(b){
  const u=b.u,inv=1/b.vr,reach=b.vr*Math.max(1.6,b.tk||1,b.pgxRing?b.pgxRing.outer*(1+b.pgxRing.e):0);
  let count=0,total=0;
@@ -337,7 +337,11 @@ function buildShadows(b){
  u.shadowCount.value=Math.min(count,shadowSlots);
  if(!count)return;
  // Keep the most significant projections if many bodies align at once.
- const list=count>shadowSlots?candidatePool.slice(0,count):candidatePool;
+ const list=count>shadowSlots?shadowOrder:candidatePool;
+ if(list===shadowOrder){
+   list.length=count;
+   for(let i=0;i<count;i++)list[i]=candidatePool[i];
+ }
  if(count>shadowSlots){list.sort((a,b)=>b.priority-a.priority);list.length=shadowSlots}
  let slot=0;
  for(const star of SR){

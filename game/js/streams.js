@@ -100,7 +100,26 @@ function orbitRate(b,p,v){
   if(a*(1-e)<1.02*R||a*(1+e)>5*R||e>.63)return 0;
   return L.length()/(d*d);
 }
+// Contiguous ranges retain the original first-matching host, even for
+// intersecting supports. Refit after the final kick and ring recoil.
+const hostNodes=[];
+function refitHosts(){
+  const n=B.length;
+  for(let j=0;j<n;j+=8){
+    const q=hostNodes[j>>3]??={};
+    q.x=q.y=q.z=Infinity;q.X=q.Y=q.Z=-Infinity;
+    for(let k=j;k<Math.min(n,j+8);k++){
+      const b=B[k];if(b.star||b.pgxBreak)continue;
+      const p=b.pos,r=b.vr>1e150?Infinity:Math.max(1e-150,5.00000000001*b.vr);
+      q.x=Math.min(q.x,p.x-r);q.X=Math.max(q.X,p.x+r);
+      q.y=Math.min(q.y,p.y-r);q.Y=Math.max(q.Y,p.y+r);
+      q.z=Math.min(q.z,p.z-r);q.Z=Math.max(q.Z,p.z+r);
+    }
+  }
+}
 function sampleOrbits(h){
+  const indexed=B.length>=24&&nd+FRG.used>=96;
+  let fitted=false;
   orbitalSamples.clear();
   if(!B.length)return;
   for(const f of packetPools)for(let i=0;i<f.count;i++){
@@ -112,7 +131,12 @@ function sampleOrbits(h){
       if(b.pgxRing&&!b.pgxBreak&&orbitRate(b,p,v)>0)continue;
       f.owner[i]=null;f.bin[i]=-1;f.orbit[i]=f.arc[i]=0;
     }
+    if(indexed&&!fitted){refitHosts();fitted=true}
     for(let j=0;j<B.length;j++){
+      if(indexed&&!(j&7)){
+        const q=hostNodes[j>>3];
+        if(p.x<q.x||p.x>q.X||p.y<q.y||p.y>q.Y||p.z<q.z||p.z>q.Z){j+=7;continue}
+      }
       b=B[j];if(b.star||b.pgxBreak||p.distanceToSquared(b.pos)>25*b.vr*b.vr)continue;
       w=orbitRate(b,p,v);if(w>0)break;
     }

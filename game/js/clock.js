@@ -45,13 +45,14 @@ function fastSystem(h){
   if(ENC.length||CL.size||NV||!B.length)return false;
   for(let i=0;i<FRG.used;i++)if(FRG.state[i]!==CELL.RING)return false;
   const root=B[0];
+  for(let i=0;i<B.length;i++)orbitCache(B[i]).index=i;
   let shortest=Infinity;
   for(let i=0;i<B.length;i++){
     const b=B[i],q=orbitCache(b);
     if(b.pgxAim||b.pgxBreak||b.shell?.active||b.pgxRing?.strip>0)return false;
     if(!i||b.rail)continue;
     const host=b.par;
-    if(!host||B.indexOf(host)<0||B.indexOf(host)>=i||b.star)return false;
+    if(!host||B[host.flight?.index]!==host||host.flight.index>=i||b.star)return false;
     const p=q.p.subVectors(b.pos,host.pos),v=q.v.subVectors(b.vel,host.vel);
     const d=p.length(),mu=G*(host.m+b.m),a=mu/(2*mu/d-v.lengthSq());
     if(!(a>0))return false;
@@ -135,13 +136,20 @@ function pairTime(a,b){
   }
   return lim;
 }
-function pgxFrameLimit(){
+// This scratchpad is valid only between limit selection and planning in
+// the same synchronous iteration. Larger systems recompute instead of growing it.
+const planningTimes=new Float64Array(256*255/2);
+function pgxFrameLimit(cache=false){
   let lim=Infinity;
   for(let i=0;i<B.length;i++){
     const b=B[i];orbitCache(b);
     if(b.rail)continue;
     if(b.pgxAim&&(!B.includes(b.pgxAim)||b.pos.distanceTo(b.pgxAim)>6*(b.vr+b.pgxAim.vr)))b.pgxAim=null;
-    for(let j=0;j<i;j++)if(!B[j].rail)lim=Math.min(lim,pairTime(B[j],b));
+    for(let j=0;j<i;j++)if(!B[j].rail){
+      const dt=pairTime(B[j],b);
+      if(cache&&B.length<=256)planningTimes[i*(i-1)/2+j]=dt;
+      lim=Math.min(lim,dt);
+    }
     if(b.shell?.active)lim=Math.min(lim,.09*b.shell.tau);
     if(b.pgxRing&&b.pgxRing.awake)lim=Math.min(lim,.08*b.vr/pgx.escape(b));
   }
@@ -152,25 +160,48 @@ function pgxFrameLimit(){
 // Reversible block kicks. Far pairs enter once on either side of a block,
 // close pairs on either side of every drift. Replan before any topology change.
 let farPairs=new Int32Array(4096),nearPairs=new Int32Array(4096),farN=0,nearN=0;
-function planBlock(span){
+const kickSnapshot=[];
+let streamedSpan=0;
+function planBlock(span,cached=false){
   const n=B.length;
-  if(n*n>farPairs.length){farPairs=new Int32Array(2*n*n);nearPairs=new Int32Array(2*n*n)}
   farN=nearN=0;
+  if(n>256){
+    // Reclassify from frozen inputs on each pass. Do not retain O(n²)
+    // indices or reclassify using velocities changed by an earlier kick.
+    streamedSpan=span;
+    for(let i=0;i<n;i++){
+      const b=B[i],q=kickSnapshot[i]??={pos:V3(),vel:V3()};
+      q.pos.copy(b.pos);q.vel.copy(b.vel);q.m=b.m;q.vr=b.vr;q.rail=!!b.rail;
+    }
+    kickSnapshot.length=n;
+    nearN=-1;if(span>0)farN=-1;
+    return;
+  }
+  if(n*n>farPairs.length){farPairs=new Int32Array(n*n);nearPairs=new Int32Array(n*n)}
   for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){
     const a=B[i],b=B[j];if(a.rail||b.rail)continue;
-    if(span>0&&pairTime(a,b)>span*1.5){farPairs[farN++]=i;farPairs[farN++]=j}
+    if(span>0&&(cached?planningTimes[j*(j-1)/2+i]:pairTime(a,b))>span*1.5){farPairs[farN++]=i;farPairs[farN++]=j}
     else{nearPairs[nearN++]=i;nearPairs[nearN++]=j}
   }
 }
+function kickOne(a,b,h){
+  const p=a.pos,q=b.pos,x=q.x-p.x,y=q.y-p.y,z=q.z-p.z;
+  // Linear restoring force inside overlapping spheres, exact inverse square outside.
+  const d2=Math.max(x*x+y*y+z*z,(a.vr+b.vr)**2),f=h*G/(d2*Math.sqrt(d2));
+  const u=f*movingMass(b),w=f*movingMass(a);
+  a.vel.x+=x*u;a.vel.y+=y*u;a.vel.z+=z*u;
+  b.vel.x-=x*w;b.vel.y-=y*w;b.vel.z-=z*w;
+}
 function kickPairs(pairs,n,h){
-  for(let k=0;k<n;k+=2){
-    const a=B[pairs[k]],b=B[pairs[k+1]],p=a.pos,q=b.pos,x=q.x-p.x,y=q.y-p.y,z=q.z-p.z;
-    // Linear restoring force inside overlapping spheres, exact inverse square outside.
-    const d2=Math.max(x*x+y*y+z*z,(a.vr+b.vr)**2),f=h*G/(d2*Math.sqrt(d2));
-    const u=f*movingMass(b),w=f*movingMass(a);
-    a.vel.x+=x*u;a.vel.y+=y*u;a.vel.z+=z*u;
-    b.vel.x-=x*w;b.vel.y-=y*w;b.vel.z-=z*w;
+  if(n<0){
+    const far=pairs===farPairs;
+    for(let i=0;i<kickSnapshot.length;i++)for(let j=i+1;j<kickSnapshot.length;j++){
+      const a=kickSnapshot[i],b=kickSnapshot[j];if(a.rail||b.rail)continue;
+      if(far===(streamedSpan>0&&pairTime(a,b)>streamedSpan*1.5))kickOne(B[i],B[j],h);
+    }
+    return;
   }
+  for(let k=0;k<n;k+=2)kickOne(B[pairs[k]],B[pairs[k+1]],h);
 }
 function step(h,planned=false){
   if(!planned)planBlock(0);
@@ -204,7 +235,8 @@ function advanceSimulation(wall,rate,budget=WARP.budget){
     }else{
       clock.mode='KDK';
       while(elapsed<requested){
-        const left=requested-elapsed,limit=pgxFrameLimit();
+        const blockStart=performance.now();
+        const left=requested-elapsed,limit=pgxFrameLimit(true);
         const lim=NV?Math.min(limit,.125*NV.year):limit;
         const count=Math.max(1,Math.ceil(left/lim)),h=left/count;
         let size=Math.min(count,WARP.blocks);
@@ -212,6 +244,12 @@ function advanceSimulation(wall,rate,budget=WARP.budget){
         // Star accretion, disruption and moon formation can retire indices.
         if(NV||B.length<3||CL.size||budget===0)size=1;
         if(nd||FRG.used||ENC.length||clock.pressure)size=Math.min(size,2);
+        // Decide before either far kick. Never truncate a committed block.
+        const cost=frameWork.stepMs;
+        if(size>1&&cost>0&&Number.isFinite(budget)){
+          const leftMs=Math.min(frameWork.end,start+budget)-performance.now();
+          size=Math.min(size,Math.max(1,Math.floor(leftMs/cost)));
+        }
         if(size>1){
           for(let k=0;k<ENC.length;k++){
             const e=ENC[k];
@@ -229,7 +267,7 @@ function advanceSimulation(wall,rate,budget=WARP.budget){
           }
         }
         const span=size*h;
-        planBlock(size>1?span:0);
+        planBlock(size>1?span:0,true);
         kickPairs(farPairs,farN,span*.5);
         for(let j=0;j<size;j++){
           step(h,true);
@@ -243,7 +281,9 @@ function advanceSimulation(wall,rate,budget=WARP.budget){
           clock.steps++;
         }
         elapsed=size===count?requested:elapsed+span;
-        if(performance.now()-start>=budget)break;
+        const end=performance.now(),sample=(end-blockStart)/size;
+        frameWork.stepMs=cost?cost*.8+sample*.2:sample;
+        if(end-start>=budget||end>=frameWork.end)break;
       }
     }
     pgxRings(elapsed,true);pgx.slowLeft=Math.max(0,pgx.slowLeft-elapsed);

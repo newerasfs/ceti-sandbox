@@ -11,36 +11,9 @@ work="${CETI_BUILD_DIR:-$project/android/out}"
 : "${CETI_SIGNING_PASS:?Укажите путь к файлу с паролем ключа}"
 
 mkdir -p "$work/assets/game" "$work/classes" "$work/dex"
-python3 - "$game" "$work/assets/game" <<'PY'
-from pathlib import Path
-import shutil
-import sys
-source, game = map(Path, sys.argv[1:])
-for name in ("assets", "css", "data", "js", "lib"):
-    dst = game / name
-    if dst.exists():
-        shutil.rmtree(dst)
-    shutil.copytree(source / name, dst)
-for name in ("index.html", "interface.html", "maps.html", "manifest.json", "MAPS.md"):
-    shutil.copy2(source / name, game / name)
-start = game / "js/start.js"
-text = start.read_text()
-needle = "if('serviceWorker' in navigator&&isSecureContext)"
-assert text.count(needle) == 1
-start.write_text(text.replace(needle, "if(!window.CetiAndroid&&'serviceWorker' in navigator&&isSecureContext)"))
-photo = game / "js/photo.js"
-text = photo.read_text()
-needle = "       const a=document.createElement('a');a.href=URL.createObjectURL(blob);"
-assert text.count(needle) == 1
-photo.write_text(text.replace(needle, """       if(window.CetiAndroid){
-         const reader=new FileReader();
-         reader.onload=()=>CetiAndroid.savePng('Ceti-'+w+'x'+h+'.png',String(reader.result).split(',',2)[1]);
-         reader.onerror=()=>say('Не удалось подготовить снимок');
-         reader.readAsDataURL(blob);
-         return;
-       }
-"""+needle))
-PY
+stage=()
+if [[ "${CETI_FULL_ASSETS:-0}" == 1 ]]; then stage+=(--full); fi
+python3 "$project/android/stage.py" "$game" "$work/assets/game" "${stage[@]}"
 
 "$tools/aapt2" compile --dir "$project/android/res" -o "$work/resources.zip"
 "$tools/aapt2" link -I "$platform" --manifest "$project/android/AndroidManifest.xml" \

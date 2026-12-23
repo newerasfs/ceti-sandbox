@@ -105,30 +105,77 @@ const Photo=(()=>{
  for(const slider of controls.querySelectorAll('input[type=range]')){
    slider.oninput=()=>slider.nextElementSibling.value=slider.value.replace('.',',');slider.oninput();
  }
+ let pending=null;
+ function complete(token){
+   if(pending===token){pending=null;option('save').disabled=false}
+ }
+ window.cetiPngFinished=id=>{
+   if(pending?.id===id)complete(pending);
+ };
+ function encodePart(blob){
+   return new Promise((resolve,reject)=>{
+     const reader=new FileReader();
+     reader.onload=()=>resolve(reader.result.split(',',2)[1]);
+     reader.onerror=reader.onabort=()=>reject(Error('PNG encoding'));
+     reader.readAsDataURL(blob);
+   });
+ }
+ async function save(token,blob,name){
+   if(pending!==token)return;
+   try{
+     if(!blob||blob.type!=='image/png')throw Error('PNG encoding');
+     const bridge=window.CetiAndroid;
+     if(bridge){
+       token.id=bridge.beginPng(name,blob.size);
+       if(!token.id)throw Error('PNG size or name');
+       const chunk=48*1024;
+       for(let i=0;i<blob.size;i+=chunk){
+         const data=await encodePart(blob.slice(i,i+chunk));
+         if(pending!==token||!bridge.appendPng(token.id,data))throw Error('PNG transfer');
+         option('save').textContent=Math.min(100,Math.floor((i+chunk)*100/blob.size))+'%';
+       }
+       if(!bridge.finishPng(token.id))throw Error('PNG picker');
+       return; // Hold the token until the picker and background copy settle.
+     }
+     const a=document.createElement('a');a.href=URL.createObjectURL(blob);
+     a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+   }catch(error){
+     if(token.id)window.CetiAndroid?.cancelPng(token.id);
+     console.warn(error);say('Не удалось сохранить снимок');
+   }finally{
+     if(token.label)option('save').textContent=token.label;
+   }
+   complete(token);
+ }
  function capture(){
-   if(!saved||exporting)return;
-   const max=Math.min(+option('resolution').value,R.capabilities.maxTextureSize);
+   if(!saved||pending||contextLost)return;
+   const max=+option('resolution').value;
    const w=Math.round(max*Math.min(1,C.aspect)),h=Math.round(max*Math.min(1,1/C.aspect));
+   const gl=R.getContext(),viewport=gl.getParameter(gl.MAX_VIEWPORT_DIMS);
+   const limit=Math.min(gl.getParameter(gl.MAX_RENDERBUFFER_SIZE),R.capabilities.maxTextureSize);
+   if(!w||!h||w>viewport[0]||h>viewport[1]||max>limit){
+     say('Разрешение снимка не поддерживается устройством');return;
+   }
    const ratio=R.getPixelRatio(),cpRatio=CP?CP._pixelRatio:1;
-   const size=R.getSize(new T.Vector2()),oldUH=UH.value;
-   const style=cv.style.cssText;
-   exporting=true;
+   const size=R.getSize(new T.Vector2()),oldUH=UH.value,oldRatio=SF.material.uniforms.pixelRatio.value;
+   const style=cv.style.cssText,previous=R.getRenderTarget(),projection=C.projectionMatrix.clone();
+   const token=pending={label:option('save').textContent};
+   option('save').disabled=true;exporting=true;
    try{
      R.setPixelRatio(1);R.setSize(w,h,false);UH.value=h;
-     if(CP){CP.setPixelRatio(1);CP.setSize(w,h);bloom.setSize(w,h)}
+     if(gl.drawingBufferWidth!==w||gl.drawingBufferHeight!==h)throw Error('PNG dimensions');
+     sizeComposer(w,h,1);
      SF.material.uniforms.pixelRatio.value=h/innerHeight;
      frameAA.reset();prepare();draw();
-     cv.toBlob(blob=>{
-       if(!blob){say('Не удалось сохранить снимок');return}
-       const a=document.createElement('a');a.href=URL.createObjectURL(blob);
-       a.download='Ceti-'+w+'x'+h+'.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000);
-     },'image/png');
-   }catch(error){console.warn(error);say('Недостаточно памяти для снимка. Уменьшите разрешение.')}
-   finally{
-     exporting=false;UH.value=oldUH;R.setPixelRatio(ratio);R.setSize(size.x,size.y,false);cv.style.cssText=style;
-     SF.material.uniforms.pixelRatio.value=ratio;
-     if(CP){CP.setPixelRatio(cpRatio);CP.setSize(size.x,size.y);resizeBloom()}
-     frameAA.reset();
+     cv.toBlob(blob=>save(token,blob,'Ceti-'+w+'x'+h+'.png'),'image/png');
+   }catch(error){
+     complete(token);console.warn(error);say('Недостаточно памяти для снимка. Уменьшите разрешение.');
+   }finally{
+     exporting=false;UH.value=oldUH;
+     C.projectionMatrix.copy(projection);C.projectionMatrixInverse.copy(projection).invert();
+     SF.material.uniforms.pixelRatio.value=oldRatio;
+     R.setPixelRatio(ratio);R.setSize(size.x,size.y,false);cv.style.cssText=style;
+     sizeComposer(size.x,size.y,cpRatio);R.setRenderTarget(previous);frameAA.reset();
    }
  }
  option('save').onclick=capture;

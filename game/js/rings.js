@@ -156,13 +156,14 @@ function ringParameters(r,key){
  r.slope=2.65+.65*mix[2]+.35*mix[1];r.stick=.32+.76*mix[2]+.22*r.metal;
  r.forward=.25+.42*mix[2]+.20*mix[1];
 }
+let ringGeneration=0;
 function pgxRing(b,axis,origin='tool',preset=null){
   if(b.pgxRing){
     if(origin!=='tool'&&origin!=='primordial')b.pgxRing.natural=true;
     return b.pgxRing;
   }
   const n=RING.radial*RING.sectors;
-  const r=b.pgxRing={b,axis:V3(),x:V3(),y:V3(),pole:axis.clone(),count:0,mass:0,origin,measured:!preset&&origin==='capture',
+  const r=b.pgxRing={b,generation:++ringGeneration,axis:V3(),x:V3(),y:V3(),pole:axis.clone(),count:0,mass:0,origin,measured:!preset&&origin==='capture',
     seed:solarLanes[b.name]?hs('catalogue/'+b.name):(b.ringSeed??=hs(b.name+'|'+b.kind+'|'+b.rE.toFixed(5)+'|'+b.mE.toPrecision(6))),
     epoch:0,sleeping:0,awake:false,boundMass:0,wakes:0,sweepTime:0,formation:new T.Vector2(),breach:null,strip:0,loss:0,lastRelease:0,contrast:1,previous:new T.Vector4(),motion:new T.Vector4(),flow:new T.Vector4(),drivers:Array.from({length:6},()=>new T.Vector4()),
     gaps:Array.from({length:6},()=>({body:null,a:0,w:0,strength:0,phase:0})),natural:origin==='impact'||origin==='tide'||origin==='capture',
@@ -993,7 +994,7 @@ function pgxRingKernel(a,n,h){
   }
 }
 function pgxRingBuffer(){
-  return {a:new Float64Array((MAXD+FRG.n)*16),n:0,h:0};
+  return {a:new Float64Array((MAXD+FRG.n)*16),owner:new Float64Array(MAXD+FRG.n),n:0,h:0};
 }
 RNG.buffers=[pgxRingBuffer(),pgxRingBuffer()];
 function pgxFill(f,q){
@@ -1014,6 +1015,7 @@ function pgxFill(f,q){
     a[j+7]=pgClamp(.07+.15*d[k]+.33*r.optical,.055,1)*(1-.68*kick)*(1-.95*gap);
     a[j+8]=f.size[i];
     a[j+9]=Math.tanh(((row?d[k-1]:0)-(row<RNG.nr-1?d[k+1]:0))*.4);
+    q.owner[j>>4]=r.generation;
     a[j+10]=f.id[i];a[j+11]=f.age[i];a[j+15]=f.dust?i:i+MAXD;q.n+=16;
   }
 }
@@ -1021,7 +1023,7 @@ function pgxApplyRing(q){
   const a=q.a;
   for(let j=0;j<q.n;j+=16){
     const f=a[j+15]<MAXD?pgxDust:FRG,i=a[j+15]%MAXD,b=f.owner[i];
-    if(!b||f.state[i]!==CELL.ACTIVE||i>=f.count||a[j+10]!==f.id[i]||!b.pgxRing||b.pgxRing.suspended)continue;
+    if(!b||f.state[i]!==CELL.ACTIVE||i>=f.count||a[j+10]!==f.id[i]||!b.pgxRing||b.pgxRing.suspended||q.owner[j>>4]!==b.pgxRing.generation)continue;
     const r=b.pgxRing,k=i*3,imp=pgxRingJ.copy(r.x).multiplyScalar(a[j+12])
       .addScaledVector(r.y,a[j+13]).addScaledVector(r.axis,a[j+14]);
     f.v[k]+=imp.x;f.v[k+1]+=imp.y;f.v[k+2]+=imp.z;
@@ -1037,14 +1039,20 @@ function pgxStopWorker(){
 function pgxStartWorker(){
   if(!pgx.worker||!PGK.worker||typeof Worker==='undefined'||!URL.createObjectURL)return;
   try{
-    const code=pgxRingKernel.toString()+'\nonmessage=e=>{const q=e.data,t=performance.now();pgxRingKernel(q.a,q.n,q.h);q.ms=performance.now()-t;postMessage(q,[q.a.buffer])}';
+    const code=pgxRingKernel.toString()+'\nonmessage=e=>{const q=e.data,t=performance.now();pgxRingKernel(q.a,q.n,q.h);q.ms=performance.now()-t;postMessage(q,[q.a.buffer,q.owner.buffer])}';
     const url=URL.createObjectURL(new Blob([code],{type:'text/javascript'}));
     try{RNG.worker=new Worker(url)}finally{URL.revokeObjectURL(url)}
+    const worker=RNG.worker;
     RNG.worker.onmessage=e=>{
+      if(worker!==RNG.worker||RNG.pending===null)return;
       pgx.stats.worker=e.data.ms;pgx.stats.workerFrames++;
       RNG.ready=RNG.buffers[RNG.pending]=e.data;RNG.pending=null;
     };
-    RNG.worker.onerror=RNG.worker.onmessageerror=()=>{pgxStopWorker();pgx.worker=false};
+    RNG.worker.onerror=RNG.worker.onmessageerror=()=>{
+      if(worker!==RNG.worker)return;
+      const owed=RNG.carry+(RNG.pending===null?0:RNG.buffers[RNG.pending].h);
+      pgxStopWorker();RNG.carry=owed;pgx.worker=false;
+    };
   }catch(e){pgx.worker=false}
 }
 function pgxRings(h,async){
@@ -1071,7 +1079,7 @@ function pgxRings(h,async){
   // Spread field rebuilds across frames. The elapsed simulation time is carried
   // through the scheduler, including frames skipped by the impulse worker.
   const length=RNG.list.length;
-  const budget=async?Math.min(length,MOB?1:2):length;
+  const budget=async?Math.min(length,MOB||performance.now()>=frameWork.end?1:2):length;
   for(let i=0;i<budget;i++){
     const r=RNG.list[(RNG.fieldCursor||0)%length];
     RNG.fieldCursor=((RNG.fieldCursor||0)+1)%length;
@@ -1090,7 +1098,7 @@ function pgxRings(h,async){
   q.n=0;q.h=RNG.carry;RNG.carry=0;pgxFill(pgxDust,q);pgxFill(FRG,q);
   if(async&&q.n>16*320&&!RNG.worker)pgxStartWorker();
   if(async&&RNG.worker&&q.n>16*320){
-    try{RNG.pending=slot;RNG.worker.postMessage(q,[q.a.buffer])}
+    try{RNG.pending=slot;RNG.worker.postMessage(q,[q.a.buffer,q.owner.buffer])}
     catch(e){pgxStopWorker();pgx.worker=false;if(q.a.length){pgxRingKernel(q.a,q.n,q.h);pgxApplyRing(q)}}
   }else{pgxRingKernel(q.a,q.n,q.h);pgxApplyRing(q)}
   for(let j=0;j<RNG.list.length;j++){

@@ -273,21 +273,51 @@ const MatterBrush=(()=>{
      a.localRadius=ground(a.body,normal.copy(a.local).applyQuaternion(bq(a.body)))+a.r*.63;
    }
  }
+ // A swept X interval includes the extended far-merge radius. Record
+ // candidates by original index so merge and split order remains unchanged.
+ const order=[],stride=Math.ceil(cap/32),pairs=new Uint32Array(cap*stride);
+ function sweep(){
+   if(nodes.length<96)return false;
+   order.length=nodes.length;
+   for(let i=0;i<nodes.length;i++)order[i]=i;
+   order.sort((i,j)=>nodes[i].lo-nodes[j].lo||i-j);
+   pairs.fill(0,0,nodes.length*stride);
+   let count=0;
+   for(let z=0;z<order.length;z++){
+     const i=order[z],a=nodes[i];
+     for(let k=z+1;k<order.length;k++){
+       const j=order[k],b=nodes[j];if(b.lo>a.hi)break;
+       // Dense strokes are cheaper to scan directly.
+       if(++count>nodes.length*12)return false;
+       if(a.body!==b.body)continue;
+       const low=Math.min(i,j),high=Math.max(i,j);
+       pairs[low*stride+(high>>5)]|=1<<(high&31);
+     }
+   }
+   return true;
+ }
  function contacts(){
    // Swept bounds on the X axis reject disjoint pairs before the sphere test.
    for(const p of nodes){
      const x=p.pos.x,y=p.body?x:p.old.x;
      p.lo=Math.min(x,y)-4*p.r;p.hi=Math.max(x,y)+4*p.r;
    }
+   let indexed=sweep();
    for(let i=0;i<nodes.length;i++){
      const a=nodes[i];
      for(let j=nodes.length-1;j>i;j--){
+       if(indexed){
+         const bits=pairs[i*stride+(j>>5)]&(-1>>>(31-(j&31)));
+         if(!bits){j&=~31;continue}
+         j=(j&~31)+31-Math.clz32(bits);
+         if(j<=i)break;
+       }
        const b=nodes[j];if(a.body!==b.body||a.hi<b.lo||b.hi<a.lo)continue;
        const reach=a.r+b.r,dist=a.pos.distanceToSquared(b.pos);
        const far=a.type===b.type&&a.frame===b.frame&&a.pos.distanceToSquared(C.position)>(reach*innerHeight)**2;
-       if(far&&dist<(reach*4)**2){merge(a,b);remove(j);continue}
+       if(far&&dist<(reach*4)**2){indexed=false;merge(a,b);remove(j);continue}
        if(a.body){
-         if(a.type===b.type&&dist<(reach*1.29)**2){merge(a,b);remove(j)}
+         if(a.type===b.type&&dist<(reach*1.29)**2){indexed=false;merge(a,b);remove(j)}
          continue;
        }
        if(dist>reach*reach){
@@ -300,7 +330,7 @@ const MatterBrush=(()=>{
        const v2=a.vel.distanceToSquared(b.vel);
        const strength=FR*FRACTURE.rockStrength*MAT.strength[EL[a.type][4]];
        const limit=strength*((FRACTURE.abrasionSpeed*ms)**2+G*(a.kg+b.kg)/(reach*PGSC.solarKg));
-       merge(a,b);remove(j);
+       indexed=false;merge(a,b);remove(j);
        if(v2>limit)split(a,d.subVectors(a.pos,b.pos).normalize(),.5*v2*a.kg**-2*b.kg*(a.kg-b.kg));
      }
    }
@@ -355,7 +385,9 @@ const MatterBrush=(()=>{
      matrix.makeScale(r,r,r).setPosition(d);mesh.setMatrixAt(count,matrix);mesh.setColorAt(count++,colors[p.type]);
    }
    mesh.count=count;mesh.visible=!!count;
-   if(count){mesh.instanceMatrix.needsUpdate=mesh.instanceColor.needsUpdate=true}
+   if(count)for(const attr of [mesh.instanceMatrix,mesh.instanceColor]){
+     attr.updateRange.offset=0;attr.updateRange.count=count*attr.itemSize;attr.needsUpdate=true;
+   }
  }
  function summary(b){
    const labels=new Set();let mass=0;

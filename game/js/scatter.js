@@ -92,8 +92,13 @@ const FieldModels=(()=>{
  function grow(pack,entries){
    return new Promise((resolve,reject)=>{
      const worker=pack.worker=new Worker('js/species.js');
-     const stop=()=>{worker.terminate();pack.worker=null};
-     pack.controller.signal.addEventListener('abort',()=>{stop();resolve(null)},{once:true});
+     const abort=()=>{stop();resolve(null)};
+     const stop=()=>{
+       pack.controller.signal.removeEventListener('abort',abort);
+       worker.terminate();pack.worker=null;
+     };
+     pack.controller.signal.addEventListener('abort',abort,{once:true});
+     worker.onmessageerror=()=>{stop();reject(Error('Species transfer'))};
      worker.onerror=e=>{e.preventDefault();stop();reject(Error(e.message))};
      worker.onmessage=e=>{
        if(e.data.progress){
@@ -102,7 +107,9 @@ const FieldModels=(()=>{
        }
        stop();resolve(e.data);
      };
-     worker.postMessage({id:pack.id,seed:pack.seed,entries,views:renderTier.level>1?8:4,size:renderTier.level&&R.capabilities.maxTextureSize>=2048?64:32});
+     try{
+       worker.postMessage({id:pack.id,seed:pack.seed,entries,views:renderTier.level>1?8:4,size:renderTier.level&&R.capabilities.maxTextureSize>=2048?64:32});
+     }catch(error){stop();reject(error)}
    });
  }
  async function open(pack){
@@ -110,6 +117,7 @@ const FieldModels=(()=>{
    message.hidden=false;message.textContent='Загрузка ландшафта…';
    try{
      const doc=await (await request(pack,'assets/planets/'+pack.id+'/manifest.json')).json();
+     if(active!==pack)return;
      if(doc.id!==pack.id||!Array.isArray(doc.assets))throw Error('Invalid manifest');
      if(!doc.rules?.cover||doc.assets.length>128)throw Error('Missing rules or oversized atlas');
      pack.rules=doc.rules;
@@ -310,7 +318,7 @@ class SurveyScatter{
    this.speculative=$('field-hypotheses').checked;
    const pending=FieldModels.prepare(habitat);
    this.pack=FieldModels.current;
-   pending.then(()=>{if(!this.disposed)this.bind()});
+   pending.then(()=>{if(!this.disposed&&this.pack===FieldModels.current)this.bind()});
    this.grids=[16,80,336].map((width,index)=>{
      const bands=Math.max(2,Math.ceil(Math.PI*map.f.R/width));
      return {width,index,bands,pitch:Math.PI/bands};
@@ -724,6 +732,22 @@ class SurveyScatter{
    }
    return false;
  }
+ emitInstance(o,level,lo,hi){
+   const p=o.p,stone=p.id<0;
+   if(hi-lo<.0001)return;
+   if(level===2&&p.triangles.length<3)level=3;
+   const mesh=this.pool(p,level);
+   if(!mesh||mesh.count>=mesh.instanceMatrix.count)return;
+   const k=mesh.count++,attr=mesh.geometry.attributes;
+   mesh.setMatrixAt(k,this.matrix);mesh.setColorAt(k,this.color);
+   const luminescent=!stone&&this.luminous;
+   attr.transition.setXYZ(k,lo,hi,Math.max(p.spawn.glow,luminescent?.19:0));
+   if(level===3){
+     const card=p.billboard||p.card;
+     attr.growth.setXYZW(k,card[0]*this.vec.x,card[1]*this.vec.y,p.slot,1);
+   }
+   else attr.growth.setXYZW(k,o.phase,stone?-1:p.spawn.flex,0,1);
+ }
  update(dir,dist,agl,dt){
    const m=this.map,f=m.f,scale=m.u.distScale.value;
    this.group.visible=this.ready&&this.density>0&&!SurveyField.cloudDeck(f.b);
@@ -741,10 +765,11 @@ class SurveyScatter{
    const radius=[5,7,8,10][renderTier.level];
    this.prepareCells(dir,radius);
    const start=performance.now();
+   const cellBudget=frameWork.slice('cells',low?.65:1.35,.4);
    for(const {i,j,key,grid} of this.cellQueue){
        let c=this.cells.get(key);
        if(!c){
-         if(performance.now()-start>(low?.65:1.35))continue;
+         if(performance.now()-start>cellBudget)continue;
          c=this.cell(i,j,grid);c.grid=grid;this.cells.set(key,c);c.age=0;
        }
        c.age=Math.min(1,c.age+dt*3);
@@ -802,21 +827,6 @@ class SurveyScatter{
      const hue=o.hue+(stone?0:.32*(.5-f.sun));
      this.color.setRGB(o.tint*(1+hue),o.tint*(1-.3*hue),o.tint*(1-hue));
      if(!stone)this.color.multiplyScalar(1-.38*this.uvStress);
-     const draw=(level,lo,hi)=>{
-       if(hi-lo<.0001)return;
-       if(level===2&&p.triangles.length<3)level=3;
-       const mesh=this.pool(p,level);
-       if(!mesh||mesh.count>=mesh.instanceMatrix.count)return;
-       const k=mesh.count++,attr=mesh.geometry.attributes;
-       mesh.setMatrixAt(k,this.matrix);mesh.setColorAt(k,this.color);
-       const luminescent=!stone&&this.luminous;
-       attr.transition.setXYZ(k,lo,hi,Math.max(p.spawn.glow,luminescent?.19:0));
-       if(level===3){
-         const card=p.billboard||p.card;
-         attr.growth.setXYZW(k,card[0]*this.vec.x,card[1]*this.vec.y,p.slot,1);
-       }
-       else attr.growth.setXYZW(k,o.phase,stone?-1:p.spawn.flex,0,1);
-     };
      const metric=d/(Math.max(.35,Math.sqrt(o.size))*renderTier.lod);
      const last=p.triangles.length-1,limit=this.cards?3:last;
      let goal=metric<(o.goal===0?5.8:4.7)?0:metric<(o.goal<=1?14:11)?1:metric<(o.goal===3?24:29)?2:3;
@@ -833,8 +843,8 @@ class SurveyScatter{
      o.goal=goal;
      o.lod+=pgClamp(goal-o.lod,-step*4,step*4);
      const level=Math.floor(o.lod),cut=coverage*(1-sstep(0,1,o.lod-level));
-     draw(level,0,cut);
-     if(level<3)draw(level+1,cut,coverage);
+     this.emitInstance(o,level,0,cut);
+     if(level<3)this.emitInstance(o,level+1,cut,coverage);
    }
    for(const p of this.pools){
      p.visible=!!p.count;if(!p.visible)continue;

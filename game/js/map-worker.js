@@ -1,9 +1,11 @@
 // All image decoding, channel packing and resampling runs outside the frame loop.
-async function packAtlas(job,read){
+async function packAtlas(job,read,signal){
+ const yieldTask=()=>new Promise(resolve=>setTimeout(resolve,0));
  const {key,config:c,w,radius,scale,quick}=job;
  const path=quick?c.preview:c.color;
  const report=[];
  async function readOrNull(url,width=w){
+   if(signal?.aborted)throw new DOMException('Obsolete map','AbortError');
    if(!url)return null;
    try{return await read(url,width)}
    catch(e){report.push(url);return null}
@@ -23,13 +25,16 @@ async function packAtlas(job,read){
    const raw=await readOrNull(url);
    if(!raw)return;
    const a=new Uint8Array(w*w/2);
-   for(let j=0;j<a.length;j++)a[j]=raw[j*4];
+   for(let j=0;j<a.length;j++){
+     if(signal&&j&&!(j&262143)){await yieldTask();if(signal.aborted)throw new DOMException('Obsolete map','AbortError')}
+     a[j]=raw[j*4];
+   }
    return a;
  };
  // Decode signed elevations before filtering, including across longitude zero.
  let grid;
  if(!quick&&c.gridWidth){
-   const response=await fetch(new URL(c.height,job.base));
+   const response=await fetch(new URL(c.height,job.base),{signal});
    if(!response.ok)throw Error(c.height+' HTTP '+response.status);
    grid=new Int16Array(await response.arrayBuffer());
    if(grid.length!==c.gridWidth*c.gridWidth/2)throw Error('Incorrect elevation grid size');
@@ -44,6 +49,7 @@ async function packAtlas(job,read){
  const relief=Math.min(radius*.011,scale*.21);
  const unit=grid?1:Math.max(.001,Math.min(1,scale/17000));
  for(let k=0,i=0;k<data.length;k+=4,i++){
+   if(signal&&i&&!(i&65535)){await yieldTask();if(signal.aborted)throw new DOMException('Obsolete map','AbortError')}
    const r=paint[k],g=paint[k+1],b=paint[k+2];
    let h=gas?0:((r+g+b)/765-.48)*relief;
    let moist=.5;

@@ -93,9 +93,17 @@ function spaceMaterial(options){
 }
 const S=new T.Scene(),C=new T.PerspectiveCamera(50,1,.01,5e6*AU_SCENE);
 var CP,bloom,UH={value:innerHeight};
-function resizeBloom(){
- if(!bloom)return;
- const scale=R.getPixelRatio()*renderTier.bloom;
- bloom.setSize(Math.round(innerWidth*scale),Math.round(innerHeight*scale));
+function sizeComposer(w,h,ratio){
+ if(!CP)return;
+ // r128 setPixelRatio calls setSize internally. Apply both dimensions
+ // together to avoid allocating the old size at the new density.
+ if(CP._width!==w||CP._height!==h||CP._pixelRatio!==ratio){
+   CP._pixelRatio=ratio;CP.setSize(w,h);
+ }else bloom.setSize(w*ratio,h*ratio);
 }
-function rs(){UH.value=innerHeight;R.setSize(innerWidth,innerHeight);C.aspect=innerWidth/innerHeight;C.updateProjectionMatrix();if(CP){if(CP.setPixelRatio)CP.setPixelRatio(R.getPixelRatio());CP.setSize(innerWidth,innerHeight);resizeBloom()}}addEventListener('resize',rs);rs();
+function rs(){
+ UH.value=innerHeight;R.setSize(innerWidth,innerHeight);
+ C.aspect=innerWidth/innerHeight;C.updateProjectionMatrix();
+ sizeComposer(innerWidth,innerHeight,R.getPixelRatio());
+}
+addEventListener('resize',rs);rs();

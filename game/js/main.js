@@ -1,7 +1,7 @@
 (()=>{
 // Orthographic plates. Coordinates are normalized to the radius of the main body.
 // Pure function so the same renderer works in a worker and on the main thread.
-function renderPlates({w,h,seed,type},send){
+function* renderPlates({w,h,seed,type},send){
  let state=seed;
  function rand(){
   state=(Math.imul(state,1664525)+1013904223)>>>0;
@@ -40,6 +40,7 @@ function renderPlates({w,h,seed,type},send){
  const slope=.38+rand()*.38,offset=rand()*.38+.12;
  // A warped galactic plane with cold emitting clouds, filamentary dust and unresolved stars.
  for(let y=0,k=0;y<h;y++)for(let x=0;x<w;x++,k+=4){
+    if(!x&&!(y%4))yield;
   const a=(x-sunX)/unit,b=(y-sunY)/unit;
   const u=a-b*slope,v=b+a*slope-offset;
   const f=fb(u*2.7,v*3.2,5);
@@ -83,9 +84,10 @@ function renderPlates({w,h,seed,type},send){
  state=variant;
 
  const body=new Uint8ClampedArray(w*h*4);
- function flare(x,y,size,red,green,blue,power,core){
+ function* flare(x,y,size,red,green,blue,power,core){
   const extent=size*1.35;
   for(let j=max(0,floor(y-extent));j<min(h,y+extent);j++){
+   if(!(j%4))yield;
    for(let i=max(0,floor(x-extent));i<min(w,x+extent);i++){
     const dx=(i-x)/size,dy=(j-y)/size,d=sqrt(dx*dx+dy*dy);
     if(d>1.35)continue;
@@ -127,13 +129,14 @@ function renderPlates({w,h,seed,type},send){
  }
  const gasHue=rand(),phase=rand()*150;
  // Projected sphere with surface coordinates that compress toward the limb.
- function globe(plate,X,Y,R,kind,moon=false){
+ function* globe(plate,X,Y,R,kind,moon=false){
   const edge=moon?1.07:1.32;
   const bounds=!moon&&ring?2.45:edge;
   const gas=!moon&&kind<=2,ocean=!moon&&(kind===3||kind===6),lava=!moon&&kind===5;
   const hot=kind===4||lava||kind===0&&gasHue<.65;
   const red=hot?1:.32,green=hot?.61:.64,bl=hot?.33:1;
   for(let j=max(0,floor(Y-bounds*R));j<min(h,Y+bounds*R);j++){
+   if(!(j%4))yield;
    for(let i=max(0,floor(X-bounds*R));i<min(w,X+bounds*R);i++){
     const x=(i-X)/R,y=(j-Y)/R,k=(j*w+i)*4;
     const d2=x*x+y*y,d=sqrt(d2),limb=1-d;
@@ -251,10 +254,11 @@ function renderPlates({w,h,seed,type},send){
   }
  }
  if(!stellar){
-  globe(body,cx,cy,r,type);
+  yield* globe(body,cx,cy,r,type);
   if(rogue){
    // Faint polar aurora, with no central host star.
    for(let j=0,k=0;j<h;j++)for(let i=0;i<w;i++,k+=4){
+    if(!i&&!(j%4))yield;
     const x=(i-cx)/r,y=(j-cy)/r,d=x*x+y*y;
     if(d>=1)continue;
     const z=sqrt(1-d),u=x*cs+y*sn,v=-x*sn+y*cs;
@@ -265,12 +269,13 @@ function renderPlates({w,h,seed,type},send){
     const energy=exp(-abs(dist)*(dist>0?135:33))*(.83+.58*fb(lon*74,lat*2,4))*sat(z*6);
     body[k]+=energy*24;body[k+1]+=energy*149;body[k+2]+=energy*123;
    }
-  }else flare(sunX,sunY,r*.91,1,.62,.34,.88,.014);
+  }else yield* flare(sunX,sunY,r*.91,1,.62,.34,.88,.014);
  }else{
   const s=min(unit*.46,w*.33),X=sunX,Y=sunY;
   if(type===7||disk){
    const ang=disk?-.29:.39,sa=sin(ang),ca=cos(ang);
    for(let y=0,k=0;y<h;y++)for(let x=0;x<w;x++,k+=4){
+    if(!x&&!(y%4))yield;
     const dx=(x-X)/s,dy=(y-Y)/s;
     const u=dx*ca+dy*sa,v=-dx*sa+dy*ca,d=sqrt(u*u+v*v);
     if(d>1.9)continue;
@@ -289,14 +294,15 @@ function renderPlates({w,h,seed,type},send){
      body[k]=255*f*(disk?2.4:.77)/a;body[k+1]=255*f*(disk?1.22:1.6)/a;body[k+2]=255*f*(disk?.55:2.7)/a;body[k+3]=255*a;
     }
    }
-   if(!disk)flare(X,Y,s,.59,.86,1.4,1.45,.029);
+   if(!disk)yield* flare(X,Y,s,.59,.86,1.4,1.45,.029);
   }else if(type===8){
-   flare(X-.17*s,Y+.13*s,s,1,.48,.19,2.1,.111);
-   flare(X+.37*s,Y-.2*s,s*.69,.45,.72,1.3,1.7,.088);
-   if(rand()<.45)flare(X+.04*s,Y-.39*s,s*.22,1,.76,.62,1,.07);
+   yield* flare(X-.17*s,Y+.13*s,s,1,.48,.19,2.1,.111);
+   yield* flare(X+.37*s,Y-.2*s,s*.69,.45,.72,1.3,1.7,.088);
+   if(rand()<.45)yield* flare(X+.04*s,Y-.39*s,s*.22,1,.76,.62,1,.07);
   }else{
    // Distant spiral viewed at an inclination.
    for(let y=0,k=0;y<h;y++)for(let x=0;x<w;x++,k+=4){
+    if(!x&&!(y%4))yield;
     const u=(x-X)/s,v=(y-Y)/s;
     const a=u*.9-v*.44,b=(u*.44+v*.9)*2.65,d=sqrt(a*a+b*b);
     if(d>1.6)continue;
@@ -305,19 +311,19 @@ function renderPlates({w,h,seed,type},send){
     const f=sat((1.55-d)*2)*exp(-d*2.7)*max(0,.84+.5*arm+dust*.63+rand()*.51);
     body[k]=145+110*exp(-d*4);body[k+1]=174+64*exp(-d*4);body[k+2]=245;body[k+3]=255*f;
    }
-   flare(X,Y,s,1,.72,.48,.96,.027);
+   yield* flare(X,Y,s,1,.72,.48,.96,.027);
   }
   // An orbital foreground, with the local horizon below the distant event.
   const R=portrait?w*1.62:w*1.17;
-  globe(body,w*1.06,h*(portrait?.49:.70)+R,R,type===9?4:3);
+  yield* globe(body,w*1.06,h*(portrait?.49:.70)+R,R,type===9?4:3);
  }
  send('worldPlate',body);
  const near=new Uint8ClampedArray(w*h*4);
  const mx=portrait?.17*w:w*(.422+moonX*.04);
  const my=h*(portrait?.34:.59+moonY*.12);
- if(type===6)globe(near,cx-r*.6,cy-r*.28,r*.155,4,true);
- else globe(near,mx,my,unit*(.033+moonSize*.034),4,true);
- if(!stellar)globe(near,portrait?w*.17:w*.482,portrait?h*.172:h*.17,unit*(.009+.011*satSize),4,true);
+ if(type===6)yield* globe(near,cx-r*.6,cy-r*.28,r*.155,4,true);
+ else yield* globe(near,mx,my,unit*(.033+moonSize*.034),4,true);
+ if(!stellar)yield* globe(near,portrait?w*.17:w*.482,portrait?h*.172:h*.17,unit*(.009+.011*satSize),4,true);
  send('nearPlate',near);
 }
 const el=id=>document.getElementById(id);
@@ -336,9 +342,9 @@ onmessage=({data:args})=>{
  const factor=Math.min(1,420/Math.max(w,h));
  if(factor<.72){
   const small={...args,w:Math.round(w*factor),h:Math.round(h*factor)};
-  renderPlates(small,(name,data)=>postMessage({name,data,width:small.w},[data.buffer]));
+  for(const _ of renderPlates(small,(name,data)=>postMessage({name,data,width:small.w},[data.buffer]))){}
  }
- renderPlates(args,send);
+ for(const _ of renderPlates(args,send)){}
 }`;
 let job,timer,geometry='';
 function redraw(){
@@ -355,7 +361,18 @@ function redraw(){
   c.getContext('2d').putImageData(new ImageData(data,width),0,0);
   if(name==='nearPlate'&&width===w){job?.terminate();job=null}
  }
- function fallback(){job?.terminate();job=null;renderPlates(args,paint)}
+ function fallback(){
+  job?.terminate();
+  const task=renderPlates(args,paint);
+  let id;
+  job={terminate(){cancelAnimationFrame(id)}};
+  function slice(){
+   const end=performance.now()+5;
+   do{if(task.next().done)return}while(performance.now()<end);
+   id=requestAnimationFrame(slice);
+  }
+  id=requestAnimationFrame(slice);
+ }
  try{
   const url=URL.createObjectURL(new Blob([source],{type:'text/javascript'}));
   try{job=new Worker(url)}finally{URL.revokeObjectURL(url)}
@@ -474,7 +491,15 @@ async function boot(){
  const capture=e=>{error=e.error||new Error(e.message)};
  window.addEventListener('error',capture);
  try{
+  // Overlap local fetches only. Preserve the classic scripts' exact
+  // evaluation order and stop before evaluating a failed dependency.
+  const hints=[];
   for(const [i,src] of scripts.entries()){
+   while(hints.length<Math.min(i+6,scripts.length)){
+    const hint=document.createElement('link');
+    hint.rel='preload';hint.as='script';hint.href=scripts[hints.length];
+    document.head.append(hint);hints.push(hint);
+   }
    if(i===2){progress(27,'Подготовка графики');await paintFrame()}
    if(i===Math.floor(scripts.length/2)){progress(51,'Подготовка физических моделей');await paintFrame()}
    if(i===scripts.length-1){progress(73,'Создание системы');await paintFrame()}
@@ -484,7 +509,7 @@ async function boot(){
     script.onerror=()=>reject(new Error('Не удалось загрузить '+src));
     document.body.append(script);
    });
-   script.remove();
+   script.remove();hints[i].remove();
    if(error)throw error;
   }
 
@@ -518,9 +543,9 @@ el('startOrbit').onclick=async()=>{
   phase='warm';
   game.warm();
   phase='boot';
-  await pause(Math.max(100,1450-performance.now()+start));
+  if(!motion.matches)await pause(Math.max(0,800-performance.now()+start));
   progress(100,'Система готова');
-  await pause(410);
+  if(!motion.matches)await pause(150);
   enterGame(0);
  }catch(error){
   console.error(error);

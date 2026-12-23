@@ -594,7 +594,7 @@ function pgxDraw(dt,mapOnly=false){
   const cache=packetCache,dirty=cache.version!==particleVersion||!cache.eye.equals(C.position)||cache.height!==innerHeight;
   const recolour=cache.version!==particleVersion;
   if(dirty){cache.eye.copy(C.position);cache.version=particleVersion;cache.height=innerHeight}
-  let dust=0;
+  let dust=0,colourChanged=false,sizeChanged=false;
   for(let i=0;i<nd;i++){
     const b=pgxDust.owner[i],k=3*i;
     // Physical ejecta retain the same batch, radius and colour through
@@ -606,15 +606,25 @@ function pgxDraw(dt,mapOnly=false){
     }
     if(pgxDust.origin[i]&&!pgxDust.seeded[i])continue;
     if(!dirty)continue;
-    if(recolour)dustSize[dust]=pgxDust.size[i];
+    if(recolour&&dustSize[dust]!==pgxDust.size[i]){
+      dustSize[dust]=pgxDust.size[i];sizeChanged=true;
+    }
     const j=dust++*3;
     DR[j]=DP[k]-C.position.x;DR[j+1]=DP[k+1]-C.position.y;DR[j+2]=DP[k+2]-C.position.z;
-    if(recolour)packetColour(pgxDust,i).toArray(DC,j);
+    // Compare the rendered Float32 values, including temperature and ice,
+    // rather than inferring appearance from a motion or ownership revision.
+    if(recolour){
+      const c=packetColour(pgxDust,i);
+      if(DC[j]!==Math.fround(c.r)||DC[j+1]!==Math.fround(c.g)||DC[j+2]!==Math.fround(c.b)){
+        c.toArray(DC,j);colourChanged=true;
+      }
+    }
   }
   if(dirty){
     dg.setDrawRange(0,dust);
     uploadPackets(dg.attributes.position,dust);
-    if(recolour){uploadPackets(dg.attributes.color,dust);uploadPackets(dg.attributes.dustSize,dust)}
+    if(colourChanged)uploadPackets(dg.attributes.color,dust);
+    if(sizeChanged)uploadPackets(dg.attributes.dustSize,dust);
   }
   drawMicroField();
   for(const ring of RNG.list)if(!ring.measured&&ring.mesh.visible)pgxDrawGrains(ring);

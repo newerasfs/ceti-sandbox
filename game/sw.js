@@ -1,7 +1,7 @@
 // Offline copy is scoped to the current game folder.
 importScripts('./js/config.js');
 const prefix='ceti/'+self.registration.scope+'@';
-const version=prefix+'ceti-camera-6b';
+const version=prefix+'ceti-perf-7';
 const core=[
  "assets/models/grove-compact.glb",
  "assets/models/alien-near.glb",
@@ -98,43 +98,86 @@ const core=[
  "lib/ShaderPass.js",
  "lib/UnrealBloomPass.js",
  "lib/three.min.js",
- "assets/maps.json", "MAPS.md", "maps.html", "assets/CREDITS.txt", "manifest.json"
+ "assets/maps.json", "MAPS.md", "maps.html", "manifest.json"
 ];
 const images=[DETAIL_MAP,...Object.values(SOLAR_MAPS).flatMap(o=>Object.values(o).filter(x=>typeof x==='string'&&x.startsWith('assets/')))];
+const installFiles=new Set([...core,...images]);
+const optional=[...installFiles].filter(file=>file.startsWith('assets/')&&!file.startsWith('assets/ui/'));
+const critical=[...installFiles].filter(file=>!optional.includes(file));
+const inScope=url=>url.startsWith(self.registration.scope);
+const world=url=>inScope(url)&&url.slice(self.registration.scope.length).startsWith('assets/planets/');
+
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const store=await caches.open(version);
- const all=[...core,...images];
- // A partial install remains playable if a user deleted an individual image.
- async function fill(){
-  while(all.length){
-   const url=all.shift();
-   try{const response=await fetch(url);if(response.ok)await store.put(url,response)}
-   catch(error){console.warn('Пропуск в автономной копии',url,error)}
-  }
+ // Critical files first. Complete both phases before activation so an
+ // interrupted upgrade never replaces a working offline installation.
+ async function fill(files){
+   let i=0,failed;
+   async function fetchNext(){
+     while(i<files.length&&!failed){
+       const file=files[i++];
+       try{
+         const response=await fetch(file,{cache:'reload'});
+         if(!response.ok)throw Error(file+' HTTP '+response.status);
+         await store.put(file,response);
+       }catch(error){failed=error}
+     }
+   }
+   await Promise.all([fetchNext(),fetchNext()]);
+   if(failed)throw failed;
  }
- await Promise.all([fill(),fill()]);
+ try{
+   await fill(critical);
+   await fill(optional);
+   // Refresh exactly the previously visited world's files, including GLB
+   // fallback assets. Do not fetch the complete authoring collection.
+   const revisits=new Set();
+   for(const key of await caches.keys())if(key.startsWith(prefix)&&key!==version){
+     const old=await caches.open(key);
+     for(const req of await old.keys())if(world(req.url))revisits.add(req.url);
+   }
+   await fill([...revisits]);
+ }catch(error){
+   await caches.delete(version);
+   console.warn('Автономная копия не обновлена',error);throw error;
+ }
  await self.skipWaiting();
 })()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
  for(const key of await caches.keys())if(key.startsWith(prefix)&&key!==version)await caches.delete(key);
  await self.clients.claim();
 })()));
+
+const writes=new Set();
+async function lookup(req,url){
+ const store=await caches.open(version);
+ const hit=await store.match(url);
+ if(hit)return {response:hit};
+ // Limit cloned response streams. Under pressure wait for a free slot
+ // before fetching another file, never after returning its response.
+ while(writes.size>=4)await Promise.race(writes);
+ let release;
+ const slot=new Promise(resolve=>{release=resolve});
+ writes.add(slot);
+ const done=()=>{writes.delete(slot);release()};
+ try{
+   const response=await fetch(req);
+   if(!response.ok){done();return {response}}
+   const saving=store.put(url,response.clone()).catch(error=>{
+     console.warn('Не удалось сохранить ресурс',url,error);
+   }).finally(done);
+   return {response,saving};
+ }catch(error){done();throw error}
+}
 self.addEventListener('fetch',event=>{
  const req=event.request;
- if(req.method!=='GET'||!req.url.startsWith(self.registration.scope))return;
+ if(req.method!=='GET'||!inScope(req.url)||req.headers.has('range'))return;
  const url=new URL(req.url);
  url.search='';url.hash='';
  if(url.href===self.registration.scope)url.pathname+='index.html';
  const local=url.href.slice(self.registration.scope.length);
- if(!local.startsWith("assets/planets/")&&!core.includes(local)&&!images.includes(local))return;
- event.respondWith((async()=>{
-  const store=await caches.open(version);
-  try{
-   const response=await fetch(req);
-   if(response.ok){
-    try{await store.put(url.href,response.clone())}catch{}
-   }
-   return response;
-  }catch(e){return (await store.match(url.href))||Response.error()}
- })());
+ if(!world(url.href)&&!installFiles.has(local))return;
+ const task=lookup(req,url.href);
+ event.respondWith(task.then(result=>result.response));
+ event.waitUntil(task.then(result=>result.saving,()=>{}));
 });
